@@ -3,3 +3,6 @@ This Wiki page is for collecting text that is following on with the discussion o
 [notes]: https://github.com/t2trg/2017-07-wishi/wiki/Terminology-for-Layers
 
 (Note that the term "layers" is itself not necessarily the right term for the modular structure that we are looking at.)
+
+Names: Michael Koster, Carsten Bormann, Michael McCool, (Milan is watching)
+
