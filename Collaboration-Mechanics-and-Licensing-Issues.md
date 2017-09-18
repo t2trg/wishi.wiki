@@ -10,6 +10,8 @@ How to refer to specs?
 
 Which licenses help with picking up one model in another model?
 
+What are the obstacles that were already encountered by not so useful licensing terms?
+
 # IETF/IRTF
 
 (see BCP 79)
