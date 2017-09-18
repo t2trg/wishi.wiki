@@ -15,3 +15,6 @@ What are the obstacles that were already encountered by not so useful licensing 
 # IETF/IRTF
 
 (see BCP 79)
+
+
+Names: Milan (for IPSO, Haystack), Michael Koster, Carsten Bormann (for IETF/IRTF).
