@@ -9,3 +9,7 @@ Does this organization allow reusing specs?
 How to refer to specs?
 
 Which licenses help with picking up one model in another model?
+
+# IETF/IRTF
+
+(see BCP 79)
