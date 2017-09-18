@@ -3,3 +3,5 @@ Specifically, this page is addressing:
 
 * Implementations that use concepts from semantic interoperability
 * Machine readable interfaces to metadata
+
+Names: Michael McCool, Michael Koster, some WoT people
