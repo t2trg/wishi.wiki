@@ -2,3 +2,6 @@ This Wiki page is for collecting text that is following on with discussion at th
 Specifically, this page is addressing:
 
 * How can metadata repositories be most useful for collaboration and use?
+
+E.g., OCF, iotschema, openfog, WoT, ...
+
