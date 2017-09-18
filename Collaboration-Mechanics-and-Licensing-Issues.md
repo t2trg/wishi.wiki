@@ -3,3 +3,9 @@ Specifically, this page is addressing:
 
 * collaboration between SDOs
 * licensing models and other legal prerequisites that might help one SDO making use of work by another SDO
+
+Does this organization allow reusing specs?
+
+How to refer to specs?
+
+Which licenses help with picking up one model in another model?
