@@ -5,3 +5,11 @@ Specifically, this page is addressing:
 * Machine readable interfaces to metadata
 
 Names: Michael McCool, Michael Koster, some WoT people
+# OMA:
+
+Repository
+EDitor
+Schema
+Registry API
+
+(Joaquin Prado)
