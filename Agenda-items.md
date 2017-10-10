@@ -8,8 +8,9 @@ The current call, 2017-09-18 at 1400Z, has the following agenda:
 * How to organize future calls
 * Any other business
 
-The next call, 2017-10-__ at ____, has the following agenda:
+The next call, 2017-10-16 at 1500Z, has the following agenda:
 
+* Follow-up on action items from last call
 * Any other business
 
 Future agenda items include:
