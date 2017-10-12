@@ -3,8 +3,11 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 The next call, 2017-10-16 at 1400Z (which is, e.g., 0700 PDT, 1000 EDT, 1600 CEST, 1700 EEST, 2300 JST), has the following agenda:
 
+* What do we want to achieve before the IETF #100 and OCF meetings in Singapore
+* WISHI activities at the IETF #100 (side meetings? breakouts?)
 * Follow-up on action items from last call
 * Any other business
+* Future calls
 
 Future agenda items include:
 
