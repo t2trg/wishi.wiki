@@ -9,6 +9,8 @@ The next call, 2017-10-16 at 1400Z (which is, e.g., 0700 PDT, 1000 EDT, 1600 CES
 * Any other business
 * Future calls
 
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
 Future agenda items include:
 
 * Review of wiki pages — which ones could be turned into formal documents?
