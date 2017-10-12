@@ -7,7 +7,7 @@ The next call, 2017-10-16 at 1400Z (which is, e.g., 0700 PDT, 1000 EDT, 1600 CES
 * WISHI activities at the IETF #100 (side meetings? breakouts?)
 * Follow-up on action items from last call
 * Tech topics
- * SenML and ontologies
+     * SenML and ontologies
 * Any other business
 * Future calls
 
