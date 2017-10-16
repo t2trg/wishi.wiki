@@ -2,3 +2,6 @@ Contact information for SDOs who contribute to follow-on work of the [Workshop o
 
 iot.schema.org 
 [Michael Koster](mailto:michael.koster@smartthings.com)
+
+IRTF T2TRG
+[Co-chairs: Carsten & Ari](mailto:t2trg-chairs@irtf.org)
