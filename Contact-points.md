@@ -4,4 +4,4 @@ iot.schema.org
 [Michael Koster](mailto:michael.koster@smartthings.com)
 
 IRTF T2TRG
-[Co-chairs: Carsten & Ari](mailto:t2trg-chairs@irtf.org)
+[Co-chairs: Carsten Bormann & Ari Keränen](mailto:t2trg-chairs@irtf.org)
