@@ -10,6 +10,8 @@ time (WET/CET/EET) is one hour earlier!**
 
 * Review of action items; bringing the information together
 * WISHI activities at the [IETF #100][]
+    * Hackathon: assess SI code resources, update documentation
+    * Summary meeting: AVS SI talk, demo?
 * Any other business
 * Future calls
 
