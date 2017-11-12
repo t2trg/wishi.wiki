@@ -1,6 +1,17 @@
 This Wiki page is for coordinating ongoing work from the [Workshop on IoT Semantic/Hypermedia Interoperability in Prague, 2017-07](https://github.com/t2trg/2017-07-wishi).
 Specifically, this page is collecting and queueing up agenda items for future WISHI conference calls.
 
+## Hackathon session
+
+IETF #100, Sunday November 12th, 12:00-14:00 (Singapore time).
+
+Join remotely at: https://jitsi.tools.ietf.org/t2trg-wishi
+
+For more details see the announcement: https://mailarchive.ietf.org/arch/msg/t2trg/s7vR_eihnIzQ3S3AnxmP50M0oFI
+
+
+## Future WISHI calls
+
 The next call hasn't been decided yet (we plan to do this at the
 IETF100 hackathon, 2017-11-12), but is likely to happen around 1400Z
 (which is, e.g., 0700 PDT, 1000 EDT, **1500** **CET**, **1600**
