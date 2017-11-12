@@ -3,9 +3,9 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI calls
 
-### Hackaton continued
+### Hackathon continued
 
-November 27th, 7:00 PST (16:00 CET).
+Monday November 27th, 7:00 PST (16:00 CET).
 
 Draft agenda:
 - Example of IPSO smart object (e.g., Temperature 3303) mapping with
