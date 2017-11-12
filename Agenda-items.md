@@ -7,6 +7,8 @@ IETF #100, Sunday November 12th, 12:00-14:00 (Singapore time).
 
 Join remotely at: https://jitsi.tools.ietf.org/t2trg-wishi
 
+Live notes: https://jitsi.tools.ietf.org/etherpad/p/t2trg-wishi
+
 For more details see the announcement: https://mailarchive.ietf.org/arch/msg/t2trg/s7vR_eihnIzQ3S3AnxmP50M0oFI
 
 
