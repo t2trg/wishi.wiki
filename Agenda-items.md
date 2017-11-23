@@ -11,7 +11,8 @@ Draft agenda:
 - Example of IPSO smart object (e.g., Temperature 3303) mapping with
    - QUDT ontology
    - iot-schema-org definition 
-   - OCF definition 
+   - OCF definition
+   - CoRAL
 - design pattern for metadata
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
