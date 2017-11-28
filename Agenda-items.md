@@ -3,16 +3,12 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI calls
 
-### Hackathon continued
+### WISHI Hackathon followup
 
-Monday November 27th, 7:00 PST (16:00 CET).
+Monday December 18th, 7:00 AM PST (16:00 CET); 90 minutes.
 
 Draft agenda:
-- Example of IPSO smart object (e.g., Temperature 3303) mapping with
-   - QUDT ontology
-   - iot-schema-org definition 
-   - OCF definition
-   - CoRAL
+- Updates on IPSO temperature object mapping example (QUDT, iot.schema.org, OCF, CoRAL)
 - design pattern for metadata
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
@@ -27,6 +23,18 @@ Future agenda items include:
 
 
 ## Past calls
+
+### Hackathon continued
+
+Monday November 27th, 7:00 PST (16:00 CET).
+
+Draft agenda:
+- Example of IPSO smart object (e.g., Temperature 3303) mapping with
+   - QUDT ontology
+   - iot-schema-org definition 
+   - OCF definition
+   - CoRAL
+- design pattern for metadata
 
 ### Hackathon at IETF 100 
 
