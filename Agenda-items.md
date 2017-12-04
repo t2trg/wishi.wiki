@@ -15,7 +15,7 @@ Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
 ### Next Wishi coordination call
 
-Some time early December.
+Some time in mid January.
 
 Future agenda items include:
 
