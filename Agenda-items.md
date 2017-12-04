@@ -8,6 +8,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 Monday December 18th, 7:00 AM PST (16:00 CET); 90 minutes.
 
 Draft agenda:
+- Semantic interop with IPSO, OCF, and WoT TD
 - Updates on IPSO temperature object mapping example (QUDT, iot.schema.org, OCF, CoRAL)
 - design pattern for metadata
 
