@@ -5,7 +5,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI Hackathon followup
 
-Monday December 18th, 7:00 AM PST (16:00 CET); 90 minutes.
+To be re-scheduled. If you are interested to join, please indicate your availability in this Doodle poll:
+https://doodle.com/poll/8dzpv48z9zx3r7gn
 
 Draft agenda:
 - Semantic interop with IPSO, OCF, and WoT TD
