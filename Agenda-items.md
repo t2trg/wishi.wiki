@@ -5,12 +5,11 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI Hackathon followup
 
-December 18th 7:00-8:30 AM PST (16:00-17:30 CEST)
+January 8th 7:00-8:30 AM PST (16:00-17:30 CEST)
 
 Draft agenda:
-- Semantic interop with IPSO, OCF, and WoT TD
-- Updates on IPSO temperature object mapping example (QUDT, iot.schema.org, OCF, CoRAL)
-- design pattern for metadata
+- Semantic federation update 
+- Progress on mapping exercises
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
@@ -24,6 +23,17 @@ Future agenda items include:
 
 
 ## Past calls
+
+### Hackathon continued
+
+December 18th 7:00-8:30 AM PST (16:00-17:30 CEST)
+
+Draft agenda:
+- Semantic interop with IPSO, OCF, and WoT TD
+- Updates on IPSO temperature object mapping example (QUDT, iot.schema.org, OCF, CoRAL)
+- Attaching foreign vocabulary
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20171218
 
 ### Hackathon continued
 
