@@ -51,6 +51,8 @@ Draft agenda:
    - CoRAL
 - design pattern for metadata
 
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20171127
+
 ### Hackathon at IETF 100 
 
 IETF #100, Sunday November 12th, 12:00-14:00 (Singapore time).
