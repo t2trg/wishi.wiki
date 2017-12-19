@@ -17,9 +17,9 @@ Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
 March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
 
-### Next Wishi coordination call
+### Next WISHI coordination call
 
-Some time in mid January.
+TBD: some time in mid January.
 
 Future agenda items include:
 
