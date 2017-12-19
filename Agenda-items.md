@@ -1,9 +1,9 @@
 This Wiki page is for coordinating ongoing work from the [Workshop on IoT Semantic/Hypermedia Interoperability in Prague, 2017-07](https://github.com/t2trg/2017-07-wishi).
 Specifically, this page is collecting and queueing up agenda items for future WISHI conference calls.
 
-## Future WISHI calls
+## Future WISHI events
 
-### WISHI Hackathon followup
+### WISHI Hackathon followup call
 
 January 8th 7:00-8:30 AM PST (16:00-17:30 CEST)
 
@@ -12,6 +12,10 @@ Draft agenda:
 - Progress on mapping exercises
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+### WISHI Hackathon #2
+
+March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
 
 ### Next Wishi coordination call
 
