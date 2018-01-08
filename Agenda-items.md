@@ -10,6 +10,10 @@ January 8th 7:00-8:30 AM PST (16:00-17:30 CEST)
 Draft agenda:
 - Semantic federation update (Carsten)
 - Progress on mapping exercises (All)
+- Hackathon-like activities with W3C (All)
+  - Audiences for data models (e.g., JSON-LD vs. JSON for humans and things)
+- Hackathon activities for IETF # 101
+- Next WISHI coordination call time (All)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
