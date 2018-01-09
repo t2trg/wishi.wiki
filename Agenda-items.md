@@ -3,11 +3,32 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-### WISHI Hackathon followup call
+### WISHI virtual meeting
+
+January 22nd 7:00-8:30 AM PST (16:00-17:30 CEST)
+
+Draft agenda:
+- Information model survey (Milan Milenkovic)
+- Planning next WISHI activities
+  - IETF #101
+  - WISHI virtual meetings
+- Review of wiki pages — which ones could be turned into formal documents?
+- WISHI hackathon continuation
+  - Progress on mapping exercises
+ 
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+### WISHI Hackathon #2
+
+March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
+
+## Past calls
+
+### Hackathon continued #3 
 
 January 8th 7:00-8:30 AM PST (16:00-17:30 CEST)
 
-Draft agenda:
+Agenda:
 - Semantic federation update (Carsten)
 - Progress on mapping exercises (All)
 - Hackathon-like activities with W3C (All)
@@ -15,28 +36,13 @@ Draft agenda:
 - Hackathon activities for IETF # 101
 - Next WISHI coordination call time (All)
 
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
-
-### WISHI Hackathon #2
-
-March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
-
-### Next WISHI coordination call
-
-TBD: some time in mid January.
-
-Future agenda items include:
-
-* Review of wiki pages — which ones could be turned into formal documents?
-
-
-## Past calls
+Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180108
 
 ### Hackathon continued #2
 
 December 18th 7:00-8:30 AM PST (16:00-17:30 CEST)
 
-Draft agenda:
+Agenda:
 - Semantic interop with IPSO, OCF, and WoT TD
 - Updates on IPSO temperature object mapping example (QUDT, iot.schema.org, OCF, CoRAL)
 - Attaching foreign vocabulary
@@ -47,7 +53,7 @@ Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20171218
 
 Monday November 27th, 7:00 PST (16:00 CET).
 
-Draft agenda:
+Agenda:
 - Example of IPSO smart object (e.g., Temperature 3303) mapping with
    - QUDT ontology
    - iot-schema-org definition 
