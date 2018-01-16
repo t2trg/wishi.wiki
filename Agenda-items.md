@@ -14,7 +14,6 @@ Draft agenda:
   - WISHI virtual meetings (Ari)
 - Review of wiki pages — which ones could be turned into formal documents? (Carsten)
 - WISHI hackathon continuation
-  - https://github.com/t2trg/wishi/wiki/Hackathon-Planning
   - Progress on mapping exercises
  
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
@@ -22,6 +21,8 @@ Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 ### WISHI Hackathon #2
 
 March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
+
+See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
 
 ## Past calls
 
