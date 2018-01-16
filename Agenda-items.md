@@ -11,6 +11,7 @@ Draft agenda:
 - Information model survey (Milan Milenkovic)
 - Planning next WISHI activities
   - IETF #101 (Carsten)
+    - See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
   - WISHI virtual meetings (Ari)
 - Review of wiki pages — which ones could be turned into formal documents? (Carsten)
 - WISHI hackathon continuation
