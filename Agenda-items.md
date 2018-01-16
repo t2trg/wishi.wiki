@@ -10,10 +10,11 @@ January 22nd 7:00-8:30 AM PST (16:00-17:30 CEST)
 Draft agenda:
 - Information model survey (Milan Milenkovic)
 - Planning next WISHI activities
-  - IETF #101
-  - WISHI virtual meetings
-- Review of wiki pages — which ones could be turned into formal documents?
+  - IETF #101 (Carsten)
+  - WISHI virtual meetings (Ari)
+- Review of wiki pages — which ones could be turned into formal documents? (Carsten)
 - WISHI hackathon continuation
+  - https://github.com/t2trg/wishi/wiki/Hackathon-Planning
   - Progress on mapping exercises
  
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
