@@ -15,6 +15,7 @@ Draft agenda:
   - WISHI virtual meetings (Ari)
 - Review of wiki pages — which ones could be turned into formal documents? (Carsten)
 - WISHI hackathon continuation
+  - Common tools for hackathons
   - Progress on mapping exercises
  
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
