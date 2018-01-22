@@ -16,6 +16,12 @@ Carsten Bormann: resurrect demo that generates Web interface for actuating devic
 
 WoT reference implementation, pull a TD, ... (based on Typescript, node-WoT/ThingWeb)
 
+Objective:
+
+- expose the semantic information, capabilities; what can you do with this thing
+- what you can do with this thing > what it is
+- how do you do it (form-like constructs)
+
 # With WoT plugfest (Weekend after London IETF 101)
 
 Thing directory (RD pattern)
