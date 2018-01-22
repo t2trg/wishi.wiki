@@ -22,6 +22,8 @@ Objective:
 - what you can do with this thing > what it is
 - how do you do it (form-like constructs)
 
+[Michael Koster to refine this]
+
 # With WoT plugfest (Weekend after London IETF 101)
 
 Thing directory (RD pattern)
