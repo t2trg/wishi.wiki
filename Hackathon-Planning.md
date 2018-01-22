@@ -1,6 +1,6 @@
 This will collect information about future Hackathons.
 
-- London IETF 101
+# London IETF 101
 
 Michael Koster:
 
@@ -16,7 +16,7 @@ Carsten Bormann: resurrect demo that generates Web interface for actuating devic
 
 WoT reference implementation, pull a TD, ... (based on Typescript, node-WoT/ThingWeb)
 
-- With WoT plugfest (Weekend after London IETF 101)
+# With WoT plugfest (Weekend after London IETF 101)
 
 Thing directory (RD pattern)
 
