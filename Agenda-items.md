@@ -9,6 +9,7 @@ January 22nd 7:00-8:30 AM PST (16:00-17:30 CEST)
 
 Draft agenda:
 - Information model survey (Milan Milenkovic)
+  - slides: https://github.com/t2trg/wishi/blob/master/slides/IoT-IM-wishi2017-01-22.pdf
 - Planning next WISHI activities
   - IETF #101 (Carsten)
     - See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
