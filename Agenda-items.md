@@ -5,6 +5,28 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
+February 5th 7:00-8:30 AM PST (16:00-17:30 CEST)
+
+Draft agenda:
+- Haystack metadata (Milan Milenkovic)
+- WISHI at IETF #101
+- Review of wiki activities
+- WISHI hackathon continuation
+ 
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180205
+
+### WISHI Hackathon #2
+
+March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
+
+See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
+
+## Past calls
+
+### WISHI virtual meeting
+
 January 22nd 7:00-8:30 AM PST (16:00-17:30 CEST)
 
 Draft agenda:
@@ -18,16 +40,8 @@ Draft agenda:
 - WISHI hackathon continuation
   - Common tools for hackathons
   - Progress on mapping exercises
- 
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
-### WISHI Hackathon #2
-
-March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
-
-See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
-
-## Past calls
+Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180122
 
 ### Hackathon continued #3 
 
