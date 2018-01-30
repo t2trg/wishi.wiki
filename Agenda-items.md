@@ -9,6 +9,7 @@ February 5th 7:00-8:30 AM PST (16:00-17:30 CEST)
 
 Draft agenda:
 - Haystack metadata (Milan Milenkovic)
+- Web of Things Thing Directory (Michael Koster)
 - Machine learning and semantics with IoT
 - WISHI at IETF #101
 - Review of wiki activities
