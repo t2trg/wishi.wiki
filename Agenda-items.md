@@ -15,7 +15,8 @@ Draft agenda:
   -  Where do we get our examples from? (Carsten)
 - Review of wiki activities (Chairs)
 - Machine learning and semantics with IoT (Ari)
-- Future calls
+- Future calls and topics
+  - Forms for IoT
  
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
