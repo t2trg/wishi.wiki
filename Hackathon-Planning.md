@@ -1,6 +1,6 @@
 This will collect information about future Hackathons.
 
-# London IETF 101
+# London IETF 101 (March 17-18)
 
 Michael Koster:
 
