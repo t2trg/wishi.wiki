@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-February 19th 7:00-8:30 AM PST (16:00-17:30 CEST)
+February 19th 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
 - WISHI at IETF #101
@@ -29,7 +29,7 @@ See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
 
 ### WISHI virtual meeting
 
-February 5th 7:00-8:30 AM PST (16:00-17:30 CEST)
+February 5th 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
 - Haystack metadata (Milan Milenkovic)
