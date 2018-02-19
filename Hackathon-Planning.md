@@ -23,6 +23,10 @@ Objective:
 - how do you do it (form-like constructs)
 
 [Michael Koster to refine this]
+Slides from February 5th:
+https://github.com/t2trg/wishi/blob/master/slides/wishi-ietf101.pdf
+
+Slides from February 19th:
 
 # With WoT plugfest (Weekend after London IETF 101)
 
