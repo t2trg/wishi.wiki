@@ -11,16 +11,16 @@ Directory – Example: WoT Thing Directory
 * Used in Discovery to locate entry points of interesting connected things and services
 * Enables both intrinsic and late binding (extrinsic) annotation to be used for selective discovery
 * Well-known protocols
-- CoAP, HTTP transfer protocols
-- CoRE RD registration and discovery
-- LAN and WAN compatibility (URI resolution, etc.)
+** CoAP, HTTP transfer protocols
+** CoRE RD registration and discovery
+** LAN and WAN compatibility (URI resolution, etc.)
 * Standard representation formats
-- CoRE Link-Format
-- W3C Thing Description
+** CoRE Link-Format
+** W3C Thing Description
 * Common Vocabulary to describe connected things and their context (External)
-- Well-known query mechanisms
-- CoRE RD
-- SPARQL
+** Well-known query mechanisms
+** CoRE RD
+** SPARQL
 
 Repository – Example: iotschema
 * Used to obtain common terminology to annotate instances and affordances of connected things 
