@@ -9,6 +9,7 @@ February 19th 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
 - WISHI at IETF #101
+  - Interop planning and implementation guidance (Michael Koster)
 - WISHI hackathon continuation
 - Review of wiki activities (Chairs)
 - Machine learning and semantics with IoT (Ari)
