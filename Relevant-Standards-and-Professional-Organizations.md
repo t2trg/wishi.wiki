@@ -6,7 +6,7 @@ https://datatracker.ietf.org/wg/core/about/
 ## Open Connectivity Foundation
 http://openconnectivity.org/
 ***
-## W3C Web of Things Interest Group and WOrking Group
+## W3C Web of Things Interest Group and Working Group
 https://www.w3.org/WoT/
 ***
 ## OMA LWM2M
