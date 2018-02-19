@@ -27,6 +27,7 @@ Slides from February 5th:
 https://github.com/t2trg/wishi/blob/master/slides/wishi-ietf101.pdf
 
 Slides from February 19th:
+https://github.com/mjkoster/wishi/blob/1a1cfd50ee7ce03a368b9d7b31f6722ec3a7f6e1/slides/Wishi-Interop-19022018.pdf
 
 # With WoT plugfest (Weekend after London IETF 101)
 
