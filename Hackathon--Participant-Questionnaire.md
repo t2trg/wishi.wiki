@@ -8,6 +8,12 @@ The purpose of this questionnaire is to build a collective plan for the Interop
 - Participants should document what they are doing for their interop contribution
 - Participants should also document additional requirements and stretch goals
 
+## Instructions
+- Get a copy of this questionnaire file from the github repository or make a clone: t2trg/wishi/interop/Hackathon-Participant-Questionnaire.md
+- Edit the file and add your information; all answers are optional
+- Rename the file to something descriptive
+- Make a pull request back to the interop repo or email the file to Michael Koster
+
 ## Scenarios to enable interoperability testing
 - Register things in a directory using a common format
 - Applications discover things that others have registered
