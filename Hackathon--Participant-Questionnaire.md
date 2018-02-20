@@ -9,7 +9,7 @@ The purpose of this questionnaire is to build a collective plan for the Interop
 - Participants should also document additional requirements and stretch goals
 
 ## Instructions
-- Get a copy of this questionnaire file from the github repository or make a clone: t2trg/wishi/interop/participant-questionnaire.md
+- Get a copy of this questionnaire file from the github repository or make a clone: https://github.com/t2trg/wishi/tree/master/interop/participant-questionnaire.md
 - Edit the file and add your information; all answers are optional
 - Rename the file to something descriptive
 - Make a pull request back to the interop repo or email the file to Michael Koster
