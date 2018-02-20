@@ -2,6 +2,17 @@ This will collect information about future Hackathons.
 
 # London IETF 101 (March 17-18)
 
+# Participants (physical or virtual) Please fill out the questionnaire:
+https://github.com/t2trg/wishi/wiki/Hackathon--Participant-Questionnaire
+
+# Planning Notes
+
+## Interop Planning Slides from February 19th:
+https://github.com/mjkoster/wishi/blob/1a1cfd50ee7ce03a368b9d7b31f6722ec3a7f6e1/slides/Wishi-Interop-19022018.pdf
+
+## Interop Planning Slides from February 5th:
+https://github.com/t2trg/wishi/blob/master/slides/wishi-ietf101.pdf
+
 Michael Koster:
 
   - bring a collection of *things* to connect to (Philips Hue, Wemo, Arduino-based things)
@@ -23,12 +34,6 @@ Objective:
 - how do you do it (form-like constructs)
 
 [Michael Koster to refine this]
-
-## Interop Planning Slides from February 5th:
-https://github.com/t2trg/wishi/blob/master/slides/wishi-ietf101.pdf
-
-## Interop Planning Slides from February 19th:
-https://github.com/mjkoster/wishi/blob/1a1cfd50ee7ce03a368b9d7b31f6722ec3a7f6e1/slides/Wishi-Interop-19022018.pdf
 
 # With WoT plugfest (Weekend after London IETF 101)
 
