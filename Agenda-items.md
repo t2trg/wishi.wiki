@@ -3,6 +3,26 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+### WISHI Semantic Interoperability Test Event planning call
+
+February 26th 6:30-7:00 AM PST (15:30-16:00 CET)
+
+Draft agenda:
+- WISHI Semantic Interoperability Test Event planning
+- Questionnaire review: https://github.com/t2trg/wishi/wiki/Hackathon--Participant-Questionnaire
+ 
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180226
+
+### WISHI Hackathon #2
+
+March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
+
+See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
+
+## Past calls
+
 ### WISHI virtual meeting
 
 February 19th 7:00-8:30 AM PST (16:00-17:30 CET)
@@ -16,17 +36,7 @@ Draft agenda:
 - Future calls and topics
   - Forms for IoT
  
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
-
 Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180219
-
-### WISHI Hackathon #2
-
-March 17-18. At IETF 101, London: https://www.ietf.org/meeting/101/index.html
-
-See https://github.com/t2trg/wishi/wiki/Hackathon-Planning
-
-## Past calls
 
 ### WISHI virtual meeting
 
