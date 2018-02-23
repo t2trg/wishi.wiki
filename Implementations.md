@@ -8,16 +8,32 @@ Names: Michael McCool, Michael Koster, some WoT people
 
 ***
 
-**[OMA LightweightM2M](http://openmobilealliance.org/)**
+## OMA LightweightM2M
 
 Title         | URL
 ------------- | ------------------------------------------------------------------------------------------------------
+Specification | [OMA-TS-LightweightM2M-V1_0_2-20180209-A.pdf](http://www.openmobilealliance.org/release/LightweightM2M/V1_0_2-20180209-A/OMA-TS-LightweightM2M-V1_0_2-20180209-A.pdf)
 Registry      | [http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html)
 Editor        | [http://devtoolkit.openmobilealliance.org/OEditor/](http://devtoolkit.openmobilealliance.org/OEditor/)
-Schema        | [lwm2m.xml](http://www.openmobilealliance.org/tech/profiles/LWM2M.xsd)
+Schema        | [lwm2m.xsd](http://www.openmobilealliance.org/tech/profiles/LWM2M.xsd)
 Registry API  | [https://wiki.openmobilealliance.org/display/TOOL/Registry+API](https://wiki.openmobilealliance.org/display/TOOL/Registry+API)
 Guidelines    | [Guidelines Creation Registration of LwM2M Objects & Resources](http://member.openmobilealliance.org/ftp/Public_documents/DM/Permanent_documents/OMA-ORG-Guidelines_Creation_Registration_LwM2M_Objects_Resources-V1_0-20170913-D.zip)
 Contact       | [Joaquin Prado](mailto:jprado@omaorg.org)
+
+Known LwM2M open source implementations in alphabetical order (with descriptions mostly copy-pasted from the web sites / readme files):
+
+* [Anjay](https://github.com/AVSystem/Anjay) is a C library that aims to be the reference implementation of the OMA LwM2M device management protocol
+
+* [ARM mbed](https://www.mbed.com/en/) is a development tool for embedded devices with library support for OMA LWM2M. Mbed also has a cloud based directory and proxy service based on OMA LWM2M
+
+* [Awa LwM2M](https://github.com/ConnectivityFoundry/AwaLWM2M) is an implementation of the OMA Lightweight M2M protocol in C.
+
+* [Contiki LwM2M standalone](https://github.com/contiki-ng/example-lwm2m-standalone) is an example of how to use the Contiki-NG's LWM2M stack on native posix without dependencies on having the whole Contiki-NG source tree involved.
+
+* [Leshan](https://www.eclipse.org/leshan/) provides libraries that help people develop their own Lightweight M2M server and client (in Java).
+
+* [Wakaama](https://projects.eclipse.org/projects/technology.wakaama) LwM2M client is written in C and designed to be portable on POSIX compliant systems.
+
 
 ***
 ## Thingweb
@@ -41,14 +57,6 @@ https://github.com/intel/iotivity-node
 
 And there is an http proxy 
 https://github.com/intel/iot-rest-api-server
-
-***
-## ARM mbed
-https://www.mbed.com/en/
-
-ARM mbed is a development tool for embedded devices with library support for OMA LWM2M
-
-mbed also has a cloud based directory and proxy service based on OMA LWM2M
 
 ***
  
