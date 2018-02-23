@@ -14,6 +14,8 @@ The purpose of this questionnaire is to build a collective plan for the Interop
 - Rename the file to something descriptive
 - Make a pull request back to the interop repo or email the file to Michael Koster
 
+Alternatively, if you prefer to use web form: https://goo.gl/forms/JvYSb8VOWizkKy262
+
 ## Scenarios to enable interoperability testing
 - Register things in a directory using a common format
 - Applications discover things that others have registered
