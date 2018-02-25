@@ -12,6 +12,9 @@ https://www.w3.org/WoT/
 ## OMA LWM2M
 http://openmobilealliance.org/iot/lightweight-m2m-lwm2m
 ***
+## IPSO
+http://www.ipso-alliance.org/
+***
 ## iotschema
 https://github.com/iot-schema-collab
 ***
