@@ -20,3 +20,9 @@ https://github.com/iot-schema-collab
 ***
 ## Project Haystack
 https://project-haystack.org/
+***
+## OneM2M
+http://www.onem2m.org/
+***
+## Fairhair
+https://www.fairhair-alliance.org/
