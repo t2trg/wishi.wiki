@@ -32,6 +32,10 @@ Known LwM2M open source implementations in alphabetical order (with descriptions
 
 * [Leshan](https://www.eclipse.org/leshan/) provides libraries that help people develop their own Lightweight M2M server and client (in Java).
 
+* [Lua LwM2M](https://github.com/sbernard31/lualwm2m) is Lua binding of liblwm2m / wakaama library. A client implementation of OMA Lightweight M2M / LWM2M protocol.
+
+* [NodeJS LwM2M](https://www.npmjs.com/package/lwm2m) is implementation of LwM2M (in Node JS)
+
 * [Wakaama](https://projects.eclipse.org/projects/technology.wakaama) LwM2M client is written in C and designed to be portable on POSIX compliant systems.
 
 
