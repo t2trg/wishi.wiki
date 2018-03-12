@@ -9,6 +9,8 @@ March 12th 8:00-9:30 AM PDT (16:00-17:30 CET -- note the summer time difference)
 
 Draft agenda:
 - WISHI Semantic Interoperability Test Event planning / hackathon
+  - Questionnaire review
+  - Discussion: what kind of combinations of implementations can we test
  
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
