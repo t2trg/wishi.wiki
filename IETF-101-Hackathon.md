@@ -30,3 +30,13 @@ Hackathon official Meetecho: https://sandringham.conf.meetecho.com/q-meetecho/lo
 | 12:30    | lunch              |
 | 15:00    | Wrap-up, demos, presentations |
 | 16:00    | Hackathon ends     |
+
+# Network
+
+## Local Wi-Fi
+
+SSID: WISHI
+
+Password: WISHI123
+
+IP: 10.10.0.0/22
