@@ -46,6 +46,19 @@ IP: 10.10.0.0/22
 ## Thing Directory
 198.199.108.148:8080
 
+# Tools used in Hackathon
+
+## CoAP clients 
+Copper CoAP client for Firefox: https://addons.mozilla.org/fi/firefox/addon/copper-270430/
+
+Requires older version of Firefox: https://support.mozilla.org/en-US/kb/install-older-version-of-firefox
+
+## LwM2M servers and clients
+
+Leshan: https://www.eclipse.org/leshan/
+
+(see more at https://github.com/t2trg/wishi/wiki/Implementations#oma-lightweightm2m)
+
 
 # Proto setups
 
