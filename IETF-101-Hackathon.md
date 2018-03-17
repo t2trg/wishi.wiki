@@ -5,7 +5,7 @@ Location: IETF meeting hotel (Hilton Metropole, London). Room "Sovereign"
 
 Remote participation: https://jitsi.tools.ietf.org/t2trg-wishi-hackathon-ietf101
 
-Etherpad: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-hackathon-ietf101
+Etherpad: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf101
 
 Hackathon official Meetecho: https://sandringham.conf.meetecho.com/q-meetecho/login.jsp?event=hackathon
 
