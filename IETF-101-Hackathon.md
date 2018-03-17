@@ -31,6 +31,7 @@ Hackathon official Meetecho: https://sandringham.conf.meetecho.com/q-meetecho/lo
 | 15:00    | Wrap-up, demos, presentations |
 | 16:00    | Hackathon ends     |
 
+
 # Network
 
 ## Local Wi-Fi
@@ -44,3 +45,16 @@ IP: 10.10.0.0/22
 # Resources
 ## Thing Directory
 198.199.108.148:8080
+
+
+# Proto setups
+
+## LwM2M WoT TD mapping proto
+
+Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. 
+
+Leshan LwM2M server: `coap://[2001:67c:1230:100:1c0a:ab5:df8e:e977]`
+
+Web interface: `http://[2001:67c:1230:100:1c0a:ab5:df8e:e977]:8080/`
+
+Leshan Client: `coap://[2001:67c:1230:100:1c0a:ab5:df8e:e977]:51234`
