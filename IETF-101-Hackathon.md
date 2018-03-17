@@ -69,8 +69,8 @@ WoT TD validator: http://plugfest.thingweb.io/playground/
 
 Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. 
 
-Leshan LwM2M server: `coap://[2001:67c:1230:100:1c0a:ab5:df8e:e977]`
+Leshan LwM2M server: `coap://31.133.159.97/`
 
-Web interface: `http://[2001:67c:1230:100:1c0a:ab5:df8e:e977]:8080/`
+Web interface: `http://31.133.159.97:8080/`
 
-Leshan Client: `coap://[2001:67c:1230:100:1c0a:ab5:df8e:e977]:51234`
+Leshan Client: `coap://31.133.159.97:51234`
