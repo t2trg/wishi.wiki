@@ -16,8 +16,9 @@ Hackathon official Meetecho: https://sandringham.conf.meetecho.com/q-meetecho/lo
 | time     |  activity          |
 |----------|--------------------|
 | 9:00     | Setting up things  |
-| 10:00    | First demos of what existing things we have. Discussion on what things we can make work together |
-| 11:00 -> | Hacking  ...       |
+| 11:00    | First demos of what existing things we have. Discussion on what things we can make work together |
+| 12:00 -> | Hacking  ...       |
+| 12:30    | Lunch (on-site, but may reduce activity temporarily) |
 | early afternoon? | DNS-SD testing? |
 
 
@@ -26,4 +27,6 @@ Hackathon official Meetecho: https://sandringham.conf.meetecho.com/q-meetecho/lo
 | time     |  activity          |
 |----------|--------------------|
 | 9:00     | Hacking continues  |
-| late afternoon | Wrap-up, demos, presentations |
+| 12:30    | lunch              |
+| 15:00    | Wrap-up, demos, presentations |
+| 16:00    | Hackathon ends     |
