@@ -40,3 +40,7 @@ SSID: WISHI
 Password: WISHI123
 
 IP: 10.10.0.0/22
+
+## Resources
+# Thing Directory
+198.199.108.148:8080
