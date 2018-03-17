@@ -59,6 +59,9 @@ Leshan: https://www.eclipse.org/leshan/
 
 (see more at https://github.com/t2trg/wishi/wiki/Implementations#oma-lightweightm2m)
 
+## Validators
+
+WoT TD validator: http://plugfest.thingweb.io/playground/
 
 # Proto setups
 
