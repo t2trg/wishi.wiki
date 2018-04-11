@@ -3,6 +3,19 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+### WISHI virtual meeting
+
+May 3rd 7:00-8:30 AM PDT (16:00-17:30 CEST)
+
+Draft agenda:
+- WISHI hackathon continuation 
+- Review of wiki activities (Chairs)
+
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180503
+
+
 ### WISHI Hackathon #3
 
 July 14-14. At IETF 102, Montreal: https://www.ietf.org/how/meetings/upcoming/102/
