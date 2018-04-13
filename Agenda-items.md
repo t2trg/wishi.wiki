@@ -13,7 +13,7 @@ Draft agenda:
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
-Notes: http://etherpad.tools.ietf.org:9000/p/notes-t2trg-wishi-20180503
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180503
 
 
 ### WISHI Hackathon #3
