@@ -8,7 +8,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 May 3rd 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
-- WISHI hackathon continuation 
+- W3C WoT Thing Description update (Matthias Kovatsch)
+- WISHI hackathon continuation
 - Review of wiki activities (Chairs)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
