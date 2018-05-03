@@ -6,3 +6,17 @@ We might also try to map terms to each other where different terms are being use
 
 Names: Ari Keränen (?), Michael McCool (notes from the workshop)
 
+## Semantics
+
+### Semantic inteoperability
+
+Semantic interoperability: "enabling different agents, services, and applications to exchange information, data and knowledge in a meaningful way, on and off the Web." [Semantic Integration & Interoperability Using RDF and OWL](https://www.w3.org/2001/sw/BestPractices/OEP/SemInt/)
+
+
+## Hypermedia
+
+Hypermedia Control:  A component, such as a link or a form, embedded in a representation that identifies a resource for future hypermedia interactions.  If the client engages in an interaction with the identified resource, the result may be a change to resource state and/or client state. [RESTful Design for IoT]()
+
+Link: A hypermedia control that enables a client to navigate between resources and thereby change the client state.
+
+[RESTful Design for IoT]: https://tools.ietf.org/html/draft-irtf-t2trg-rest-iot-00#section-2
