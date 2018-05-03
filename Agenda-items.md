@@ -14,6 +14,8 @@ Draft agenda:
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
+Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
+
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180503
 
 
