@@ -9,7 +9,7 @@ May 3rd 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
 - W3C WoT Thing Description update (Matthias Kovatsch)
-- WISHI hackathon continuation
+- WISHI hackathon continuation (Michael Koster)
 - Review of wiki activities (Chairs)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
