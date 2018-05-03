@@ -14,9 +14,10 @@ Semantic interoperability: "enabling different agents, services, and application
 
 
 ## Hypermedia
+(from [RESTful Design for IoT](https://tools.ietf.org/html/draft-irtf-t2trg-rest-iot-00#section-2))
 
-Hypermedia Control:  A component, such as a link or a form, embedded in a representation that identifies a resource for future hypermedia interactions.  If the client engages in an interaction with the identified resource, the result may be a change to resource state and/or client state. [RESTful Design for IoT]()
+Hypermedia Control:  A component, such as a link or a form, embedded in a representation that identifies a resource for future hypermedia interactions.  If the client engages in an interaction with the identified resource, the result may be a change to resource state and/or client state. 
 
-Link: A hypermedia control that enables a client to navigate between resources and thereby change the client state.
+Link: A hypermedia control that enables a client to navigate between resources and thereby change the client state. 
 
-[RESTful Design for IoT]: https://tools.ietf.org/html/draft-irtf-t2trg-rest-iot-00#section-2
+Resource:  An item of interest identified by a URI.  Anything that can be named can be a resource.  A resource often encapsulates a piece of state in a system.  Typical resources in an IoT system can be, e.g., a sensor, the current value of a sensor, the location of a device, or the current state of an actuator. 
