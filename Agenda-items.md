@@ -10,6 +10,7 @@ May 17th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 Draft agenda:
 - WISHI hackathon continuation (Michael Koster)
 - [Terminology for layers](https://github.com/t2trg/wishi/wiki/Terminology-for-Layers) (Carsten)
+- Processing models for semantic data?
 - Review of wiki activities (Chairs)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
