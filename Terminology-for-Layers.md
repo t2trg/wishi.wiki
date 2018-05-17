@@ -99,7 +99,7 @@ data to be transferred between systems.
 
 However, data modeling also may be about "data at rest", i.e. a data
 store offered by one system.  Such a data store may be only
-retrievable/updateable as a whole, in which case the modeling of data
+retrievable/updatable as a whole, in which case the modeling of data
 transfers is sufficient.  However, some application provide a finer
 grained access protocol (or "API") to these data, modeling then is not
 just (or not really at all) about the data itself but on the
@@ -118,12 +118,12 @@ also starts addressing additional notifications.
 (YANG has recently started work on addressing data transfer oriented
 data modeling as well.  *TBD: write more about NMDA*)
 
-Database modeling languages (data description languages, "schema
+Database modeling languages (data definition languages, "schema
 languages") also describe data at rest.  These data can then be
 accessed or modified using a data manipulation language, which recurs
 on the items (relations [tables], columns, their data types, and
 relationships between tables) established by the schema language.  SQL
-continues to be the dominant standard for both data description and
+continues to be the dominant standard for both data definition and
 data manipulation in this space, "No-SQL" database designs
 notwithstanding.
 
@@ -146,7 +146,7 @@ hypermedia as the engine of application state.  (Obviously, "API
 languages" such as OpenAPI do want to provide some structure here.)
 
 The representations exchanged to retrieve and operate on resources are
-modeled using **media types**.  REST environnments often have a
+modeled using **media types**.  REST environments often have a
 plethora or these, based on quite different forms of modeling.  Again,
 "API languages" provide means to specify (or imply from the data
 modeling) some structure of these representations.
