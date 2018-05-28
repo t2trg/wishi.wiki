@@ -5,20 +5,19 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-May 17th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+June 4th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
-- How to integrate IoT with Energy (Bruce Nordman)
-- WISHI hackathon continuation (Michael Koster)
-- [Terminology for layers](https://github.com/t2trg/wishi/wiki/Terminology-for-Layers) (Carsten)
-- Processing models for semantic data?
+- Impact of JSON LD 1.1 work on Thing Descriptions (Matthias Kovatsch)
+- W3C plugfest and WISHI (Matthias Kovatsch)
+- WISHI hackathon at IETF 102 (Michael Koster)
 - Review of wiki activities (Chairs)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
 Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
 
-Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180517
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180604
 
 
 ### WISHI Hackathon #3
@@ -27,6 +26,20 @@ July 14-14. At IETF 102, Montreal: https://www.ietf.org/how/meetings/upcoming/10
 
 
 ## Past events
+
+### WISHI virtual meeting
+
+May 17th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+
+Draft agenda:
+- How to integrate IoT with Energy (Bruce Nordman)
+- WISHI hackathon continuation (Michael Koster)
+- [Terminology for layers](https://github.com/t2trg/wishi/wiki/Terminology-for-Layers) (Carsten)
+- Processing models for semantic data
+- Review of wiki activities (Chairs)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180517
+
 
 ### WISHI virtual meeting
 
