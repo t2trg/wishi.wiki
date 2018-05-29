@@ -8,7 +8,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 June 4th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
-- Impact of JSON LD 1.1 work on Thing Descriptions (Matthias Kovatsch)
+- Impact of JSON LD 1.1 work on Thing Descriptions (Matthias Kovatsch,
+  Carsten Bormann, TBD)
 - W3C plugfest and WISHI (Matthias Kovatsch)
 - WISHI hackathon at IETF 102 (Michael Koster)
 - Review of wiki activities (Chairs)
