@@ -9,7 +9,7 @@ June 18th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
 - WISHI hackathon at IETF 102 (Michael Koster)
-   - Topics for hackathon breakout discussions
+   - Topics for hackathon [breakout discussions](https://github.com/t2trg/wishi/wiki/Hackathon-Planning#wishi-breakout-discussions)
 - Using iot.schema.org with IPSO/LwM2M models (Michael / Ari)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
