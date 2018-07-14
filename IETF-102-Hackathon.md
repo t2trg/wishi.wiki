@@ -40,7 +40,7 @@ TBD
 # Resources
 ## Thing Directory
 
-http://upsq0.local:8070/
+http://upsq0.local:8070/ - Intel, running on local UP Squared gateway.
 
 http://129.192.70.97:8080/
 
