@@ -1,0 +1,66 @@
+# Logistics
+Time: July 14th & 15th, 9:00AM - late (EDT)
+
+Location: IETF meeting hotel (Fairmont Queen Elizabeth Montreal. Montreal, Canada). Room "Centre Ville"
+
+Remote participation: https://jitsi.tools.ietf.org/t2trg-wishi-hackathon-ietf102
+
+Etherpad: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf102
+
+Hackathon official Meetecho: TBD
+
+# Rough time plan
+
+## Saturday 14th
+
+| time     |  activity          |
+|----------|--------------------|
+| 9:00     | Setting up things  |
+| ->       | TBD                |
+
+## Sunday 15th
+
+| time     |  activity          |
+|----------|--------------------|
+| 9:00     | Hacking continues  |
+| 12:30    | lunch              |
+| 15:00    | Wrap-up, demos, presentations |
+| 16:00    | Hackathon ends     |
+
+
+# Network
+
+TBD
+
+# Resources
+## Thing Directory
+
+TBD
+
+# Tools used in Hackathon
+
+## CoAP clients 
+Copper CoAP client for Firefox: https://addons.mozilla.org/fi/firefox/addon/copper-270430/
+Requires older version of Firefox: https://support.mozilla.org/en-US/kb/install-older-version-of-firefox
+
+## LwM2M servers and clients
+
+Leshan: https://www.eclipse.org/leshan/
+
+(see more at https://github.com/t2trg/wishi/wiki/Implementations#oma-lightweightm2m)
+
+## Validators
+
+WoT TD validator: http://plugfest.thingweb.io/playground/
+
+# Proto setups
+
+## LwM2M WoT TD mapping proto
+
+Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. 
+
+Leshan LwM2M server: `coap://129.192.70.97`
+
+Web interface: `http://129.192.70.97:8081/`
+
+Leshan Client: TBD
