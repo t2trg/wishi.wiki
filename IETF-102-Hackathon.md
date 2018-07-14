@@ -72,8 +72,12 @@ WoT TD validator: http://plugfest.thingweb.io/playground/
 
 ## Camera
 
-http://core2.local:8081/api - TD
-http://core2.local:8081/api/frame - single frame
+* http://core2.local:8081/api - TD
+* http://core2.local:8081/api/frame - single frame
+
+## Speech Output
+
+* http://mxps.local:8085/api - TD
 
 ## LwM2M WoT TD mapping proto
 
