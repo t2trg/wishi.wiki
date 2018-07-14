@@ -78,5 +78,5 @@ Thing directory with TDs: `http://129.192.70.97:8080/`
 
 ## OCF TD Generator
 
-TO DO
+http://upsq0.local:8091/
  
