@@ -28,24 +28,20 @@ Hackathon official remote participation: https://trac.ietf.org/trac/ietf/meeting
 
 | time     |  activity          |
 |----------|--------------------|
-| 9:00     | Hacking continues  |
+| 9:00     | [Breakout discussions](https://mailarchive.ietf.org/arch/msg/t2trg/QG2P6kUzcdszAu3rBctN4NEdIas)  |
 | 12:30    | lunch              |
 | 15:00    | Wrap-up, demos, presentations |
 | 16:00    | Hackathon ends     |
 
-
-# Network
-
-TBD
 
 # Resources
 ## Thing Directory
 
 http://upsq0.local:8070/ - Intel, running on local UP Squared gateway.   OCF device TDs generated below are automatically registereid here with a short timeout.  There is no backing store: the graph is only held in memory.  Other non-Intel things are welcome to use this TDir if they want, however.
 
-http://129.192.70.97:8080/
+http://129.192.70.97:8080/ - Thingweb Directory hosted by Ericsson, accessible from Internet. TDs generated from LwM2M devices are registered here.
 
-Snapshot of the output: http://129.192.70.97/tdir-log.txt
+For debugging, snapshot of the output: http://129.192.70.97/tdir-log.txt
 
 # Tools used in Hackathon
 
