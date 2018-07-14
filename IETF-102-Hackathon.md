@@ -62,6 +62,8 @@ http://upsq0.local:8000/api/oic/res - Intel OCF devices, resource directory, via
 
 Example: http://192.168.1.241:8000/api/oic/a/temperature1?di=086d490d-90c6-4785-a677-c911bd2af919
 
+See also https://github.com/w3c/wot/blob/master/testing/online/intel.md; includes examples of how to interface to devices with curl, and how to access devices remotely.
+
 ## Validators
 
 WoT TD validator: http://plugfest.thingweb.io/playground/
