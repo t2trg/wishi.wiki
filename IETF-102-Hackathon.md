@@ -40,7 +40,7 @@ TBD
 # Resources
 ## Thing Directory
 
-TBD
+http://upsq0.local:8070/
 
 # Tools used in Hackathon
 
@@ -53,6 +53,10 @@ Requires older version of Firefox: https://support.mozilla.org/en-US/kb/install-
 Leshan: https://www.eclipse.org/leshan/
 
 (see more at https://github.com/t2trg/wishi/wiki/Implementations#oma-lightweightm2m)
+
+## OCF Devices
+
+http://upsq0.local:8000/api/oic/res
 
 ## Validators
 
@@ -71,3 +75,8 @@ Web interface: `http://129.192.70.97:8081/`
 Leshan Client: `coap://31.133.155.139:51234`
 
 Thing directory with TDs: `http://129.192.70.97:8080/`
+
+## OCF TD Generator
+
+TO DO
+ 
