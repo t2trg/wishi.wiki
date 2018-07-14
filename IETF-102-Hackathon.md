@@ -82,5 +82,5 @@ Thing directory with TDs: http://129.192.70.97:8080/
 
 ## OCF TD Generator
 
-http://upsq0.local:8091/
+http://upsq0.local:8091/ - Dynamically scans OCF devices, reads OCF metadata, generates TDs, registers TDs with Thing Directory.  This link talks directly to the service and returns the results of the last scan.  Since it is dynamic, note that it might occasionally return an empty list if the OCF resource directory was slow to respond.
  
