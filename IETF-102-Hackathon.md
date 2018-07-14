@@ -12,6 +12,7 @@ Hackathon official remote participation: https://trac.ietf.org/trac/ietf/meeting
 # Background info
 
 * https://github.com/t2trg/wishi/blob/master/slides/WISHI-Hackathon-June18.pdf
+* https://github.com/t2trg/wishi/blob/master/slides/wishi-ietf102-june04-hackathon.pdf
 
 # Rough time plan
 
