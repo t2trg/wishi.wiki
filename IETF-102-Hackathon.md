@@ -40,7 +40,7 @@ TBD
 # Resources
 ## Thing Directory
 
-http://upsq0.local:8070/ - Intel, running on local UP Squared gateway.
+http://upsq0.local:8070/ - Intel, running on local UP Squared gateway.   OCF device TDs generated below are automatically registereid here with a short timeout.  There is no backing store: the graph is only held in memory.  Other non-Intel things are welcome to use this TDir if they want, however.
 
 http://129.192.70.97:8080/
 
