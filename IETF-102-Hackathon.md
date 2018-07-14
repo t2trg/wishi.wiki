@@ -7,7 +7,7 @@ Remote participation: https://jitsi.tools.ietf.org/t2trg-wishi-hackathon-ietf102
 
 Etherpad: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf102
 
-Hackathon official Meetecho: TBD
+Hackathon official remote participation: https://trac.ietf.org/trac/ietf/meeting/wiki/102hackathon#Remoteparticipation
 
 # Background info
 
