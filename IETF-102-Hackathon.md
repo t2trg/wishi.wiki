@@ -60,6 +60,8 @@ Leshan: https://www.eclipse.org/leshan/
 
 http://upsq0.local:8000/api/oic/res
 
+Example: http://192.168.1.241:8000/api/oic/a/temperature1?di=086d490d-90c6-4785-a677-c911bd2af919
+
 ## Validators
 
 WoT TD validator: http://plugfest.thingweb.io/playground/
