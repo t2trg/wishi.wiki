@@ -68,6 +68,11 @@ WoT TD validator: http://plugfest.thingweb.io/playground/
 
 # Proto setups
 
+## Camera
+
+http://core2.local:8081/api - TD
+http://core2.local:8081/api/frame - single frame
+
 ## LwM2M WoT TD mapping proto
 
 Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. Annotate the TD with iotschema.org semantics.
