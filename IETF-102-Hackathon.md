@@ -45,6 +45,8 @@ http://upsq0.local:8070/ - Intel, running on local UP Squared gateway.   OCF dev
 
 http://129.192.70.97:8080/
 
+Snapshot of the output: http://129.192.70.97/tdir-log.txt
+
 # Tools used in Hackathon
 
 ## CoAP clients 
