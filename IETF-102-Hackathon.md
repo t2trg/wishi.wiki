@@ -62,10 +62,12 @@ WoT TD validator: http://plugfest.thingweb.io/playground/
 
 ## LwM2M WoT TD mapping proto
 
-Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. 
+Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. Annotate the TD with iotschema.org semantics.
 
 Leshan LwM2M server: `coap://129.192.70.97`
 
 Web interface: `http://129.192.70.97:8081/`
 
-Leshan Client: TBD
+Leshan Client: `coap://31.133.155.139:51234`
+
+Thing directory with TDs: `http://129.192.70.97:8080/`
