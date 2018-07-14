@@ -21,7 +21,7 @@ Hackathon official remote participation: https://trac.ietf.org/trac/ietf/meeting
 | time     |  activity          |
 |----------|--------------------|
 | 9:00     | Setting up things  |
-| ->       | TBD                |
+| 11:00    | Around the table presos of things we are hacking with   |
 
 ## Sunday 15th
 
