@@ -42,6 +42,8 @@ TBD
 
 http://upsq0.local:8070/
 
+http://129.192.70.97:8080/
+
 # Tools used in Hackathon
 
 ## CoAP clients 
@@ -74,7 +76,7 @@ Web interface: `http://129.192.70.97:8081/`
 
 Leshan Client: `coap://31.133.155.139:51234`
 
-Thing directory with TDs: `http://129.192.70.97:8080/`
+Thing directory with TDs: http://129.192.70.97:8080/
 
 ## OCF TD Generator
 
