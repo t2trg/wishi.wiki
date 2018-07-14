@@ -2,7 +2,8 @@ This page will collect information about future WISHI Hackathons.
 
 # Montreal IETF 102 (July 14-15)
 
-We will have semantic interop hacking and test event at the IETF 102 hackathon.
+We will have semantic interop hacking and test event at the IETF 102 hackathon:
+https://github.com/t2trg/wishi/wiki/IETF-102-Hackathon
 
 **Participants (physical or virtual) Please fill out the questionnaire**:
 https://github.com/t2trg/wishi/wiki/Hackathon--Participant-Questionnaire
