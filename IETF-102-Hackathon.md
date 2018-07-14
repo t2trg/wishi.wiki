@@ -9,6 +9,10 @@ Etherpad: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf102
 
 Hackathon official Meetecho: TBD
 
+# Background info
+
+* https://github.com/t2trg/wishi/blob/master/slides/WISHI-Hackathon-June18.pdf
+
 # Rough time plan
 
 ## Saturday 14th
