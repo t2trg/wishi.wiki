@@ -5,18 +5,18 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-July 5th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+September 17/20th (TBD) 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
-- WISHI hackathon at IETF 102 (Michael Koster)
-- iot.schema.org with IPSO/LwM2M and OCF models (Michael / Ari)
-- datamodel translation implementations (Ari)
+- Adding semantics to existing (instances of) data
+- Future WISHI focus areas
+- WISHI plans for IETF 103 
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
 Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
 
-Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180705
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180920
 
 
 ### WISHI Hackathon #3
@@ -25,6 +25,18 @@ July 14-15th. At IETF 102, Montreal: https://www.ietf.org/how/meetings/upcoming/
 
 
 ## Past events
+
+### WISHI virtual meeting
+
+July 5th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+
+Agenda:
+- WISHI hackathon at IETF 102 (Michael Koster)
+- iot.schema.org with IPSO/LwM2M and OCF models (Michael / Ari)
+- datamodel translation implementations (Ari)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180705
+
 
 ### WISHI virtual meeting
 
