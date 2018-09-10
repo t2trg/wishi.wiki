@@ -19,9 +19,9 @@ Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180920
 
 
-### WISHI Hackathon #3
+### WISHI Hackathon #4?
 
-July 14-15th. At IETF 102, Montreal: https://www.ietf.org/how/meetings/upcoming/102/
+Potentially at the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
 
 
 ## Past events
