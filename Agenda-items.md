@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-September 17/20th (TBD) 7:00-8:30 AM PDT (16:00-17:30 CEST)
+September 20th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
 - Adding semantics to existing (instances of) data
