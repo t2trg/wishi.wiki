@@ -9,6 +9,10 @@ September 20th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
 - Adding semantics to existing (instances of) data
+  - iot.schema.org definitions for semantic annotation (Michael Koster)
+  - Semantic Style Sheets (Carsten Bormann)
+  - Declarative Data Conversion for JSON (Klaus Hartke)
+  - LwM2M-WoT integration with iot.schema.org semantics (Ari Keränen)
 - Future WISHI focus areas
 - WISHI plans for IETF 103 
 
