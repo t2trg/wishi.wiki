@@ -5,9 +5,45 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-September 20th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+October 1st 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
+- TBD
+- WISHI plans for IETF 103 
+
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181001
+
+
+### WISHI virtual meeting
+
+October 11th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+
+Draft agenda:
+- TBD
+- WISHI plans for IETF 103 
+
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181011
+
+### WISHI Hackathon #4
+
+At the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
+
+
+## Past events
+
+### WISHI virtual meeting
+
+September 20th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+
+Agenda:
 - Adding semantics to existing (instances of) data
   - iot.schema.org definitions for semantic annotation (Michael Koster)
   - Semantic Style Sheets (Carsten Bormann)
@@ -16,19 +52,7 @@ Draft agenda:
 - Future WISHI focus areas
 - WISHI plans for IETF 103 
 
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
-
-Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
-
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20180920
-
-
-### WISHI Hackathon #4?
-
-Potentially at the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
-
-
-## Past events
 
 ### WISHI virtual meeting
 
