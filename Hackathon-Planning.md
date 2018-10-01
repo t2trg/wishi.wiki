@@ -2,7 +2,7 @@ This page will collect information about future WISHI Hackathons.
 
 # Bangkok IETF 103 (Nov 2-3)
 
-We will have semantic interop hacking and test event at the IETF 102 hackathon:
+We will have semantic interop hacking and test event at the IETF 103 hackathon:
 https://github.com/t2trg/wishi/wiki/IETF-103-Hackathon
 
 **Participants (physical or virtual) Please fill out the questionnaire**:
