@@ -5,23 +5,6 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-October 1st 7:00-8:30 AM PDT (16:00-17:30 CEST)
-
-Draft agenda:
-- Adding semantics to existing (instances of) data
-- WISHI plans for IETF 103
-  - [Gathering hackathon info](https://github.com/t2trg/wishi/wiki/IETF-103-Hackathon)
-  - [Update to the planning page](https://github.com/t2trg/wishi/wiki/Hackathon-Planning)
-
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
-
-Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
-
-Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181001
-
-
-### WISHI virtual meeting
-
 October 11th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
@@ -40,6 +23,18 @@ At the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
 
 
 ## Past events
+
+### WISHI virtual meeting
+
+October 1st 7:00-8:30 AM PDT (16:00-17:30 CEST)
+
+Draft agenda:
+- Adding semantics to existing (instances of) data
+- WISHI plans for IETF 103
+  - [Gathering hackathon info](https://github.com/t2trg/wishi/wiki/IETF-103-Hackathon)
+  - [Update to the planning page](https://github.com/t2trg/wishi/wiki/Hackathon-Planning)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181001
 
 ### WISHI virtual meeting
 
