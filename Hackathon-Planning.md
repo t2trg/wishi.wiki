@@ -14,7 +14,8 @@ Background material: TBD
 
 ## WISHI breakout discussions
 
-TBD: shall we have breakouts?
+Draft plan:
+* Semantics and engineering principles
 
 ## Planning Notes
 
