@@ -9,7 +9,7 @@ October 11th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
 - Notes on Semantics and Engineering Principles (Michael, Ari, et al)
-- WISHI plans for IETF 103 
+- WISHI hackathon plans for IETF 103 
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
