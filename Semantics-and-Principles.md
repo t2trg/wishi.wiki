@@ -4,6 +4,10 @@ Notes from the discussions in the [WISHI calls and events](https://github.com/t2
 
 ## Terminology
 
+Feature of Interest: general concept in the O&M ontology used to denote some physical feature from which an observation was obtained (in SSN, a sensor observes a property of a FoI) [WISHI-20180219] (https://github.com/t2trg/wishi/blob/master/slides/Wishi-Interop-19022018.pdf)
+
+Annotation: semantic metadata that applications	can use in discovery and configuration [WISHI-20180920](https://github.com/t2trg/wishi/blob/master/slides/iotschema-wishi-20092018.pdf)
+
 For more terms see: https://github.com/t2trg/wishi/wiki/Glossary-of-Terms
 
 ## Semantics benefits
