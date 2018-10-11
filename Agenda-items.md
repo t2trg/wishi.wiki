@@ -8,6 +8,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 October 11th 7:00-8:30 AM PDT (16:00-17:30 CEST)
 
 Draft agenda:
+- Attaching semantics: T2TRG PoC (Carsten)
 - Notes on Semantics and Engineering Principles (Michael, Ari, et al)
 - WISHI hackathon plans for IETF 103 
 
