@@ -10,7 +10,9 @@ Names: Ari Keränen (?), Michael McCool (notes from the workshop)
 
 ### Semantic inteoperability
 
-Semantic interoperability: "enabling different agents, services, and applications to exchange information, data and knowledge in a meaningful way, on and off the Web." [Semantic Integration & Interoperability Using RDF and OWL](https://www.w3.org/2001/sw/BestPractices/OEP/SemInt/)
+"Semantic interoperability means enabling different agents, services, and applications to exchange information, data and knowledge in a meaningful way, on and off the Web." [Semantic Integration & Interoperability Using RDF and OWL](https://www.w3.org/2001/sw/BestPractices/OEP/SemInt/)
+
+"Semantic interoperability is the ability to interpret the meaning of the exchanged data unambiguously as information in the appropriate context. However, the goal of the connectivity function is limited to provide syntactic interoperability between participating endpoints." [The Industrial Internet of Things Volume G5: Connectivity Framework](https://www.iiconsortium.org/pdf/IIC_PUB_G5_V1.0_PB_20170228.pdf)
 
 
 ## Hypermedia
