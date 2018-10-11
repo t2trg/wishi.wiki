@@ -10,6 +10,13 @@ Annotation: semantic metadata that applications	can use in discovery and configu
 
 For more terms see: https://github.com/t2trg/wishi/wiki/Glossary-of-Terms
 
+## Engineering principles and architectural constraints
+
+Normalizing interaction models.
+
+Narrow waist with semantics. Only few semantic categories instead of large amount.
+
+
 ## Semantics benefits
 
 Semantic interoperability has practical value in automating interactions. It can be used to discover things and automate interactions.
