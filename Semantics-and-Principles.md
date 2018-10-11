@@ -1,12 +1,14 @@
 # Notes on Semantics and Engineering Principles
 
+Notes from the discussions in the [WISHI calls and events](https://github.com/t2trg/wishi/wiki/Agenda-items#past-events) on semantic interoperability.
+
 ## Terminology
 
 For more terms see: https://github.com/t2trg/wishi/wiki/Glossary-of-Terms
 
 ## Semantics benefits
 
-Semantic interoperability has practical value in automating interactions. It can be used to discover things and automate interactions. 
+Semantic interoperability has practical value in automating interactions. It can be used to discover things and automate interactions.
 
 ### Semantic APIs
 
