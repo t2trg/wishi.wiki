@@ -5,6 +5,11 @@ This page will collect information about future WISHI Hackathons.
 We will have semantic interop hacking and test event at the IETF 103 hackathon:
 https://github.com/t2trg/wishi/wiki/IETF-103-Hackathon
 
+Planned hacking topics:
+* CoRAL and hypermedia for IoT
+* WoT and iotschema enabling interoperability across ecosystems
+
+
 **Participants (physical or virtual) Please fill out the questionnaire**:
 https://github.com/t2trg/wishi/wiki/Hackathon--Participant-Questionnaire
 
