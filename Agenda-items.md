@@ -21,6 +21,8 @@ Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181025
 
 At the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
 
+For latest plans, see https://github.com/t2trg/wishi/wiki/Hackathon-Planning
+
 
 ## Past events
 
