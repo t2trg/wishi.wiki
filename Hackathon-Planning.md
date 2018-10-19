@@ -23,6 +23,7 @@ Background material: TBD
 
 Draft plan:
 * Semantics and engineering principles
+* Hypermedia and actuation (with forms, links, etc.) for IoT
 
 ## Planning Notes
 
