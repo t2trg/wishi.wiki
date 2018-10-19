@@ -5,10 +5,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-October 25th 7:00-8:30 AM PDT (16:00-17:30 CEST)
+October 25th 8:00-9:00 AM PDT (17:00-18:00 CEST)
 
 Draft agenda:
-- TBD
+- JSON-LD and Web of Things reflections
 - WISHI hackathon plans for IETF 103 
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
