@@ -11,6 +11,7 @@ Draft agenda:
 - JSON-LD and Web of Things reflections
 - WISHI hackathon plans for IETF 103
   - Setting up on-line services before hackathon
+  - What implementations will we have at the hackathon?
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
