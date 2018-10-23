@@ -23,3 +23,8 @@ Hypermedia Control:  A component, such as a link or a form, embedded in a repres
 Link: A hypermedia control that enables a client to navigate between resources and thereby change the client state. 
 
 Resource:  An item of interest identified by a URI.  Anything that can be named can be a resource.  A resource often encapsulates a piece of state in a system.  Typical resources in an IoT system can be, e.g., a sensor, the current value of a sensor, the location of a device, or the current state of an actuator. 
+
+## TODO terms
+
+* Language (Type-X grammars, etc.) -- or more specific terms [[WISHI-20181011](https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181011)]
+
