@@ -12,6 +12,7 @@ Draft agenda:
 - WISHI hackathon plans for IETF 103
   - Setting up on-line services before hackathon
   - What implementations will we have at the hackathon?
+- An approach for annotating data (Michael Koster)
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
