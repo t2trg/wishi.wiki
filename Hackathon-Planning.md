@@ -24,6 +24,7 @@ Background material: TBD
 Draft plan:
 * Semantics and engineering principles
 * Hypermedia and actuation (with forms, links semantics, etc.) for IoT
+* Attaching semantics to binary data 
 
 ## Planning Notes
 
