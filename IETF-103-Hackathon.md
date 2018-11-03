@@ -1,6 +1,6 @@
 # Logistics
 
-TBD
+Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf103
 
 
 # Resources
