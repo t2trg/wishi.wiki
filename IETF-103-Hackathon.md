@@ -28,6 +28,10 @@ Debug output: http://129.192.70.97/leshan-log.txt
 
 ## CoAP clients 
 
+### CoAP shell
+
+Interactive, command line interface for interacting with CoAP enabled servers: https://github.com/tzolov/coap-shell
+
 ### Copper CoAP client
 
 This requires old version (55) of Firefox.
