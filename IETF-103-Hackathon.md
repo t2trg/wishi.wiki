@@ -1,7 +1,12 @@
 # Logistics
 
-Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf103
+When: November 3rd and 4th, 2018
 
+Where: Mariott Marquis Queen's Park
+
+Room: Sala Thai Ballroom
+
+Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf103
 
 # Resources
 
