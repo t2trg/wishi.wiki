@@ -12,9 +12,13 @@ Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf103
 
 ## Thing Directory
 
-http://129.192.70.97:8080/ - Thingweb Directory hosted by Ericsson, accessible from Internet. TDs generated from LwM2M devices are registered here.
+http://129.192.70.97:8080/ - Thingweb Directory v0.9 hosted by Ericsson, accessible from Internet. TDs generated from LwM2M devices are registered here.
 
 For debugging, snapshot of the output: http://129.192.70.97/tdir-log.txt
+
+WoT plugfest Thing Directory (latest Thing Directory version):
+
+http://plugfest.thingweb.io:8081/
 
 ## LwM2M management server
 
