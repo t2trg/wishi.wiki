@@ -58,16 +58,21 @@ Leshan: https://www.eclipse.org/leshan/
 
 (see more at https://github.com/t2trg/wishi/wiki/Implementations#oma-lightweightm2m)
 
-## OCF Devices
-
-TBD
-
 ## Validators
 
 WoT TD validator: http://plugfest.thingweb.io/playground/
 
 # Proto setups
 
+## Lights
+
+Philips Hue light (as seen in the remote participation Jitsi): http://31.130.239.203/
+
+Username: `14NaBIsEyoNSdU21KnsQHZzTUToNVWYQWhmj4xIG`
+
+For example, to turn the light on: `curl -X PUT http://31.130.239.203/api/14NaBIsEyoNSdU21KnsQHZzTUToNVWYQWhmj4xIG/lights/1/state -d '{"on": true}'`
+
+For details, see [Hue API](https://developers.meethue.com/documentation/core-concepts)
 
 ## LwM2M WoT TD mapping proto
 
