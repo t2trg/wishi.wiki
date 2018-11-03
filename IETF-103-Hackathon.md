@@ -86,7 +86,7 @@ Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD
 
 See [resources above](#resources) for TDir and LwM2M MS addresses.
 
-Leshan Client: TBD
+Leshan Client: `coap://31.133.136.138:51234`
 
 
 ## Some Exposed Things 
