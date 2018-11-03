@@ -11,6 +11,14 @@ http://129.192.70.97:8080/ - Thingweb Directory hosted by Ericsson, accessible f
 
 For debugging, snapshot of the output: http://129.192.70.97/tdir-log.txt
 
+## LwM2M management server
+
+Leshan LwM2M management server: `coap://129.192.70.97`
+
+Web interface: http://129.192.70.97:8081/
+
+Debug output: http://129.192.70.97/leshan-log.txt
+
 # Tools used in Hackathon
 
 ## CoAP clients 
@@ -38,13 +46,10 @@ WoT TD validator: http://plugfest.thingweb.io/playground/
 
 Idea: Make WoT servient interact with standard LwM2M client by generating WoT TD(s) out of LwM2M clients registered to LwM2M server. Annotate the TD with iotschema.org semantics.
 
-Leshan LwM2M server: `coap://129.192.70.97`
-
-Web interface: `http://129.192.70.97:8081/`
+See [resources above](#resources) for TDir and LwM2M MS addresses.
 
 Leshan Client: TBD
 
-Thing directory with TDs: http://129.192.70.97:8080/
 
 ## Some Exposed Things 
 
