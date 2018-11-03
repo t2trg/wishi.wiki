@@ -46,3 +46,8 @@ Leshan Client: TBD
 
 Thing directory with TDs: http://129.192.70.97:8080/
 
+## Some Exposed Things 
+
+https://github.com/mjkoster/wot-plugfest/tree/master/wishi-103/TD
+
+These are reachable over the internet except for the hue light, which is an example of a TD that can be used by node-wot
