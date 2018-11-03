@@ -20,6 +20,12 @@ WoT plugfest Thing Directory (latest Thing Directory version):
 
 http://plugfest.thingweb.io:8081/
 
+Tiny Thing Directory implementation:
+
+http://129.192.70.97:8082
+
+Accepts any JSON POSTed to `/td/` over HTTP. Returns the created location in payload.
+
 ## LwM2M management server
 
 Leshan LwM2M management server: `coap://129.192.70.97`
