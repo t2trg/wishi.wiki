@@ -20,11 +20,11 @@ WoT plugfest Thing Directory (latest Thing Directory version):
 
 http://plugfest.thingweb.io:8081/
 
-Tiny Thing Directory implementation:
+Tiny Thing Directory implementation based on Node-WoT:
 
 http://129.192.70.97:8082
 
-Accepts any JSON POSTed to `/td/` over HTTP. Returns the created location in payload.
+Accepts any JSON (e.g., TD) POSTed to `/actions/td/` over HTTP. Stores the TD and returns the created location in payload.
 
 ## LwM2M management server
 
