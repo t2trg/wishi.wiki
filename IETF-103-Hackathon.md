@@ -22,8 +22,8 @@ Debug output: http://129.192.70.97/leshan-log.txt
 # Tools used in Hackathon
 
 ## CoAP clients 
-Copper CoAP client for Firefox: https://addons.mozilla.org/fi/firefox/addon/copper-270430/
-Requires older version of Firefox: https://support.mozilla.org/en-US/kb/install-older-version-of-firefox
+Copper CoAP client (requires old version of Firefox):
+https://github.com/mkovatsc/Copper#alternatives
 
 ## LwM2M servers and clients
 
