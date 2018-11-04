@@ -4,6 +4,8 @@ IoT leads to a sea of data and a sea of knobs.  How can we find the specific dat
 
 Example: Find the CO2 concentration in room X, find actuators that can control airflow, select actuators with respect to the extent of their effect on the CO2 concentration and with respect to their side effects.
 
+Analogy: Capturing an alien space capsule and trying to make sense of all the indicators and actuators on its cockpit.
+
 # What are the objectives for the solution?
 
 Humans can reason about web pages; the semantic information shall enable a machine to make the same kind of determination about what to do and how
