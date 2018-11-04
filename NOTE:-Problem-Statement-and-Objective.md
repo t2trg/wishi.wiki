@@ -15,3 +15,5 @@ This also includes the ability for humans to make their preferences known to the
 System perspective: decouple from protocols and implementations; system can be robust against new variants of these
 
 Modular construction, i.e., define abstractions for interaction patterns (not just properties, events, actions); shouldn't have to create a whole new application for each use
+
+Semantics for data vs. high level semantics for things working/results of actions (e.g., HTTP 200, CoAP 2.05, MQTT [what?])
