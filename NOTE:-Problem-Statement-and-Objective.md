@@ -16,4 +16,4 @@ System perspective: decouple from protocols and implementations; system can be r
 
 Modular construction, i.e., define abstractions for interaction patterns (not just properties, events, actions); shouldn't have to create a whole new application for each use
 
-Semantics for data vs. high level semantics for things working/results of actions (e.g., HTTP 200, CoAP 2.05, MQTT [what?])
+Semantics for data vs. high level semantics for things working/results of actions (e.g., HTTP 200, CoAP 2.05, MQTT [what?]) -- engineering principle: there should be a visible result (think: closure)
