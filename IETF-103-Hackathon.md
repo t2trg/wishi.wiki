@@ -24,7 +24,7 @@ Tiny Thing Directory implementation based on Node-WoT:
 
 http://129.192.70.97:8082
 
-Accepts any JSON (e.g., TD) POSTed to `/actions/td/` over HTTP. Stores the TD and returns the created location in payload.
+Accepts any JSON (e.g., TD) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the TD and returns the created location in payload.
 
 ## LwM2M management server
 
