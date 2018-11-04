@@ -7,3 +7,5 @@ Example: Find the CO2 concentration in room X, find actuators that can control a
 # What are the objectives for the solution?
 
 Humans can reason about web pages; the semantic information shall enable a machine to make the same kind of determination about what to do and how
+
+This also includes the ability for humans to make their preferences known to the machines
