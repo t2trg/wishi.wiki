@@ -2,4 +2,6 @@
 
 IoT leads to a sea of data and a sea of knobs.  How can we find the specific data that we are interested in, the specific meaning of the information provided, the knobs we can use to generate a specific effect, and the specifics of the effect of a knob?
 
+Example: Find the CO2 concentration in room X, find actuators that can control airflow, select actuators with respect to the extent of their effect on the CO2 concentration and with respect to their side effects.
+
 # What are the objectives for the solution?
