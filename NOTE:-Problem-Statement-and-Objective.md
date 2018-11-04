@@ -9,3 +9,9 @@ Example: Find the CO2 concentration in room X, find actuators that can control a
 Humans can reason about web pages; the semantic information shall enable a machine to make the same kind of determination about what to do and how
 
 This also includes the ability for humans to make their preferences known to the machines
+
+# Perspectives
+
+System perspective: decouple from protocols and implementations; system can be robust against new variants of these
+
+Modular construction, i.e., define abstractions for interaction patterns (not just properties, events, actions); shouldn't have to create a whole new application for each use
