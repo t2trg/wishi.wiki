@@ -3,6 +3,22 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+### WISHI virtual meeting (TBD) 
+
+Will continue after the IETF 103. Exact time and date for the next call TBD.
+
+Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+
+Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
+
+## Past events
+
+### WISHI Hackathon #4
+
+At the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
+
+For latest plans, see https://github.com/t2trg/wishi/wiki/Hackathon-Planning
+
 ### WISHI virtual meeting
 
 October 25th 8:00-9:00 AM PDT (17:00-18:00 CEST)
@@ -14,20 +30,7 @@ Draft agenda:
   - What implementations will we have at the hackathon?
 - An approach for annotating data (Michael Koster)
 
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
-
-Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
-
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181025
-
-### WISHI Hackathon #4
-
-At the IETF 103, Bangkok: https://www.ietf.org/how/meetings/103/
-
-For latest plans, see https://github.com/t2trg/wishi/wiki/Hackathon-Planning
-
-
-## Past events
 
 ### WISHI virtual meeting
 
