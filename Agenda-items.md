@@ -3,9 +3,14 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-### WISHI virtual meeting (TBD) 
+### WISHI virtual meeting 
 
-Will continue after the IETF 103. Exact time and date for the next call TBD.
+December 13th 7:00-8:30 AM PST (16:00-17:30 CET)
+
+Draft agenda:
+- Hypermedia discussion for common information model summary (Klaus Hartke)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181213
 
 Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
 
