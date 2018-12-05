@@ -13,9 +13,11 @@ Draft agenda:
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181213
 
-Join the call here: https://jitsi.tools.ietf.org/t2trg-wishi
+[WebEx link](https://ietf.webex.com/ietf/j.php?MTID=ma3eb5ebad211e3ff203ebf84dc358df7)
 
-Dial-in details: https://jitsi.tools.ietf.org/static/dialInInfo.html?room=t2trg-wishi
+Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
+
+Meeting number (access code): 645 707 422 
 
 ## Past events
 
