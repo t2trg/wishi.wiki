@@ -9,6 +9,7 @@ December 13th 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
 - Hypermedia discussion for common information model summary (Klaus Hartke)
+- [Splot Object Model](https://www.ietf.org/mail-archive/web/t2trg/current/msg00829.html) introduction (Robert Quattlebaum)
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181213
 
