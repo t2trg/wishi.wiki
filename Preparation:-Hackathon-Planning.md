@@ -1,6 +1,6 @@
 This page will collect information about future WISHI Hackathons.
 
-# Prague IETF 104 (March 22-23)
+# Prague IETF 104 (March 23-24)
 
 We will have semantic interop hacking and test event at the IETF 104 hackathon:
 https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon
