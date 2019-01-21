@@ -1,30 +1,24 @@
 This page will collect information about future WISHI Hackathons.
 
-# Bangkok IETF 103 (Nov 2-3)
+# Prague IETF 104 (March 22-23)
 
-We will have semantic interop hacking and test event at the IETF 103 hackathon:
-https://github.com/t2trg/wishi/wiki/IETF-103-Hackathon
+We will have semantic interop hacking and test event at the IETF 104 hackathon:
+https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon
 
 Planned hacking topics:
 * CoRAL and hypermedia for IoT
 * WoT and iotschema enabling interoperability across ecosystems
 
 
-**Participants (physical or virtual) Please fill out the questionnaire**:
-https://github.com/t2trg/wishi/wiki/Hackathon--Participant-Questionnaire
+Remember to register to the hackathon: https://www.ietf.org/registration/ietf104/hackathonregistration.py
 
-Remember to register to the hackathon: https://www.ietf.org/registration/ietf103/hackathonregistration.py
-
-For other T2TRG activities at IETF 103 see also [T2TRG Summary meeting](https://github.com/t2trg/2018-ietf103) and [Friday work meeting](https://github.com/t2trg/2018-11-bangkok).
+For other T2TRG activities at IETF 104 see also [T2TRG Summary meeting](https://github.com/t2trg/2019-ietf104).
 
 Background material: TBD
 
 ## WISHI breakout discussions
 
-Draft plan:
-* Semantics and engineering principles
-* Hypermedia and actuation (with forms, links semantics, etc.) for IoT
-* Attaching semantics to binary data 
+Draft plan: TBD
 
 ## Planning Notes
 
