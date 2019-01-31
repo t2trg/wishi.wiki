@@ -5,6 +5,25 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting 
 
+February 5th 7:00-8:30 AM PST (16:00-17:30 CET)
+
+Draft agenda:
+- Adding semantics to existing instances of data (Ivaylo et al)
+- Data model component re-usability (Ari et al)
+- Planning for IETF 104 (all)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190205
+
+[WebEx link](TBD)
+
+Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
+
+Meeting number (access code): TBD
+
+## Past events
+
+### WISHI virtual meeting 
+
 January 17th 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
@@ -13,14 +32,6 @@ Draft agenda:
 - planning for WISHI @ IETF 104 (all)
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190117
-
-[WebEx link](https://ietf.webex.com/ietf/j.php?MTID=m8ca8f0e2e474a25d5bf806db9625aae4)
-
-Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
-
-Meeting number (access code): 644 895 359
-
-## Past events
 
 ### WISHI virtual meeting 
 
