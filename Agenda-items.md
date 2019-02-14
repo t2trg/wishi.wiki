@@ -5,6 +5,23 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting 
 
+February 21st 7:00-8:30 AM PST (16:00-17:30 CET)
+
+Draft agenda:
+- Planning for IETF 104 (all)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190221
+
+[WebEx link](TBD)
+
+Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
+
+Meeting number (access code): TBD
+
+## Past events
+
+### WISHI virtual meeting 
+
 February 5th 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
@@ -13,14 +30,6 @@ Draft agenda:
 - Planning for IETF 104 (all)
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190205
-
-[WebEx link](https://ietf.webex.com/ietf/j.php?MTID=me6cae38a8e153d2fe8d9fc866754e5fd)
-
-Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
-
-Meeting number (access code): 642 109 693
-
-## Past events
 
 ### WISHI virtual meeting 
 
