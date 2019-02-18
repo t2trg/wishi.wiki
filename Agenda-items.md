@@ -8,6 +8,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 February 21st 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
+- Exposing more structured media types in hypermedia exchanges (Carsten)
 - Planning for IETF 104 (all)
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190221
