@@ -9,7 +9,8 @@ February 21st 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
 - Exposing more structured media types in hypermedia exchanges (Carsten)
-- Planning for IETF 104 (all)
+- Parsing and translating binary data 
+- [Planning for IETF 104](https://github.com/t2trg/2019-ietf104#other-t2trg-activities-at-ietf-104) (all)
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190221
 
