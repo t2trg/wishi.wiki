@@ -14,11 +14,11 @@ Draft agenda:
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190221
 
-[WebEx link](TBD)
+[WebEx link](https://ietf.webex.com/ietf/j.php?MTID=mae875ad5fec3b5e7a0ecd04f71f53275)
 
 Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
 
-Meeting number (access code): TBD
+Meeting number (access code): 643 667 220
 
 ## Past events
 
