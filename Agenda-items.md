@@ -5,6 +5,24 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting 
 
+March 4th 7:00-8:30 AM PST (16:00-17:30 CET)
+
+Draft agenda:
+- Parsing and translating binary data (Carsten)
+- [Planning for WISHI at IETF 104](https://github.com/t2trg/2019-ietf104#other-t2trg-activities-at-ietf-104) (all)
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190304
+
+[WebEx link](TBD)
+
+Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
+
+Meeting number (access code): 643 667 220
+
+## Past events
+
+### WISHI virtual meeting 
+
 February 21st 7:00-8:30 AM PST (16:00-17:30 CET)
 
 Draft agenda:
@@ -13,14 +31,6 @@ Draft agenda:
 - [Planning for IETF 104](https://github.com/t2trg/2019-ietf104#other-t2trg-activities-at-ietf-104) (all)
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190221
-
-[WebEx link](https://ietf.webex.com/ietf/j.php?MTID=mae875ad5fec3b5e7a0ecd04f71f53275)
-
-Join by phone: 1-650-479-3208 Call-in toll number (US/Canada)
-
-Meeting number (access code): 643 667 220
-
-## Past events
 
 ### WISHI virtual meeting 
 
