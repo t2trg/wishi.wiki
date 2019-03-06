@@ -8,7 +8,7 @@ https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon
 Planned hacking topics:
 * CoRAL and hypermedia for IoT
 * WoT and iotschema enabling interoperability across ecosystems
-
+* Extracting iotschema vocabularies from existing data models
 
 Remember to register to the hackathon: https://www.ietf.org/registration/ietf104/hackathonregistration.py
 
