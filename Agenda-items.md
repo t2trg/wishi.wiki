@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting 
 
-March 18th 7:00-8:30 AM PST (16:00-17:30 CET)
+March 18th 8:00-9:30 AM PDT (16:00-17:30 CET)
 
 Draft agenda:
 - Parsing and translating binary data continued
