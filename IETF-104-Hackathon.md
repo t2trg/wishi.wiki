@@ -26,7 +26,7 @@ TD implementation based on Node-WoT:
 
 http://129.192.70.97:8082
 
-Accepts any JSON (e.g., TD) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the TD and returns the created location in payload.
+Accepts any JSON (e.g., a Thing Description) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the JSON document and returns the new resource's location (path) in payload. Resource location is created based on the value of the "id" field (if any) in the JSON document.
 
 Web UI for posting Thing Descriptions to Tiny-TDIR:
 
