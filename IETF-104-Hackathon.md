@@ -41,6 +41,8 @@ http://129.192.70.97:8084/
 
 Information about things in the Tiny-TDIR: http://129.192.70.97:8082/tiny-tdir/
 
+Same with pretty print JSON: https://jsonformatter.org/json-pretty-print/?url=http://129.192.70.97:8082/tiny-tdir/
+
 ## LwM2M management server
 
 Leshan LwM2M management server: `coap://129.192.70.97`
