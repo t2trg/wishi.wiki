@@ -52,6 +52,13 @@ Web interface: http://129.192.70.97:8081/
 
 Debug output: http://129.192.70.97/leshan-log.txt
 
+# Specifications
+
+In the hackathon we are using the following versions (in general the latest) of relevant technologies.
+
+* [W3C WoT Thing Description Editor's Draft 23 March 2019](https://cdn.staticaly.com/gh/w3c/wot-thing-description/a4fb25e70da31845708b415a920a2a0e08231186/index.html)
+* [CoRAL -08](https://tools.ietf.org/html/draft-hartke-t2trg-coral-08)
+
 # Proto setups
 
 ## LwM2M TD generator
@@ -102,4 +109,5 @@ Leshan: https://www.eclipse.org/leshan/
 ## Validators
 
 WoT TD validator: http://plugfest.thingweb.io/playground/
+
 
