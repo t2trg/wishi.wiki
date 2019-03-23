@@ -8,6 +8,8 @@ Room: Sala Thai Ballroom
 
 Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf103
 
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf104
+
 # Resources
 
 ## Thing Directory
