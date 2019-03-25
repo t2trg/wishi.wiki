@@ -3,11 +3,14 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-### WISHI hackathon at IETF 104
+TBD (likely next call in May)
+
+## Past events
+
+### WISHI hackathon #5 at IETF 104
 
 See [the hackathon wiki page](https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon).
 
-## Past events
 
 ### WISHI virtual meeting 
 
