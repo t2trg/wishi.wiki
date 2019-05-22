@@ -3,7 +3,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-TBD (likely next call in May)
+TBD (mid June)
 
 ## Past events
 
