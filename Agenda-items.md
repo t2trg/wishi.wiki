@@ -3,7 +3,18 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-TBD (mid June)
+June 12th (Wednesday), 7:00-8:00 PDT (16:00-17:00 CEST)
+
+Draft agenda:
+- WISHI research planning
+  - Modeling data and interaction
+  - REST-based hypermedia
+  - Connectivity for IoT
+  - In-network and edge computing
+  - Security
+  - Terminology
+
+Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190612
 
 ## Past events
 
