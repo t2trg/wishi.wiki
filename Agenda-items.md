@@ -3,6 +3,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+### WISHI virtual meeting 
+
 June 12th (Wednesday), 7:00-8:00 PDT (16:00-17:00 CEST)
 
 [Add to calendar](https://ietf.webex.com/ietf/j.php?MTID=m1204a863e217ed404b255f69aab45a70)
