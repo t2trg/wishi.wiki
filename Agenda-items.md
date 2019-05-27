@@ -5,6 +5,9 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 June 12th (Wednesday), 7:00-8:00 PDT (16:00-17:00 CEST)
 
+[Add to calendar](https://ietf.webex.com/ietf/j.php?MTID=m1204a863e217ed404b255f69aab45a70)
+
+
 Draft agenda:
 - WISHI research planning
   - Modeling data and interaction
@@ -13,6 +16,11 @@ Draft agenda:
   - In-network and edge computing
   - Security
   - Terminology
+
+
+WebEx: https://ietf.webex.com/ietf/j.php?MTID=m4d9196c6df2061fa74f5bd1204cb6571
+
+Join by phone: 1-650-479-3208. Meeting number (access code): 648 882 120
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190612
 
