@@ -1,18 +1,18 @@
 This page will collect information about future WISHI Hackathons.
 
-# Prague IETF 104 (March 23-24)
+# Montreal IETF 105 (July 20-21)
 
-We will have semantic interop hacking and test event at the IETF 104 hackathon:
-https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon
+We will have semantic interop hacking and test event at the IETF 105 hackathon:
+https://github.com/t2trg/wishi/wiki/IETF-105-Hackathon
 
 Planned hacking topics:
 * CoRAL and hypermedia for IoT
 * WoT and iotschema enabling interoperability across ecosystems
 * Extracting iotschema vocabularies from existing data models
 
-Remember to register to the hackathon: https://www.ietf.org/registration/ietf104/hackathonregistration.py
+Remember to register to the hackathon: https://www.ietf.org/registration/ietf105/hackathonregistration.py
 
-For other T2TRG activities at IETF 104 see also [T2TRG Summary meeting](https://github.com/t2trg/2019-ietf104).
+For other T2TRG activities at IETF 105 see also [T2TRG Summary meeting](https://github.com/t2trg/2019-ietf105).
 
 Background material: TBD
 
