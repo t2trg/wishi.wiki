@@ -24,7 +24,7 @@ WebEx: https://ietf.webex.com/ietf/j.php?MTID=m4d9196c6df2061fa74f5bd1204cb6571
 
 Join by phone: 1-650-479-3208. Meeting number (access code): 648 882 120
 
-Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20190612
+Notes: https://hackmd.io/9uSLGJp5QWCKXLtw8_uEJA?edit
 
 ## Past events
 
