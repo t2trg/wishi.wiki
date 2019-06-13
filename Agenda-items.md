@@ -22,7 +22,7 @@ Draft agenda:
   - Security
   - Terminology
 
-Notes: https://hackmd.io/9uSLGJp5QWCKXLtw8_uEJA?edit
+Notes: https://hackmd.io/9uSLGJp5QWCKXLtw8_uEJA?view
 
 ### WISHI hackathon #5 at IETF 104
 
