@@ -4,7 +4,7 @@ Each term should be qualified with its source, i.e., where is the term being use
 
 We might also try to map terms to each other where different terms are being used for related concepts.
 
-Names: Ari Keränen (?), Michael McCool (notes from the workshop)
+Names: Ari Keränen, Michael McCool (notes from the workshop)
 
 ## Semantics
 
@@ -14,6 +14,9 @@ Names: Ari Keränen (?), Michael McCool (notes from the workshop)
 
 "Semantic interoperability is the ability to interpret the meaning of the exchanged data unambiguously as information in the appropriate context. However, the goal of the connectivity function is limited to provide syntactic interoperability between participating endpoints." [The Industrial Internet of Things Volume G5: Connectivity Framework](https://www.iiconsortium.org/pdf/IIC_PUB_G5_V1.0_PB_20170228.pdf)
 
+### Semantic descriptor 
+
+a short string that indicates what some part of a representation means [RESTFUL-APIS]
 
 ## Hypermedia
 (from [RESTful Design for IoT](https://tools.ietf.org/html/draft-irtf-t2trg-rest-iot-00#section-2))
@@ -27,4 +30,3 @@ Resource:  An item of interest identified by a URI.  Anything that can be named 
 ## TODO terms
 
 * Language (Type-X grammars, etc.) -- or more specific terms [[WISHI-20181011](https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-20181011)]
-
