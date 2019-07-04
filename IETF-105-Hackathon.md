@@ -10,10 +10,7 @@ Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf105
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf105
 
-Planned hacking topics:
-* CoRAL and hypermedia for IoT
-* WoT and iotschema enabling interoperability across ecosystems
-* Extracting iotschema vocabularies from existing data models
+Planned hacking topics: see [hackathon planning page](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
 
 # Common resources
 
