@@ -15,7 +15,10 @@ Remember to register to the hackathon and mention "WISHI" as one of the topics y
 
 For other T2TRG activities at IETF 105 see also [T2TRG Summary meeting](https://github.com/t2trg/2019-ietf105).
 
-Background material: TBD
+Background material: 
+* [CoRAL draft](https://tools.ietf.org/html/draft-hartke-t2trg-coral)
+* [W3C WoT Thing Description spec](https://www.w3.org/TR/wot-thing-description/)
+
 
 ## WISHI breakout discussions
 
