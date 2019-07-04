@@ -5,7 +5,7 @@ This page will collect information about future WISHI Hackathons.
 We will have semantic interop hacking and test event at the IETF 105 hackathon:
 https://github.com/t2trg/wishi/wiki/IETF-105-Hackathon
 
-Planned hacking topics:
+## Planned hacking topics
 * Data Model convergence and automatic translation with OneDM and W3C WoT TD
 * CoRAL and hypermedia for IoT
 * WoT and iotschema enabling interoperability across ecosystems
