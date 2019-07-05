@@ -5,7 +5,29 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-Planning to continue with ~bi-weekly meetings until IETF 105.
+July 15th (Tuesday), 7:00-8:30 PDT (16:00-17:30 CEST)
+
+Draft agenda:
+* [WISHI hackathon at IETF 105](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
+  - Data Model convergence and automatic translation with OneDM and W3C WoT TD
+* WISHI [research planning](https://github.com/t2trg/t2trg.github.io/wiki/Research-Agenda)
+  * Modeling data and interaction
+  * REST-based hypermedia
+  * Connectivity for IoT
+  * In-network and edge computing
+  * Security
+  * Terminology
+
+
+WebEx:
+https://ietf.webex.com/ietf/j.php?MTID=m34ab656c03d69d8ac1070274e7a85806
+
+[Add to calendar](https://ietf.webex.com/ietf/j.php?MTID=m0ca1a858fe1364b7d63233e9309a85c1).
+
+* Join by phone: +1-650-479-3208 
+* Meeting number (access code): 647 521 865
+
+
 
 ## Past events
 
