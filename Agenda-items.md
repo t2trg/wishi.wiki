@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-July 15th (Tuesday), 7:00-8:30 PDT (16:00-17:30 CEST)
+July 16th (Tuesday), 7:00-8:30 PDT (16:00-17:30 CEST)
 
 Draft agenda:
 * [WISHI hackathon at IETF 105](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
