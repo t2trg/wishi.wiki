@@ -18,6 +18,7 @@ Draft agenda:
   * Security
   * Terminology
 
+Notes: https://hackmd.io/ybXnq4OqR5aehVv_xaNqPw?edit
 
 WebEx:
 https://ietf.webex.com/ietf/j.php?MTID=m34ab656c03d69d8ac1070274e7a85806
