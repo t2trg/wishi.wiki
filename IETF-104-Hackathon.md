@@ -17,6 +17,12 @@ Planned hacking topics:
 
 # Common resources
 
+## Implementations
+
+RIOT implementation of CoRAL: https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral
+
+Python implementation of CoRAL: https://gitlab.com/chrysn/micrurus
+
 ## Thing Directories
 
 WoT plugfest Thing Directory (latest Thing Directory version):
