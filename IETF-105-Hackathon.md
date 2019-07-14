@@ -12,51 +12,21 @@ Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf105
 
 Planned hacking topics: see [hackathon planning page](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
 
-# Common resources
-
-## Thing Directories
-
-WoT plugfest Thing Directory (latest Thing Directory version):
-
-http://plugfest.thingweb.io:8081/
-
-Thingweb Directory v0.9:
-
-http://129.192.70.97:8080/
-
-### Tiny Thing Directory 
-
-TD implementation based on Node-WoT:
-
-http://129.192.70.97:8082
-
-Accepts any JSON (e.g., a Thing Description) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the JSON document and returns the new resource's location (path) in payload. Resource location is created based on the value of the "id" field (if any) in the JSON document.
-
-Web UI for posting Thing Descriptions to Tiny-TDIR:
-
-http://129.192.70.97:8084/
-
-Information about things in the Tiny-TDIR: http://129.192.70.97:8082/tiny-tdir/
-
-Same with pretty print JSON: https://jsonformatter.org/json-pretty-print/?url=http://129.192.70.97:8082/tiny-tdir/
-
-
-## LwM2M management server
-
-Leshan LwM2M management server: `coap://129.192.70.97`
-
-Web interface: http://129.192.70.97:8081/
-
-Debug output: http://129.192.70.97/leshan-log.txt
-
-# Specifications
-
-In the hackathon we are using the following versions (in general the latest) of relevant technologies.
-
-* [W3C WoT Thing Description CR May 16 2019](https://www.w3.org/TR/2019/CR-wot-thing-description-20190516/)
-* [CoRAL -08](https://tools.ietf.org/html/draft-hartke-t2trg-coral-08)
 
 # Proto setups
+
+## IPSO to OneDM translator
+
+A simple translator that can generate from [IPSO/LwM2M model schema files](https://github.com/OpenMobileAlliance/lwm2m-registry) OneDM [Simple Description Format](https://github.com/one-data-model/language/blob/master/sdf.md) (SDF) files. The translator is currently available as a web service where you can POST a LwM2M/IPSO XML schema file and it returns an SDF description (or error if translation failed).
+
+For example:
+
+  `curl --data-binary "@3308.xml" http://wishi.nomadiclab.com:8083/ipso2odm`
+
+(assuming you have the [3308.xml](https://github.com/OpenMobileAlliance/lwm2m-registry/blob/test/3308.xml) schema file in your current directory)
+
+Note that the translator has not been yet updated for the latest SDF format and doesn't support all SDF/IPSO model features. 
+ 
 
 ## LwM2M TD generator
 
@@ -65,46 +35,8 @@ Program generating [W3C WoT Thing Descriptions](https://w3c.github.io/wot-thing-
 Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.70.97:8082/tiny-tdir/properties/urn:dev:org:193-wishi-lwm2m-ak-foo) and [Pretty print JSON](https://jsonformatter.org/json-pretty-print/?url=http://129.192.70.97:8082/tiny-tdir/properties/urn:dev:org:193-wishi-lwm2m-ak-foo)
 
 
-# Tools used in Hackathon
+# Common resources & tools
 
-## CoAP clients 
-
-### CoAP shell
-
-Interactive, command line interface for interacting with CoAP enabled servers: https://github.com/tzolov/coap-shell
-
-### Copper CoAP client
-
-This requires old version (55) of Firefox.
-
-For [Mac](https://ftp.mozilla.org/pub/firefox/releases/55.0b9/mac/en-US/) or for [windows](https://sourceforge.net/projects/portableapps/files/Mozilla%20Firefox%2C%20Portable%20Ed./Mozilla%20Firefox%2C%20Portable%20Edition%2055.0.3/)
-
-Steps to disable auto updates to allow installing Copper:
-   1. Ensure to start offline (no Internet connection!) and disable auto updates
-   1. Open <a href="about:config">`about:config`</a>
-   1. Search `browser.tabs.remote.autostart` and `browser.tabs.remote.autostart.2`
-   1. Set both to `false`
-   1. Open preferences
-   1. Go to advanced -> update
-   1. Check "never check for updates (not recommended: security risk)"
-   1. Go back on-line
-   1. Go to tools->add-ons
-   1. Search for "Copper"
-   1. Install, restart
-   1. Done
-
-And **do not** use this version of Firefox for anything else than Copper since it is likely to have security risks!
-
-(Based on instructions from [Copper Github](https://github.com/mkovatsc/Copper#alternatives))
-
-## LwM2M servers and clients
-
-Leshan: https://www.eclipse.org/leshan/
-
-(see more at https://github.com/t2trg/wishi/wiki/Implementations#oma-lightweightm2m)
-
-## Validators
-
-WoT TD validator: http://plugfest.thingweb.io/playground/
+For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](../IETF-104-Hackathon#common-resources). 
 
 
