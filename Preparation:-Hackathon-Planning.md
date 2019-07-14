@@ -18,7 +18,8 @@ For other T2TRG activities at IETF 105 see also [T2TRG Summary meeting](https://
 Background material: 
 * [CoRAL draft](https://tools.ietf.org/html/draft-hartke-t2trg-coral)
 * [W3C WoT Thing Description spec](https://www.w3.org/TR/wot-thing-description/)
-
+* [Simple Definition Format for One Data Model definitions](https://github.com/one-data-model/language/blob/master/sdf.md)
+* [OMA LwM2M/IPSO schemas](https://github.com/OpenMobileAlliance/lwm2m-registry)
 
 ## WISHI breakout discussions
 
