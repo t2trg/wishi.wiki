@@ -37,6 +37,6 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 # Common resources & tools
 
-For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](../IETF-104-Hackathon#common-resources). 
+For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon#common-resources). 
 
 
