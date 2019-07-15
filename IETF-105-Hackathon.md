@@ -30,7 +30,7 @@ Note that the translator has not been yet updated for the latest SDF format and 
 
 ## LwM2M TD generator
 
-Program generating [W3C WoT Thing Descriptions](https://w3c.github.io/wot-thing-description/) from information about LwM2M clients registered to [LwM2M management server](http://129.192.70.97:8081/).
+Program generating [W3C WoT Thing Descriptions](https://w3c.github.io/wot-thing-description/) from information about LwM2M clients registered to [LwM2M management server](http://129.192.70.97:8081/). Updated to use the latest [TD CR](https://www.w3.org/TR/2019/CR-wot-thing-description-20190516/). 
 
 Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.70.97:8082/tiny-tdir/properties/urn:dev:org:193-wishi-lwm2m-ak-foo) and [Pretty print JSON](https://jsonformatter.org/json-pretty-print/?url=http://129.192.70.97:8082/tiny-tdir/properties/urn:dev:org:193-wishi-lwm2m-ak-foo)
 
