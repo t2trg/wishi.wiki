@@ -10,7 +10,7 @@ Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf105
 
 Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf105
 
-Planned hacking topics: see [hackathon planning page](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
+**Planned hacking topics**: see [hackathon planning page](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
 
 
 # Proto setups
@@ -36,7 +36,7 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 ## CDDL tooling
 
-* Converters from json-schema-org-04 to CDDL coming up
+* Converter from json-schema-org-04 to CDDL coming up
 * CDDL JSON representation ("YIN" style)
 
 # Common resources & tools
