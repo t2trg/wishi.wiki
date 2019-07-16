@@ -8,6 +8,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 July 16th (Tuesday), 7:00-8:30 PDT (16:00-17:30 CEST)
 
 Draft agenda:
+* WISHI related activities at IETF 105
+  - CoRE Applications side meeting
 * [WISHI hackathon at IETF 105](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
   - Data Model convergence and automatic translation with OneDM and W3C WoT TD
 * WISHI [research planning](https://github.com/t2trg/t2trg.github.io/wiki/Research-Agenda)
