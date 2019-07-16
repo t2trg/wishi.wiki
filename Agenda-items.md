@@ -12,6 +12,7 @@ Draft agenda:
   - CoRE Applications side meeting
 * [WISHI hackathon at IETF 105](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
   - Data Model convergence and automatic translation with OneDM and W3C WoT TD
+  - CoRAL and hypermedia for IoT
 * WISHI [research planning](https://github.com/t2trg/t2trg.github.io/wiki/Research-Agenda)
   * Modeling data and interaction
   * REST-based hypermedia
