@@ -39,6 +39,8 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 * Converter from json-schema-org-04 to CDDL coming up
 * CDDL JSON representation ("YIN" style)
 
+To be made available in a "gem" like the existing CDDL tool.
+
 # Common resources & tools
 
 For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon#common-resources). 
