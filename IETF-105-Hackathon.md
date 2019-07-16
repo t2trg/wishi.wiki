@@ -36,8 +36,8 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 ## CDDL tooling
 
-Converters from json-schema-org-04 to CDDL coming up
-CDDL JSON representation ("YIN" style)
+* Converters from json-schema-org-04 to CDDL coming up
+* CDDL JSON representation ("YIN" style)
 
 # Common resources & tools
 
