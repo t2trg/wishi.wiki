@@ -34,6 +34,10 @@ Program generating [W3C WoT Thing Descriptions](https://w3c.github.io/wot-thing-
 
 Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.70.97:8082/tiny-tdir/properties/urn:dev:org:193-wishi-lwm2m-ak-foo) and [Pretty print JSON](https://jsonformatter.org/json-pretty-print/?url=http://129.192.70.97:8082/tiny-tdir/properties/urn:dev:org:193-wishi-lwm2m-ak-foo)
 
+## CDDL tooling
+
+Converters from json-schema-org-04 to CDDL coming up
+CDDL JSON representation ("YIN" style)
 
 # Common resources & tools
 
