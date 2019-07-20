@@ -51,4 +51,6 @@ Python implementation of CoRAL: https://gitlab.com/chrysn/micrurus
 
 For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon#common-resources). 
 
+# Background materials
 
+* [CoRAL at T2TRG IETF 104](https://datatracker.ietf.org/meeting/104/materials/slides-104-t2trg-t2trg-ietf-104-slides-00)
