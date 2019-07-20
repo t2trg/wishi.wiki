@@ -41,6 +41,11 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 To be made available in a "gem" like the existing CDDL tool.
 
+# Reference scenarios
+
+[The Carrier Grade Coffee Machine](https://hackmd.io/tIHsVhd3Tmq2hWslugL5Bw?view)
+  * [Hyper Text Coffee Pot Control over CoAP](https://hackmd.io/PPkqOpHmS1udf1mgy0h05A?view)
+
 # Implementations
 
 RIOT implementation of CoRAL: https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral
