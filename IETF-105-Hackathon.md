@@ -58,5 +58,10 @@ For more common resources and tools from last hackathon, see the [IETF 104 hacka
 
 # Background materials
 
+## CoRAL & hypermedia
 * [CoRAL at T2TRG IETF 104](https://datatracker.ietf.org/meeting/104/materials/slides-104-t2trg-t2trg-ietf-104-slides-00)
 * [CoRAL at T2TRG IETF 103](https://datatracker.ietf.org/meeting/103/materials/slides-103-t2trg-ietf-103-consolidated-slides-01) (see slide 52 ->)
+
+## Data model convergence
+
+* [OneDM SDF](https://github.com/one-data-model/language/blob/master/sdf.md)
