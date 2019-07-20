@@ -41,27 +41,20 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 To be made available in a "gem" like the existing CDDL tool.
 
-# Reference scenarios
+# Things happening during the hackathon
 
-[The Carrier Grade Coffee Machine](https://hackmd.io/tIHsVhd3Tmq2hWslugL5Bw?view)
-  * [Hyper Text Coffee Pot Control over CoAP](https://hackmd.io/PPkqOpHmS1udf1mgy0h05A?view)
+## CoRAL hacking
 
-# Implementations
+* [draft for reference](https://tools.ietf.org/html/draft-hartke-t2trg-coral-09)
+* [collection of CoRAL documents and other companion materials](https://github.com/ektrah/coral)
 
-RIOT implementation of CoRAL: https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral
+Possible goals:
 
-Python implementation of CoRAL: https://gitlab.com/chrysn/micrurus
+* Have newcommer documentation
+* Exchange data between implementations of the latest draft
 
 # Common resources & tools
 
 For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon#common-resources). 
 
-# Background materials
 
-## CoRAL & hypermedia
-* [CoRAL at T2TRG IETF 104](https://datatracker.ietf.org/meeting/104/materials/slides-104-t2trg-t2trg-ietf-104-slides-00)
-* [CoRAL at T2TRG IETF 103](https://datatracker.ietf.org/meeting/103/materials/slides-103-t2trg-ietf-103-consolidated-slides-01) (see slide 52 ->)
-
-## Data model convergence
-
-* [OneDM SDF](https://github.com/one-data-model/language/blob/master/sdf.md)
