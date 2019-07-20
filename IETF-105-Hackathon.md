@@ -1,10 +1,9 @@
 # Logistics
 
-When: July 20 and 21, 2019
-
+When: July 20th (9:00-22:00) and 21st (9:00-16:00), 2019. 
 Where: Fairmont Queen Elizabeth
 
-Room: TBD
+Room: Centre Ville, Ground Floor 
 
 Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf105
 
