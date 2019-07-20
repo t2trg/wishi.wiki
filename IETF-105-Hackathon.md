@@ -47,6 +47,7 @@ To be made available in a "gem" like the existing CDDL tool.
 
 * [draft for reference](https://tools.ietf.org/html/draft-hartke-t2trg-coral-09)
 * [collection of CoRAL documents and other companion materials](https://github.com/ektrah/coral)
+* [example scenario](https://hackmd.io/tIHsVhd3Tmq2hWslugL5Bw?view) [in CoRAL](https://hackmd.io/PPkqOpHmS1udf1mgy0h05A?view)
 
 Possible goals:
 
