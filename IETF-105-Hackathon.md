@@ -41,6 +41,12 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 To be made available in a "gem" like the existing CDDL tool.
 
+# Implementations
+
+RIOT implementation of CoRAL: https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral
+
+Python implementation of CoRAL: https://gitlab.com/chrysn/micrurus
+
 # Common resources & tools
 
 For more common resources and tools from last hackathon, see the [IETF 104 hackathon page](https://github.com/t2trg/wishi/wiki/IETF-104-Hackathon#common-resources). 
