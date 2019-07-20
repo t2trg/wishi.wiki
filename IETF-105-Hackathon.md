@@ -1,7 +1,8 @@
 # Logistics
 
-When: July 20th (9:00-22:00) and 21st (9:00-16:00), 2019. 
-Where: Fairmont Queen Elizabeth
+When: July 20th (9:00-22:00) and 21st (9:00-16:00), 2019.
+
+Where: Fairmont Queen Elizabeth (IETF hotel)
 
 Room: Centre Ville, Ground Floor 
 
