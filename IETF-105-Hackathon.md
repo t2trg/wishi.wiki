@@ -75,3 +75,4 @@ For more common resources and tools from last hackathon, see the [IETF 104 hacka
 
 * Have newcommer documentation
 * Exchange data between implementations of the latest draft
+  * There is an example coffee machine client application now at <https://gitlab.com/chrysn/micrurus/blob/master/contrib/coffee-mug.py>; it has successfully acted on CoRAL forms provided by a server. The code is a terrible layering violation in itself -- but that's part of figuring out where those layers actually run.
