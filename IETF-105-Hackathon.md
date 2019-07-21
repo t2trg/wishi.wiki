@@ -77,3 +77,23 @@ For more common resources and tools from last hackathon, see the [IETF 104 hacka
 * Exchange data between implementations of the latest draft
   * There is an example coffee machine client application now at <https://gitlab.com/chrysn/micrurus/blob/master/contrib/coffee-mug.py>; it has successfully acted on CoRAL forms provided by a server. The code is a terrible layering violation in itself -- but that's part of figuring out where those layers actually run.
   * There's [nice incomprehensible graphs](https://github.com/t2trg/wishi/blob/master/examples/coffeemachine.pdf) to it
+
+## YOUPI
+
+YOUPI is a way to add information to a yang model in order to be able to parse
+binary information and to convert it to another type like JSON or CBOR. It is
+possible to add semantic information as well, so that JSON-LD is generated.
+
+To play with this, you can see the [example.json][1] file in the current folder
+which contains base64 encoded binary data and base64 encoded yang model. Please
+refer to `device.yang` for yang file example.
+
+Example invocation:
+
+```sh
+curl -u ietf:t2trg --basic https://youpi-demo.acklio.app:8443/process -d @./examples/youpi/example.json
+```
+
+Example output
+
+[1]: https:// 
