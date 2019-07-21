@@ -3,6 +3,14 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+TBD
+
+## Past events
+
+### WISHI hackathon
+
+July 20-21: https://github.com/t2trg/wishi/wiki/IETF-105-Hackathon
+
 ### WISHI virtual meeting
 
 July 16th (Tuesday), 7:00-8:30 PDT (16:00-17:30 CEST)
@@ -22,18 +30,6 @@ Draft agenda:
   * Terminology
 
 Notes: https://hackmd.io/ybXnq4OqR5aehVv_xaNqPw?edit
-
-WebEx:
-https://ietf.webex.com/ietf/j.php?MTID=m34ab656c03d69d8ac1070274e7a85806
-
-[Add to calendar](https://ietf.webex.com/ietf/j.php?MTID=m0ca1a858fe1364b7d63233e9309a85c1).
-
-* Join by phone: +1-650-479-3208 
-* Meeting number (access code): 647 521 865
-
-
-
-## Past events
 
 ### WISHI virtual meeting 
 
