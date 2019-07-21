@@ -7,7 +7,7 @@ TBD
 
 ## Past events
 
-### WISHI hackathon
+### WISHI hackathon #6 at IETF 105
 
 July 20-21: https://github.com/t2trg/wishi/wiki/IETF-105-Hackathon
 
