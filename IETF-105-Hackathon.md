@@ -41,6 +41,24 @@ Thing Description of of live demo LwM2M device: in [plain JSON](http://129.192.7
 
 To be made available in a "gem" like the existing CDDL tool.
 
+## YOUPI
+
+YOUPI is a way to add information to a yang model in order to be able to parse
+binary information and to convert it to another type like JSON or CBOR. It is
+possible to add semantic information as well, so that JSON-LD is generated.
+
+To play with this, you can see the [example.json][1] file which contains base64 encoded binary data and base64 encoded yang model. Please
+refer to [device.yang][2] for yang file example.
+
+Example invocation:
+
+```sh
+curl -u ietf:t2trg --basic https://youpi-demo.acklio.app:8443/process -d @./examples/youpi/example.json
+```
+
+[1]: https://github.com/Acklio/wishi/blob/add-youpi-examples/examples/youpi/example.json
+[2]: https://github.com/Acklio/wishi/blob/add-youpi-examples/examples/youpi/device.yang
+
 # Reference scenarios
 
 [The Carrier Grade Coffee Machine](https://hackmd.io/tIHsVhd3Tmq2hWslugL5Bw?view)
@@ -77,23 +95,3 @@ For more common resources and tools from last hackathon, see the [IETF 104 hacka
 * Exchange data between implementations of the latest draft
   * There is an example coffee machine client application now at <https://gitlab.com/chrysn/micrurus/blob/master/contrib/coffee-mug.py>; it has successfully acted on CoRAL forms provided by a server. The code is a terrible layering violation in itself -- but that's part of figuring out where those layers actually run.
   * There's [nice incomprehensible graphs](https://github.com/t2trg/wishi/blob/master/examples/coffeemachine.pdf) to it
-
-## YOUPI
-
-YOUPI is a way to add information to a yang model in order to be able to parse
-binary information and to convert it to another type like JSON or CBOR. It is
-possible to add semantic information as well, so that JSON-LD is generated.
-
-To play with this, you can see the [example.json][1] file in the current folder
-which contains base64 encoded binary data and base64 encoded yang model. Please
-refer to `device.yang` for yang file example.
-
-Example invocation:
-
-```sh
-curl -u ietf:t2trg --basic https://youpi-demo.acklio.app:8443/process -d @./examples/youpi/example.json
-```
-
-Example output
-
-[1]: https:// 
