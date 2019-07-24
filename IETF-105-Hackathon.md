@@ -56,8 +56,11 @@ Example invocation:
 curl -u ietf:t2trg --basic https://youpi-demo.acklio.app:8443/process -d @./examples/youpi/example.json
 ```
 
+After the hackathon a [draft][3] was made to describe the YOUPI format. It is still quite new, but anyone interested in the idea can contribute there by creating issue or proposing changes.
+
 [1]: https://github.com/Acklio/wishi/blob/add-youpi-examples/examples/youpi/example.json
 [2]: https://github.com/Acklio/wishi/blob/add-youpi-examples/examples/youpi/device.yang
+[3]: https://github.com/Acklio/youpi-draft
 
 # Reference scenarios
 
