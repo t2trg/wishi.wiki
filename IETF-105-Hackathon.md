@@ -25,7 +25,9 @@ For example:
 
 (assuming you have the [3308.xml](https://github.com/OpenMobileAlliance/lwm2m-registry/blob/test/3308.xml) schema file in your current directory)
 
-Note that the translator has not been yet updated for the latest SDF format and doesn't support all SDF/IPSO model features. 
+Note that the translator has not been yet updated for the latest SDF format and doesn't support all SDF/IPSO model features.
+
+Code available in [Github](https://github.com/EricssonResearch/ipso-odm).
  
 
 ## LwM2M TD generator
@@ -72,6 +74,8 @@ After the hackathon a [draft][3] was made to describe the YOUPI format. It is st
 RIOT implementation of CoRAL: https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral
 
 Python implementation of CoRAL: https://gitlab.com/chrysn/micrurus
+
+IPSO to OneDM translator: https://github.com/EricssonResearch/ipso-odm
 
 # Common resources & tools
 
