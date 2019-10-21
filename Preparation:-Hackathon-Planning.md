@@ -7,6 +7,7 @@ https://github.com/t2trg/wishi/wiki/IETF-106-Hackathon
 
 ## Planned hacking topics
 * Data Model convergence and automatic translation with OneDM 
+* Work together with [W3C WoT](https://www.w3.org/WoT/IG/wiki/F2F_meeting,_13-17_November_2019,_Singapore#Proposed_topics)
 * TBD
 
 Remember to register to the hackathon and mention "WISHI" as one of the topics you will be working on: https://www.ietf.org/registration/ietf106/hackathonregistration.py
