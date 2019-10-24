@@ -20,7 +20,7 @@ https://github.com/t2trg/wishi/wiki/IETF-106-Hackathon
 Remember to register to the hackathon and mention "WISHI" as one of the topics you will be working on: https://www.ietf.org/registration/ietf106/hackathonregistration.py
 
 Background material: 
-* [CoRAL draft](https://tools.ietf.org/html/draft-hartke-t2trg-coral)
+* [CoRAL draft](https://tools.ietf.org/html/draft-ietf-core-coral)
 * [Simple Definition Format for One Data Model definitions](https://github.com/one-data-model/language/blob/master/sdf.md)
 * [W3C WoT Thing Description](https://w3c.github.io/wot-thing-description/)
 
