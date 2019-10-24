@@ -13,7 +13,8 @@ https://github.com/t2trg/wishi/wiki/IETF-106-Hackathon
   * Support for ACE security in WoT
   * Integration with CoRE resource directories to support discovery
   * Use of vocabulary models generated from OneDM SDF for semantic annotation
-* TBD
+* Using CoRAL with OneDM
+
 
 Remember to register to the hackathon and mention "WISHI" as one of the topics you will be working on: https://www.ietf.org/registration/ietf106/hackathonregistration.py
 
