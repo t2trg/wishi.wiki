@@ -22,6 +22,7 @@ Remember to register to the hackathon and mention "WISHI" as one of the topics y
 Background material: 
 * [CoRAL draft](https://tools.ietf.org/html/draft-hartke-t2trg-coral)
 * [Simple Definition Format for One Data Model definitions](https://github.com/one-data-model/language/blob/master/sdf.md)
+* [W3C WoT Thing Description](https://w3c.github.io/wot-thing-description/)
 
 ## WISHI breakout discussions
 
