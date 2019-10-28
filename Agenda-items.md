@@ -3,9 +3,33 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-TBD
+### WISHI virtual meeting
+
+November 7th (Thursday), 7:00-8:30 PST (16:00-17:30 CET)
+
+Draft agenda:
+* IETF 106 [hackathon planning](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning)
+* Data model versioning
+* Continue OneDM discussion from [the Kista work meeting](https://hackmd.io/YcgV56AMR6a33R7P6pltiQ?view) 
+
+Notes: https://hackmd.io/AOp8fkqjQJ2vYygIPOBLKQ?edit
+
+WebEx: https://ietf.webex.com/ietf/j.php?MTID=mcd31ffd95bba01534e8cf88aefa529f4
+
+### WISHI hackathon #7 at IETF 106
+
+November 16-17, Singapore
+
+https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning
+
 
 ## Past events
+
+### WISHI work meeting in Kista
+
+October 4th, 9:30-17:30 CEST
+
+Notes: https://hackmd.io/YcgV56AMR6a33R7P6pltiQ?view
 
 ### WISHI hackathon #6 at IETF 105
 
