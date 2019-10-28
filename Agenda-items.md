@@ -16,7 +16,6 @@ Notes: https://hackmd.io/AOp8fkqjQJ2vYygIPOBLKQ?edit
 
 WebEx: https://ietf.webex.com/ietf/j.php?MTID=mcd31ffd95bba01534e8cf88aefa529f4
 
-[Add to calendar](https://ietf.webex.com/mc3300/j.do?siteurl=ietf&ED=145577763&UID=543497452&ICS=MIFH&ST=1&SHA2=&timezoneID=20&from=page&viewType=modern).
 
 ### WISHI hackathon #7 at IETF 106
 
