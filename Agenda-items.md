@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI virtual meeting
 
-November 7th (Thursday), 7:00-8:30 PST (16:00-17:30 CET)
+November 7th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
 * IETF 106 [hackathon planning](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning)
@@ -15,6 +15,8 @@ Draft agenda:
 Notes: https://hackmd.io/AOp8fkqjQJ2vYygIPOBLKQ?edit
 
 WebEx: https://ietf.webex.com/ietf/j.php?MTID=mcd31ffd95bba01534e8cf88aefa529f4
+
+[Add to calendar](https://ietf.webex.com/mc3300/j.do?siteurl=ietf&ED=145577763&UID=543497452&ICS=MIFH&ST=1&SHA2=&timezoneID=20&from=page&viewType=modern).
 
 ### WISHI hackathon #7 at IETF 106
 
