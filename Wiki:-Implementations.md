@@ -1,10 +1,7 @@
-This Wiki page is for collecting text that is following on with discussion at the [Workshop on IoT Semantic/Hypermedia Interoperability in Prague, 2017-07](https://github.com/t2trg/2017-07-wishi).
-Specifically, this page is addressing:
+This Wiki page is for collecting known implementations of relevant technologies for WISHI. Specifically:
 
 * Implementations that use concepts from semantic interoperability
 * Machine readable interfaces to metadata
-
-Names: Michael McCool, Michael Koster, some WoT people
 
 ***
 
@@ -12,7 +9,7 @@ Names: Michael McCool, Michael Koster, some WoT people
 
 Title         | URL
 ------------- | ------------------------------------------------------------------------------------------------------
-Specification | [OMA-TS-LightweightM2M-V1_0_2-20180209-A.pdf](http://www.openmobilealliance.org/release/LightweightM2M/V1_0_2-20180209-A/OMA-TS-LightweightM2M-V1_0_2-20180209-A.pdf)
+Specification | [OMA-TS-LightweightM2M-V1_1_1-20190617-A](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/)
 Registry      | [http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html)
 Editor        | [http://devtoolkit.openmobilealliance.org/OEditor/](http://devtoolkit.openmobilealliance.org/OEditor/)
 Schema        | [lwm2m.xsd](http://www.openmobilealliance.org/tech/profiles/LWM2M.xsd)
