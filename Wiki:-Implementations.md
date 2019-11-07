@@ -13,7 +13,9 @@ See: http://coap.technology/impls.html
 ### Implementations with Resource Directory
 
 * [aiocoap -- The Python CoAP library](https://github.com/chrysn/aiocoap)
-* [Californium](https://github.com/eclipse/californium)
+* [Californium](https://github.com/eclipse/californium) (Java)
+* [libcoap](https://libcoap.net/) (C)
+* [CoAP Ruby gem](https://github.com/nning/coap)
 
 ***
 
