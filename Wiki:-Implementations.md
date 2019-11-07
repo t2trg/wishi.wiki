@@ -43,6 +43,8 @@ Known LwM2M open source implementations in alphabetical order (with descriptions
 
 * [Awa LwM2M](https://github.com/ConnectivityFoundry/AwaLWM2M) is an implementation of the OMA Lightweight M2M protocol in C.
 
+* [coap-shepherd](https://github.com/PeterEB/coap-shepherd): coap-shepherd, coap-node and lwm2m-bs-server modules aim to provide a simple way to build and manage a LWM2M network.
+
 * [Contiki LwM2M standalone](https://github.com/contiki-ng/example-lwm2m-standalone) is an example of how to use the Contiki-NG's LWM2M stack on native posix without dependencies on having the whole Contiki-NG source tree involved.
 
 * [Leshan](https://www.eclipse.org/leshan/) provides libraries that help people develop their own Lightweight M2M server and client (in Java).
