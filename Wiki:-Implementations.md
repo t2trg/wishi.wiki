@@ -4,11 +4,23 @@ This Wiki page is for collecting known implementations of relevant technologies 
 * Machine readable interfaces to metadata
 
 ***
-# CoAP implementations
+## CoAP
 
-## aiocoap -- The Python CoAP library
+### Generic implementations
 
-https://github.com/chrysn/aiocoap
+See: http://coap.technology/impls.html
+
+### Implementations with Resource Directory
+
+* [aiocoap -- The Python CoAP library](https://github.com/chrysn/aiocoap)
+* [Californium](https://github.com/eclipse/californium)
+
+***
+
+## One Data Model
+
+* [Toolkit for converting between IPSO/LwM2M schema files and OneDM SDF](https://github.com/EricssonResearch/ipso-odm)
+
 
 *** 
 ## OMA LightweightM2M
@@ -43,7 +55,7 @@ Known LwM2M open source implementations in alphabetical order (with descriptions
 
 
 ***
-## Thingweb
+## W3C Web of Things: Thingweb
 https://github.com/thingweb
 Thingweb is an open source implementation of the work-in-progress Web of Things software contributed to Eclipse Foundation
 
@@ -65,5 +77,4 @@ https://github.com/intel/iotivity-node
 And there is an http proxy 
 https://github.com/intel/iot-rest-api-server
 
-***
 
