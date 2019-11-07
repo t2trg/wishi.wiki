@@ -4,12 +4,18 @@ This Wiki page is for collecting known implementations of relevant technologies 
 * Machine readable interfaces to metadata
 
 ***
+# CoAP implementations
 
+## aiocoap -- The Python CoAP library
+
+https://github.com/chrysn/aiocoap
+
+*** 
 ## OMA LightweightM2M
 
 Title         | URL
 ------------- | ------------------------------------------------------------------------------------------------------
-Specification | [OMA-TS-LightweightM2M-V1_1_1-20190617-A](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/)
+Specification | [OMA-TS-LightweightM2M-V1_1_1-20190617-A Core](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html)
 Registry      | [http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html)
 Editor        | [http://devtoolkit.openmobilealliance.org/OEditor/](http://devtoolkit.openmobilealliance.org/OEditor/)
 Schema        | [lwm2m.xsd](http://www.openmobilealliance.org/tech/profiles/LWM2M.xsd)
@@ -61,8 +67,3 @@ https://github.com/intel/iot-rest-api-server
 
 ***
 
-# CoAP implementations
-
-## aiocoap -- The Python CoAP library
-
-https://github.com/chrysn/aiocoap
