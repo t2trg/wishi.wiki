@@ -63,4 +63,9 @@ And there is an http proxy
 https://github.com/intel/iot-rest-api-server
 
 ***
- 
+
+# CoAP implementations
+
+## aiocoap -- The Python CoAP library
+
+https://github.com/chrysn/aiocoap
