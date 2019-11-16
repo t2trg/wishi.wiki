@@ -47,3 +47,22 @@ After the hackathon a [draft][3] was made to describe the YOUPI format. It is st
 [1]: https://github.com/Acklio/wishi/blob/add-youpi-examples/examples/youpi/example.json
 [2]: https://github.com/Acklio/wishi/blob/add-youpi-examples/examples/youpi/device.yang
 [3]: https://github.com/Acklio/youpi-draft
+
+# Common resources
+
+### Tiny Thing Directory 
+
+TD implementation based on Node-WoT:
+
+http://wishi.nomadiclab.com:8082
+
+Accepts any JSON (e.g., a Thing Description) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the JSON document and returns the new resource's location (path) in payload. Resource location is created based on the value of the "id" field (if any) in the JSON document.
+
+Web UI for posting Thing Descriptions to Tiny-TDIR:
+
+http://wishi.nomadiclab.com:8084/
+
+Information about things in the Tiny-TDIR: http://wishi.nomadiclab.com:8082/tiny-tdir/
+
+Same with pretty print JSON: https://jsonformatter.org/json-pretty-print/?url=http://wishi.nomadiclab.com:8082/tiny-tdir/
+
