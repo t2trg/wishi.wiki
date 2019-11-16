@@ -15,6 +15,18 @@ Notes: https://hackmd.io/@G-qLhvWWQ5i-HVrfquEHWA/BJzJIC3sS/edit
 
 # Proto setups
 
+## IPSO to OneDM translator
+
+A simple translator that can generate from [IPSO/LwM2M model schema files](https://github.com/OpenMobileAlliance/lwm2m-registry) OneDM [Simple Description Format](https://github.com/one-data-model/language/blob/master/sdf.md) (SDF) files. The translator is currently available as a web service where you can POST a LwM2M/IPSO XML schema file and it returns an SDF description (or error if translation failed).
+
+For example:
+
+  `curl --data-binary "@3308.xml" http://wishi.nomadiclab.com:8083/ipso2odm`
+
+(assuming you have the [3308.xml](https://github.com/OpenMobileAlliance/lwm2m-registry/blob/test/3308.xml) schema file in your current directory)
+
+Code available in [Github](https://github.com/EricssonResearch/ipso-odm).
+
 ## YOUPI
 
 YOUPI is a way to add information to a yang model in order to be able to parse
