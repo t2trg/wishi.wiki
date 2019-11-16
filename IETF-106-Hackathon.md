@@ -8,7 +8,7 @@ Room: TBD
 
 Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf106
 
-Notes: https://etherpad.tools.ietf.org/p/notes-t2trg-wishi-hackathon-ietf106
+Notes: https://hackmd.io/@G-qLhvWWQ5i-HVrfquEHWA/BJzJIC3sS/edit
 
 **Planned hacking topics**: see [hackathon planning page](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
 
