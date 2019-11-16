@@ -56,7 +56,9 @@ TD implementation based on Node-WoT:
 
 http://wishi.nomadiclab.com:8082
 
-Accepts any JSON (e.g., a Thing Description) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the JSON document and returns the new resource's location (path) in payload. Resource location is created based on the value of the "id" field (if any) in the JSON document. The location is of the form `/tiny-tdir/properties/{id}`.
+Accepts any JSON (e.g., a Thing Description) POSTed to `tiny-tdir/actions/td/` over HTTP. Stores the JSON document and returns the new resource's location (path) in payload. 
+
+Resource location is created based on the value of the "id" field (if any) in the JSON document. The location is of the form `/tiny-tdir/properties/{id}`. For example <http://wishi.nomadiclab.com:8082/tiny-tdir/properties/urn:dev:ops:32473-WoTLamp-1234>.
 
 Web UI for posting Thing Descriptions to Tiny-TDIR:
 
