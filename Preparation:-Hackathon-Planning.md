@@ -26,9 +26,6 @@ Background material:
 
 ## WISHI breakout discussions
 
-Draft plan: TBD
+* [Semantic proxy](https://github.com/t2trg/wishi/blob/master/slides/ietf106/SemanticProxy.pdf)
 
-## Planning Notes
-
-TBD
 
