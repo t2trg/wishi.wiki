@@ -46,7 +46,7 @@ curl -u ietf:t2trg --basic https://youpi-demo.acklio.app:8443/process -d @./exam
 
 ### Encoding
 
-Uses [4], which has [5] yang file as base64.
+Use [encode-example.json][4], which contains base64 encoded [simple-encode.yang][5] to try the example.
 
 ``` sh
 curl -u ietf:t2trg --basic https://youpi-demo.acklio.app:8443/encode -d @/tmp/encode-example.json
