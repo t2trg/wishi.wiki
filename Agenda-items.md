@@ -8,9 +8,11 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 January 27th (Monday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
-* Semantic Proxy with OneDM
+* Semantic Proxy with OneDM (MJK, MMC)
   * see the [hackathon notes](https://hackmd.io/656Q6JeFRBiSOGQ3Swp3UQ) for details
 * Data model design considerations
+  * Versioning (cabo)
+  * Number spaces (cabo)
 
 ## Past events
 
