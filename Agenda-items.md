@@ -14,6 +14,8 @@ Draft agenda:
 * Data model design considerations
   * Versioning (cabo)
   * Number spaces (cabo)
+* Next call
+  * Feb 10th, 13th, or 20th? Usual time?
 
 WebEx link: https://ietf.webex.com/ietf/j.php?MTID=m0cbd26401192f3b63c1fc0c47cf1df38
 
