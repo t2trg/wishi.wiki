@@ -3,6 +3,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+TBD (mid February)
+
+## Past events
+
 ### WISHI virtual meeting
 
 January 27th (Monday), 7:00-8:00 PST (16:00-17:00 CET)
@@ -19,12 +23,7 @@ Draft agenda:
   * Versioning (cabo)
   * Number spaces (cabo)
 
-
-WebEx link: https://ietf.webex.com/ietf/j.php?MTID=m0cbd26401192f3b63c1fc0c47cf1df38
-
 Live notes: https://hackmd.io/UrKpEuenRcmnh7DeomsMig?both
-
-## Past events
 
 ### WISHI virtual meeting
 
