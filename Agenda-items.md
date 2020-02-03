@@ -6,12 +6,12 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 Tentative: February 11th (Tuesday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
-* Planning for OneDM joint activities 
-* Semantic Proxy with OneDM: hacking plan
-  * see the [hackathon notes](https://hackmd.io/656Q6JeFRBiSOGQ3Swp3UQ) for details
 * Data model design considerations
   * Versioning (cabo)
   * Number spaces (cabo)
+* Semantic Proxy with OneDM: hacking plan
+  * see the [hackathon notes](https://hackmd.io/656Q6JeFRBiSOGQ3Swp3UQ) for details
+* Planning for OneDM joint activities 
 
 ## Past events
 
