@@ -3,7 +3,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-Tentative: February 11th (Tuesday), 7:00-8:00 PST (16:00-17:00 CET)
+Tentative: February 20th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
 * Data model design considerations
