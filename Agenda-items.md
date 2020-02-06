@@ -3,6 +3,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+### WISHI virtual meeting
+
 February 20th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
