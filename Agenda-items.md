@@ -3,7 +3,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-Tentative: February 20th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
+February 20th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
 * Data model design considerations
@@ -12,6 +12,11 @@ Draft agenda:
 * Semantic Proxy with OneDM: hacking plan
   * see the [hackathon notes](https://hackmd.io/656Q6JeFRBiSOGQ3Swp3UQ) for details
 * Planning for OneDM joint activities 
+
+Webex: https://ietf.webex.com/ietf/j.php?MTID=mb10ecb6506bd7394b3e117d73a8df648
+
+Live notes: https://hackmd.io/6gPqMRY3Qt2SNpXZo5ZjuQ
+
 
 ## Past events
 
