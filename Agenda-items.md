@@ -8,10 +8,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 February 20th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
 
 Draft agenda:
-* Data model design considerations
-  * Versioning (cabo)
-  * Number spaces (cabo)
-* Semantic Proxy with OneDM: hacking plan
+* Data model design considerations (cabo)
+  * Versioning 
+  * Number spaces
+* Semantic Proxy with OneDM: hacking plan (MJK)
 * Planning for OneDM joint activities 
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=mb10ecb6506bd7394b3e117d73a8df648
