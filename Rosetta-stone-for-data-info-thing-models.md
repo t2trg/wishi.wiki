@@ -1,1 +1,1 @@
-TBD
+Collection of terms we use when describing data/info/thing models in different ecosystems.
