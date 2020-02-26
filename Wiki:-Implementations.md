@@ -70,6 +70,14 @@ https://github.com/thingweb/thingweb-directory
 ThIng Directory is an implementation of a directory for discovery of connected things using the Web of Things "Thing Description" format.
 
 ***
+
+## Constrained RESTful Application Language (CoRAL)
+
+* [micrurus: CoRAL Python implementation](https://gitlab.com/chrysn/micrurus)
+
+* [CoRAL on RIOT OS](https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral)
+
+***
 ## Iotivity
 https://www.iotivity.org/
 
