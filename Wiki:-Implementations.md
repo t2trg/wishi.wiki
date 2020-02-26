@@ -77,6 +77,8 @@ ThIng Directory is an implementation of a directory for discovery of connected t
 
 * [CoRAL on RIOT OS](https://github.com/leandrolanzieri/RIOT/tree/pr/sys-coral)
 
+* See also https://github.com/core-wg/coral#implementation
+
 ***
 ## Iotivity
 https://www.iotivity.org/
