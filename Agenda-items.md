@@ -3,6 +3,16 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+### WISHI on-line hackathon
+
+April 9th (Thursday), 7:00-11:00 PDT (16:00-20:00 CET, 14:00-18:00 UTC)
+
+We are planning to start with a short kick-off chat to plan the logistics, followed by 3-4 hours of hacking, before we reconvene to discuss the results. We will have a Webex session open during the hackathon for discussions. Focus of this hackathon is on tools and technologies for OneDM model interoperability, such as the “semantic proxy”, model translations, and protocol bindings.
+
+Webex: https://ietf.webex.com/ietf/j.php?MTID=m83b10e45779af76449eb5c69e63dde04
+
+## Past events
+
 ### WISHI virtual meeting
 
 February 20th (Thursday), 7:00-8:00 PST (16:00-17:00 CET)
@@ -17,9 +27,6 @@ Draft agenda:
 Webex: https://ietf.webex.com/ietf/j.php?MTID=mb10ecb6506bd7394b3e117d73a8df648
 
 Live notes: https://hackmd.io/6gPqMRY3Qt2SNpXZo5ZjuQ?both
-
-## Past events
-
 ### WISHI virtual meeting
 
 January 27th (Monday), 7:00-8:00 PST (16:00-17:00 CET)
