@@ -11,6 +11,8 @@ We are planning to start with a short kick-off chat to plan the logistics, follo
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m83b10e45779af76449eb5c69e63dde04
 
+Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-hackathon-20200409.ics
+
 ## Past events
 
 ### WISHI virtual meeting
