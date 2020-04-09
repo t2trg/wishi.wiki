@@ -13,6 +13,8 @@ Webex: https://ietf.webex.com/ietf/j.php?MTID=m83b10e45779af76449eb5c69e63dde04
 
 Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-hackathon-20200409.ics
 
+Live notes: https://hackmd.io/4ZmzsXjeRoe6pQLqFejckg?both
+
 ## Past events
 
 ### WISHI virtual meeting
