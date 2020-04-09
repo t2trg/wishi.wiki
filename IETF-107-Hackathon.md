@@ -1,15 +1,6 @@
 # Logistics
 
-When: March 21 and 22, 2020
-
-Where: Hyatt Regency (IETF hotel)
-
-Remote participation: https://meet.jit.si/t2trg-wishi-hackathon-ietf107
-
-Notes: https://hackmd.io/n4ixVlQfQJuWsibRkIObCQ?both
-
-**Planned hacking topics**: see [hackathon planning page](https://github.com/t2trg/wishi/wiki/Preparation:-Hackathon-Planning#planned-hacking-topics)
-
+IETF 107 Hackathon was cancelled due to COVID-19
 
 # Proto setups
 
