@@ -5,3 +5,5 @@ For future and past events see the [[Agenda Items|Agenda-items]] page.
 Materials from previous sessions are available in the [slides](https://github.com/t2trg/wishi/tree/master/slides) folder.
 
 Active work items are listed in the different wiki pages (see on the right).
+
+List of work-in-progress WISHI technical notes is available in the [WISHI notes](https://github.com/t2trg/wishi/wiki/WISHI-notes) pages.
