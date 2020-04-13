@@ -1,6 +1,6 @@
 # Logistics
 
-IETF 107 Hackathon was cancelled due to COVID-19
+IETF 107 Hackathon was cancelled due to COVID-19. We held [WISHI online hackathon](https://github.com/t2trg/2020-04-wishi-onedm-hack) instead.
 
 # Proto setups
 
