@@ -3,19 +3,19 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+TBD
+
+## Past events
+
 ### WISHI on-line hackathon
 
 April 9th (Thursday), 7:00-11:00 PDT (16:00-20:00 CET, 14:00-18:00 UTC)
 
 We are planning to start with a short kick-off chat to plan the logistics, followed by 3-4 hours of hacking, before we reconvene to discuss the results. We will have a Webex session open during the hackathon for discussions. Focus of this hackathon is on tools and technologies for OneDM model interoperability, such as the “semantic proxy”, model translations, and protocol bindings.
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=m83b10e45779af76449eb5c69e63dde04
+Notes: https://hackmd.io/4ZmzsXjeRoe6pQLqFejckg?view
 
-Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-hackathon-20200409.ics
-
-Live notes: https://hackmd.io/4ZmzsXjeRoe6pQLqFejckg?both
-
-## Past events
+Repository: https://github.com/t2trg/2020-04-wishi-onedm-hack
 
 ### WISHI virtual meeting
 
@@ -28,9 +28,9 @@ Draft agenda:
 * Semantic Proxy with OneDM: hacking plan (MJK)
 * Planning for OneDM joint activities 
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=mb10ecb6506bd7394b3e117d73a8df648
+Notes: https://hackmd.io/6gPqMRY3Qt2SNpXZo5ZjuQ?view
 
-Live notes: https://hackmd.io/6gPqMRY3Qt2SNpXZo5ZjuQ?both
+
 ### WISHI virtual meeting
 
 January 27th (Monday), 7:00-8:00 PST (16:00-17:00 CET)
@@ -47,7 +47,7 @@ Draft agenda:
   * Versioning (cabo)
   * Number spaces (cabo)
 
-Live notes: https://hackmd.io/UrKpEuenRcmnh7DeomsMig?both
+Notes: https://hackmd.io/UrKpEuenRcmnh7DeomsMig?view
 
 ### WISHI virtual meeting
 
