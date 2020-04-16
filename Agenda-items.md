@@ -8,13 +8,17 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 April 24th (Friday), 6:00-8:00 PDT (15:00-17:00 CEST, 13:00-15:00 UTC)
 
 Draft agenda:
-* OneDM and W3C WoT Thing Description templates
+* Recent work in W3C WoT: Thing Description (TD) templates
+* OneDM and WoT TD templates
 
 For background, see previous OneDM/T2TRG call [notes](https://hackmd.io/R9n8naQcTMeX0n1miV5_Yw?view#Wrap-up-and-close).
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=mf87a72d29e96c3dbe6e5040a423ec06c
 
 Notes: https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg
+
+Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-onedm-20200424.ics
+
 
 ## Past events
 
