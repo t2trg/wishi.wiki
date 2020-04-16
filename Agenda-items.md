@@ -3,7 +3,15 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-TBD
+### WISHI online meeting
+
+April 25th (Friday), 6:00-8:00 PDT (16:00-18:00 CET, 14:00-16:00 UTC)
+
+Draft agenda:
+* OneDM and W3C WoT Thing Description templates
+
+For background, see previous OneDM/T2TRG call [notes](https://hackmd.io/R9n8naQcTMeX0n1miV5_Yw?view#Wrap-up-and-close).
+
 
 ## Past events
 
