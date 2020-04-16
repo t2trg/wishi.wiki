@@ -12,6 +12,9 @@ Draft agenda:
 
 For background, see previous OneDM/T2TRG call [notes](https://hackmd.io/R9n8naQcTMeX0n1miV5_Yw?view#Wrap-up-and-close).
 
+Webex: https://ietf.webex.com/ietf/j.php?MTID=mf87a72d29e96c3dbe6e5040a423ec06c
+
+Notes: https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg
 
 ## Past events
 
