@@ -5,6 +5,27 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+May 15th (Friday), 5:00-7:00 PDT (14:00-16:00 CEST, 12:00-14:00 UTC)
+
+Draft agenda:
+* TD Template SDF examples
+* Plugfest activities
+* [W3C WoT / T2TRG workshop](https://www.w3.org/WoT/IG/wiki/F2F_meeting,_1-12_June_2020,_Online#T2TRG.2FWoT_Workshop_Topics_.28Tentative.29) plans and preparations
+* OpenAPI, AsyncAPI, and WoT/OneDM
+
+For background, see the [previous meeting notes](https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg?view).
+
+Webex: TBD
+
+Notes: https://hackmd.io/4DK2zNh4T9qME9c_S93big
+
+Calendar invitation: TBD
+
+
+## Past events
+
+### WISHI online meeting
+
 April 24th (Friday), 6:00-8:00 PDT (15:00-17:00 CEST, 13:00-15:00 UTC)
 
 Draft agenda:
@@ -13,14 +34,8 @@ Draft agenda:
 
 For background, see previous OneDM/T2TRG call [notes](https://hackmd.io/R9n8naQcTMeX0n1miV5_Yw?view#Wrap-up-and-close).
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=mf87a72d29e96c3dbe6e5040a423ec06c
-
 Notes: https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg
 
-Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-onedm-20200424.ics
-
-
-## Past events
 
 ### WISHI on-line hackathon
 
