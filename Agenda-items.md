@@ -7,19 +7,20 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 May 15th (Friday), 5:00-7:00 PDT (14:00-16:00 CEST, 12:00-14:00 UTC)
 
-Draft agenda:
-* TD Template SDF examples
-* Plugfest activities
-* [W3C WoT / T2TRG workshop](https://www.w3.org/WoT/IG/wiki/F2F_meeting,_1-12_June_2020,_Online#T2TRG.2FWoT_Workshop_Topics_.28Tentative.29) plans and preparations
-* OpenAPI, AsyncAPI, and WoT/OneDM
+Proposed agenda items:
+* TD templates, classes, instances, and constructors (CB)
+* TD Template SDF examples (MJK)
+* [W3C WoT / T2TRG workshop](https://www.w3.org/WoT/IG/wiki/F2F_meeting,_1-12_June_2020,_Online#T2TRG.2FWoT_Workshop_Topics_.28Tentative.29) plans and preparations (MM)
+  * Plugfest activities (SK)
+* OpenAPI, AsyncAPI, and WoT/OneDM (JB)
 
 For background, see the [previous meeting notes](https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg?view).
 
-Webex: TBD
+Webex: https://ietf.webex.com/ietf/j.php?MTID=maf358a560f189f05c470c090aebae06f
 
 Notes: https://hackmd.io/4DK2zNh4T9qME9c_S93big
 
-Calendar invitation: TBD
+Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-onedm-20200515.ics
 
 
 ## Past events
