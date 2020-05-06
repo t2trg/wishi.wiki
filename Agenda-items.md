@@ -7,12 +7,12 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 May 15th (Friday), 5:00-7:00 PDT (14:00-16:00 CEST, 12:00-14:00 UTC)
 
-Proposed agenda items:
-* OpenAPI, AsyncAPI, and WoT/OneDM (JB)
-* TD templates: classes, instances, and constructors (CB)
-* TD Template SDF examples (MJK)
-* [W3C WoT / T2TRG workshop](https://www.w3.org/WoT/IG/wiki/F2F_meeting,_1-12_June_2020,_Online#T2TRG.2FWoT_Workshop_Topics_.28Tentative.29) plans and preparations (MM)
-  * Plugfest activities (SK)
+Draft agenda:
+* OpenAPI, AsyncAPI, and WoT/OneDM (Jonathan Beri)
+* TD templates: classes, instances, and constructors (Carsten Bormann)
+* TD Template SDF examples (Michael Koster)
+* [W3C WoT / T2TRG workshop](https://www.w3.org/WoT/IG/wiki/F2F_meeting,_1-12_June_2020,_Online#T2TRG.2FWoT_Workshop_Topics_.28Tentative.29) plans and preparations (Michael McCool)
+  * Plugfest activities (Sebastian Käbisch)
 
 For background, see the [previous meeting notes](https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg?view).
 
