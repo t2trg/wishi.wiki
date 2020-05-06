@@ -14,6 +14,9 @@ Names: Ari Keränen, Michael McCool (notes from the workshop)
 
 "Semantic interoperability is the ability to interpret the meaning of the exchanged data unambiguously as information in the appropriate context. However, the goal of the connectivity function is limited to provide syntactic interoperability between participating endpoints." [The Industrial Internet of Things Volume G5: Connectivity Framework](https://www.iiconsortium.org/pdf/IIC_PUB_G5_V1.0_PB_20170228.pdf)
 
+"Semantic interoperability can be defined as the ability of two or more assets (e.g. agents, machines, systems) to exchange and understand each other’s data correctly."  
+"[...] semantic interoperability provides the means for two systems to understand each other’s conventions and functions behind the data, in the context in which it is used. This can be achieved with different representation languages, but it amounts to either a) a sharing of information models, or b) a conversion of information models, the former being the more scalable approach." [IEC White Paper: Semantic interoperability: challenges in the digital transformation age](https://basecamp.iec.ch/download/iec-white-paper-semantic-interoperability-challenges-in-the-digital-transformation-age-en/)
+
 ### Semantic descriptor 
 
 a short string that indicates what some part of a representation means [RESTFUL-APIS]
