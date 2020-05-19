@@ -5,6 +5,12 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+TBD 
+
+## Past events
+
+### WISHI online meeting
+
 May 15th (Friday), 5:00-7:00 PDT (14:00-16:00 CEST, 12:00-14:00 UTC)
 
 Draft agenda:
@@ -16,14 +22,8 @@ Draft agenda:
 
 For background, see the [previous meeting notes](https://hackmd.io/lY_ktzBjTuSu_5oh3u20Bg?view).
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=maf358a560f189f05c470c090aebae06f
-
 Notes: https://hackmd.io/4DK2zNh4T9qME9c_S93big
 
-Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-onedm-20200515.ics
-
-
-## Past events
 
 ### WISHI online meeting
 
