@@ -5,7 +5,15 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-TBD 
+June 4th (Thursday), 6:00-8:00 PDT (15:00-17:00 CEST, 13:00-15:00 UTC)
+
+Draft agenda: TBD
+
+For background, see the [previous meeting notes](https://hackmd.io/4DK2zNh4T9qME9c_S93big?view).
+
+WebEx: TBD
+
+Notes: https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw
 
 ## Past events
 
