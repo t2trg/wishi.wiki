@@ -7,7 +7,35 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 June 4th (Thursday), 6:00-8:00 PDT (15:00-17:00 CEST, 13:00-15:00 UTC)
 
-Draft agenda: TBD
+Draft agenda:
+* Identifiers, References, Paths, and Pointers
+
+We are using [URIs and URI references][URI] for many things.
+URIs are used both as semantic identifiers and as identifiers of
+resources that can be operated on.
+URI references, as well as CURIEs, are used in our specification
+documents.
+There also is a need to point into the insides of resources; we use
+[JSON Pointers][JP] packaged into URIs to name elements of OneDM
+specifications.  [XPath][] has been widely used in the XML community
+to make such internal references into XML documents in a generic way,
+not necessarily depending on the structure of one specific instance.
+XPath is powerful to the level of being [turing equivalent][Gottlob].
+While XPath now sports [functions that operate on maps and
+arrays][XPMA] as they are used in JSON, in the wild, people are more
+likely to use a dialect of ["JSON Path"][Goessner].
+
+Where is this landscape of Identifiers, References, Paths, and
+Pointers moving to?  What should be the guiding principles?
+Looking for contributions/positions.
+
+[Gottlob]: https://doi.org/10.1145/773153.773171
+[Goessner]: https://goessner.net/articles/JsonPath/
+[XPath]: https://www.w3.org/TR/xpath
+[XPMA]: https://www.w3.org/TR/xpath-functions-31/#maps-and-arrays
+[JP]: https://tools.ietf.org/html/rfc6902
+[URI]: https://tools.ietf.org/html/rfc3986
+[CURIE]: https://www.w3.org/TR/curie/
 
 For background, see the [previous meeting notes](https://hackmd.io/4DK2zNh4T9qME9c_S93big?view).
 
