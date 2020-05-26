@@ -43,6 +43,8 @@ WebEx: https://ietf.webex.com/ietf/j.php?MTID=m271f8c095b9d80d9d5159cca712dbe1d
 
 Notes: https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw
 
+Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-meeting-20200604.ics
+
 ## Past events
 
 ### WISHI online meeting
