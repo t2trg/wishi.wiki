@@ -43,9 +43,10 @@ Likely Future Agenda items:
 
 * Data definition (JSON Schema, DTDL)
 * DTDL in general
+* Further OneDM oriented
 * Implementation oriented ("Hackathon")
 
-Timing: Move into OneDM-like slots (Thu/Tue 1800Z)?
+Timing: Move into OneDM-like slots (Thu/Tue 1800Z)?  PDT-oriented (7 am = 1400Z, 8 am = 1500Z)?
 
 For background, see the [previous meeting notes](https://hackmd.io/4DK2zNh4T9qME9c_S93big?view).
 
