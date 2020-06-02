@@ -37,6 +37,16 @@ Looking for contributions/positions.
 [URI]: https://tools.ietf.org/html/rfc3986
 [CURIE]: https://www.w3.org/TR/curie/
 
+* Planning further meetings
+
+Likely Future Agenda items:
+
+* Data definition (JSON Schema, DTDL)
+* DTDL in general
+* Implementation oriented ("Hackathon")
+
+Timing: Move into OneDM-like slots (Thu/Tue 1800Z)?
+
 For background, see the [previous meeting notes](https://hackmd.io/4DK2zNh4T9qME9c_S93big?view).
 
 WebEx: https://ietf.webex.com/ietf/j.php?MTID=m271f8c095b9d80d9d5159cca712dbe1d
