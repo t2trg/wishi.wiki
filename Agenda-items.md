@@ -5,6 +5,19 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+Planned: June 30th (Tuesday), 18:00Z 
+
+Draft agenda:
+
+* Semantics technology landscape
+* OpenAPI/AsyncAPI and CoRE/WoT techs
+* JSON Path standardization
+
+## Past events
+
+
+### WISHI online meeting
+
 June 4th (Thursday), 6:00-8:00 PDT (15:00-17:00 CEST, 13:00-15:00 UTC)
 
 Draft agenda:
@@ -56,7 +69,6 @@ Notes: https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw
 
 Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-meeting-20200604.ics
 
-## Past events
 
 ### WISHI online meeting
 
