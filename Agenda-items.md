@@ -9,9 +9,9 @@ Planned: June 30th (Tuesday), 18:00Z
 
 Draft agenda:
 
-* Semantics technology landscape
-* OpenAPI/AsyncAPI and CoRE/WoT techs
-* JSON Path standardization
+* Semantics technology landscape (Milan Milenkovic, Michael Koster)
+* OpenAPI/AsyncAPI and CoRE/WoT techs (Jonathan Beri)
+* JSON Path standardization (Carsten Bormann)
 
 ## Past events
 
