@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-Planned: June 30th (Tuesday), 18:00Z 
+Planned: June 30th (Tuesday), 11:00-13:00 PDT (20:00-22:00 CEST, 18:00-20:00 UTC)
 
 Draft agenda:
 
@@ -14,6 +14,14 @@ Draft agenda:
 * JSON Path standardization (Carsten Bormann)
 * SDF standardization, ASDF BOF (Carsten Bormann)
 * WoT discovery discussion, follow up from 2020-06-08 -- get feedback on the WoT design \[15 min]
+
+For background, see the [previous meeting notes](https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw?view).
+
+WebEx: https://ietf.webex.com/ietf/j.php?MTID=m4929852ba89bc84e3cba8537580e7805
+
+Notes: https://hackmd.io/SZllwVPQSJekY0CTMjaHZg
+
+Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-meeting-20200630.ics
 
 ## Past events
 
