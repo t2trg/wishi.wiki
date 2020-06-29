@@ -11,8 +11,8 @@ Draft agenda:
 
 * Semantics technology landscape (Milan Milenkovic, Michael Koster)
 * OpenAPI/AsyncAPI and CoRE/WoT techs (Jonathan Beri)
-* JSON Path standardization (Carsten Bormann)
-* SDF standardization, ASDF BOF (Carsten Bormann)
+* JSON Path standardization (Carsten Bormann) \[5 min]
+* SDF standardization, ASDF BOF (Carsten Bormann) \[10 min] 
 * WoT discovery discussion, follow up from 2020-06-08 -- get feedback on the WoT design \[15 min]
 
 For background, see the [previous meeting notes](https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw?view).
