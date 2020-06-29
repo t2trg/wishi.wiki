@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-Planned: June 30th (Tuesday), 11:00-13:00 PDT (20:00-22:00 CEST, 18:00-20:00 UTC)
+June 30th (Tuesday), 11:00-13:00 PDT (20:00-22:00 CEST, 18:00-20:00 UTC)
 
 Draft agenda:
 
