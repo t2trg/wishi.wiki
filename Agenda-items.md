@@ -9,11 +9,12 @@ June 30th (Tuesday), 11:00-13:00 PDT (20:00-22:00 CEST, 18:00-20:00 UTC)
 
 Draft agenda:
 
-* Semantics technology landscape (Milan Milenkovic, Michael Koster)
-* OpenAPI/AsyncAPI and CoRE/WoT techs (Jonathan Beri)
-* JSON Path standardization (Carsten Bormann) \[5 min]
-* SDF standardization, ASDF BOF (Carsten Bormann) \[10 min] 
-* WoT discovery discussion, follow up from 2020-06-08 -- get feedback on the WoT design \[15 min]
+* 1800Z Semantics technology landscape (Milan Milenkovic, Michael Koster) \[50 min]
+* 1850Z OpenAPI/AsyncAPI and CoRE/WoT techs (Jonathan Beri) \[30 min]
+* 1920Z JSON Path standardization (Carsten Bormann) \[5 min]
+* 1925Z SDF standardization, ASDF BOF (Carsten Bormann) \[10 min] 
+* 1935Z WoT discovery discussion, follow up from 2020-06-08 -- get feedback on the WoT design \[15 min]
+* 1950Z AOB
 
 For background, see the [previous meeting notes](https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw?view).
 
