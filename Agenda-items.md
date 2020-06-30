@@ -20,7 +20,7 @@ For background, see the [previous meeting notes](https://hackmd.io/KkM-BiyNSi6-M
 
 WebEx: https://ietf.webex.com/ietf/j.php?MTID=m4929852ba89bc84e3cba8537580e7805
 
-Notes: https://hackmd.io/SZllwVPQSJekY0CTMjaHZg
+Notes: https://codimd.ietf.org/dRNKdbCJSieceUFdNrCOSA
 
 Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-meeting-20200630.ics
 
