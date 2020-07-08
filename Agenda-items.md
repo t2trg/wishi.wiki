@@ -5,6 +5,13 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+(planned) July 30th (Thursday), 16:30-18:30 UTC
+
+
+## Past events
+
+### WISHI online meeting
+
 June 30th (Tuesday), 11:00-13:00 PDT (20:00-22:00 CEST, 18:00-20:00 UTC)
 
 Draft agenda:
@@ -18,13 +25,8 @@ Draft agenda:
 
 For background, see the [previous meeting notes](https://hackmd.io/KkM-BiyNSi6-MkysnPL1Jw?view).
 
-WebEx: https://ietf.webex.com/ietf/j.php?MTID=m4929852ba89bc84e3cba8537580e7805
-
 Notes: https://codimd.ietf.org/t2trg-wishi-2020-06-30-notes
 
-Calendar invitation: https://github.com/t2trg/wishi/blob/master/cal/wishi-meeting-20200630.ics
-
-## Past events
 
 
 ### WISHI online meeting
