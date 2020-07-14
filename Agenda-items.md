@@ -14,6 +14,8 @@ Rough drafty agenda:
 * Others?
 * Planning next meetings
 
+Webex: https://ietf.webex.com/ietf/j.php?MTID=m415979f9c8c658abc59ea3f4e8f4b888
+
 ## Past events
 
 ### WISHI online meeting
