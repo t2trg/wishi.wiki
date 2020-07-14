@@ -16,6 +16,8 @@ Rough drafty agenda:
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m415979f9c8c658abc59ea3f4e8f4b888
 
+Notes: https://codimd.ietf.org/t2trg-wishi-2020-07-30-notes
+
 ## Past events
 
 ### WISHI online meeting
