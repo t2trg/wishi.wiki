@@ -5,8 +5,14 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-(planned) July 30th (Thursday), 16:30-18:30 UTC
+July 30th (Thursday), 16:30-18:30 UTC
 
+Rough drafty agenda:
+
+* ASDF BOF report/outlook forward (~ 20)
+* Azure DTDL presentation and discussion (bulk of the meeting)
+* Others?
+* Planning next meetings
 
 ## Past events
 
