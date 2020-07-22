@@ -9,9 +9,10 @@ July 30th (Thursday), 16:30-18:30 UTC (18:30–20:30 CEST, 09:30–11:30 PDT)
 
 Rough drafty agenda:
 
-* ASDF BOF report/outlook forward (~ 20)
+* ASDF BOF report/outlook forward (~ 10)
 * Azure DTDL presentation and discussion (bulk of the meeting)
-* Semantic technology landscape update (Milan M)
+* Semantic technology landscape update (Milan M, ~ 10)
+* CoAP and RDF (Sebastian Käbisch, ~ 10)
 * Planning next meetings
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m415979f9c8c658abc59ea3f4e8f4b888
