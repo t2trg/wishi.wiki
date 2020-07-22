@@ -11,7 +11,7 @@ Rough drafty agenda:
 
 * ASDF BOF report/outlook forward (~ 20)
 * Azure DTDL presentation and discussion (bulk of the meeting)
-* Others?
+* Semantic technology landscape update (Milan M)
 * Planning next meetings
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m415979f9c8c658abc59ea3f4e8f4b888
