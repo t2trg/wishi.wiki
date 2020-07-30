@@ -13,7 +13,8 @@ Rough drafty agenda:
 * Azure DTDL presentation and discussion (bulk of the meeting)
 * Semantic technology landscape update (Milan M, ~ 10)
 * CoAP and RDF (Sebastian Käbisch, ~ 10)
-* Planning next meetings
+* Planning next meetings 
+  * Around mid-September? Conflicts to avoid? 
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m415979f9c8c658abc59ea3f4e8f4b888
 
