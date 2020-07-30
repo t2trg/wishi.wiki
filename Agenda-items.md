@@ -7,7 +7,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 July 30th (Thursday), 16:30-18:30 UTC (18:30–20:30 CEST, 09:30–11:30 PDT)
 
-Rough drafty agenda:
+Draft agenda:
 
 * ASDF BOF report/outlook forward (~ 10)
 * Azure DTDL presentation and discussion (bulk of the meeting)
