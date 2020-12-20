@@ -49,6 +49,8 @@ Known LwM2M open source implementations in alphabetical order (with descriptions
 
 * [Contiki LwM2M standalone](https://github.com/contiki-ng/example-lwm2m-standalone) is an example of how to use the Contiki-NG's LWM2M stack on native posix without dependencies on having the whole Contiki-NG source tree involved.
 
+* [LwM2M Protocol Gateway for EMQ X](https://docs.emqx.io/en/enterprise/latest/modules/lwm2m_protocol.html). EMQ is Erlang/Enterprise/Elastic MQTT Broker and it has support for LwM2M as a gateway module.
+
 * [Leshan](https://www.eclipse.org/leshan/) provides libraries that help people develop their own Lightweight M2M server and client (in Java).
 
 * [Lua LwM2M](https://github.com/sbernard31/lualwm2m) is Lua binding of liblwm2m / wakaama library. A client implementation of OMA Lightweight M2M / LWM2M protocol.
