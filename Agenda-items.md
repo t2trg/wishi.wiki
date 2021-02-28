@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-March 2nd (Tuesday) 2021, 15:00-16:30 UTC (16:00–20:30 CET, 07:00–8:30 PST)
+March 2nd (Tuesday) 2021, 15:00-16:00 UTC (16:00–17:00 CET, 07:00–8:00 PST)
 
 Draft agenda:
 
