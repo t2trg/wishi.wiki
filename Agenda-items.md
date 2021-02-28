@@ -5,6 +5,23 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+March 2nd (Tuesday) 2021, 15:00-16:30 UTC (16:00–20:30 CET, 07:00–8:30 PST)
+
+Draft agenda:
+
+* IETF ASDF/WISHI [Hackathon](https://mailarchive.ietf.org/arch/msg/t2trg/8Lz0CdBAMLVdkHeZy9ArSIFK7Y0/)
+* Semantic technology landscape update
+* WISHI way forward
+* Future meetings
+
+Webex: https://ietf.webex.com/ietf/j.php?MTID=m55bd42df45c2a927213726aa540d35ac
+
+Notes: https://codimd.ietf.org/t2trg-wishi-2021-03-02-notes
+
+## Past events
+
+### WISHI online meeting
+
 July 30th (Thursday), 16:30-18:30 UTC (18:30–20:30 CEST, 09:30–11:30 PDT)
 
 Draft agenda:
@@ -19,8 +36,6 @@ Draft agenda:
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m415979f9c8c658abc59ea3f4e8f4b888
 
 Notes: https://codimd.ietf.org/t2trg-wishi-2020-07-30-notes
-
-## Past events
 
 ### WISHI online meeting
 
