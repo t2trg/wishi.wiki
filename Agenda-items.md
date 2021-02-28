@@ -16,6 +16,8 @@ Draft agenda:
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m55bd42df45c2a927213726aa540d35ac
 
+Calendar: https://raw.githack.com/t2trg/wishi/master/cal/WISHI-2021-03-02.ics
+
 Notes: https://codimd.ietf.org/t2trg-wishi-2021-03-02-notes
 
 ## Past events
