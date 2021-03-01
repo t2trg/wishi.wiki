@@ -9,10 +9,12 @@ March 2nd (Tuesday) 2021, 15:00-16:00 UTC (16:00–17:00 CET, 07:00–8:00 PST)
 
 Draft agenda:
 
-* IETF ASDF/WISHI [Hackathon](https://mailarchive.ietf.org/arch/msg/t2trg/8Lz0CdBAMLVdkHeZy9ArSIFK7Y0/)
-* Semantic technology landscape update
-* WISHI way forward
-* Future meetings
+* IETF ASDF/WISHI [Hackathon](https://github.com/t2trg/2021-03-hackathon/wiki) (Carsten, 20 min)
+* Semantic technology landscape update (Milan M & Michael K, 10 min)
+* WISHI way forward (Ari & all, 20 min)
+  * Future topics related to SDF
+  * Other semantics & hypermedia topics
+* Future WISHI meetings (Ari, 5 min)
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m55bd42df45c2a927213726aa540d35ac
 
