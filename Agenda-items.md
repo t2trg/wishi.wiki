@@ -5,6 +5,22 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+Tentative: April 29th (Thursday) 2021, 15:00-16:30 UTC (16:00–17:30 CET, 07:00–8:30 PST)
+
+Draft agenda:
+
+* TBD
+
+Webex: TBD
+
+Calendar: TBD
+
+Notes: https://codimd.ietf.org/t2trg-wishi-2021-04-29-notes
+
+## Past events
+
+### WISHI online meeting
+
 March 2nd (Tuesday) 2021, 15:00-16:00 UTC (16:00–17:00 CET, 07:00–8:00 PST)
 
 Draft agenda:
@@ -16,13 +32,7 @@ Draft agenda:
   * Other semantics & hypermedia topics
 * Future WISHI meetings (Ari, 5 min)
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=m55bd42df45c2a927213726aa540d35ac
-
-Calendar: https://raw.githack.com/t2trg/wishi/master/cal/WISHI-2021-03-02.ics
-
 Notes: https://codimd.ietf.org/t2trg-wishi-2021-03-02-notes
-
-## Past events
 
 ### WISHI online meeting
 
