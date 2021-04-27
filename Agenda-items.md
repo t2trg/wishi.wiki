@@ -15,7 +15,7 @@ Webex: TBD
 
 Calendar: TBD
 
-Notes: https://codimd.ietf.org/t2trg-wishi-2021-04-29-notes
+Notes: https://codimd.ietf.org/t2trg-wishi-2021-05-tbd-notes
 
 ## Past events
 
