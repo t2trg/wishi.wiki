@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-Tentative: April 29th (Thursday) 2021, 15:00-16:30 UTC (16:00–17:30 CET, 07:00–8:30 PST)
+Tentative: Mid-May  2021, 15:00-16:30 UTC (16:00–17:30 CET, 07:00–8:30 PST)
 
 Draft agenda:
 
