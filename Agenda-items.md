@@ -5,17 +5,18 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-Tentative: Mid-June  2021, 15:00-16:30 UTC (16:00–17:30 CET, 07:00–8:30 PST)
+Tentative: June 17th 2021, 15:00-16:30 UTC (17:00–18:30 CEST, 08:00–9:30 PDT)
 
 Draft agenda:
 
-* TBD
+* Azure DTDL and SDF follow-up (Brian, all)
+* IoT Information-Model Standards Description / IoT landscape [document](https://github.com/t2trg/semantic-landscape) (Milan, all)
 
 Webex: TBD
 
 Calendar: TBD
 
-Notes: https://codimd.ietf.org/t2trg-wishi-2021-06-tbd-notes
+Notes: https://codimd.ietf.org/t2trg-wishi-2021-06-17-notes
 
 ## Past events
 
