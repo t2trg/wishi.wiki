@@ -9,7 +9,7 @@ June 17th 2021, 15:00-16:30 UTC (17:00–18:30 CEST, 08:00–9:30 PDT)
 
 Draft agenda:
 
-* Azure DTDL and SDF follow-up (Brian, all)
+* [Azure DTDL](https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md) and [SDF](https://ietf-wg-asdf.github.io/SDF/sdf.html) follow-up (Brian, all)
 * IoT Information-Model Standards Description / IoT landscape [document](https://github.com/t2trg/semantic-landscape) (Milan, all)
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m6bb519d268ad600e7dad80a69be05182
