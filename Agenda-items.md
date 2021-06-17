@@ -11,7 +11,7 @@ Draft agenda:
 
 * [Azure DTDL](https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md) and [SDF](https://ietf-wg-asdf.github.io/SDF/sdf.html) follow-up (Brian, Ari, all, ~60 mins)
 * IoT Information-Model Standards Description / IoT landscape [document](https://github.com/t2trg/semantic-landscape) (Milan, all, ~20 mins)
-* CoRE RD and WoT discovery (Sebastian, ~10 mins)
+* W3C WoT Thing Model (Sebastian, ~10 mins)
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=m6bb519d268ad600e7dad80a69be05182
 
