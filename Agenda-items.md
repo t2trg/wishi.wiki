@@ -3,6 +3,15 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+Tentative: early September
+
+Draft agenda:
+* DTDL SDF follow-up
+* W3C WoT Thing Model
+
+
+## Past events
+
 ### WISHI online meeting
 
 June 17th 2021, 15:00-16:30 UTC (17:00–18:30 CEST, 08:00–9:30 PDT)
@@ -13,13 +22,7 @@ Draft agenda:
 * IoT Information-Model Standards Description / IoT landscape [document](https://github.com/t2trg/semantic-landscape) (Milan, all, ~20 mins)
 * W3C WoT Thing Model (Sebastian, ~10 mins)
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=m6bb519d268ad600e7dad80a69be05182
-
-Calendar: https://ietf.webex.com/webappng/sites/ietf/meeting/info/ec5a6af95e0c4a818b902b401fde8369#
-
 Notes: https://codimd.ietf.org/t2trg-wishi-2021-06-17-notes
-
-## Past events
 
 ### WISHI online meeting
 
