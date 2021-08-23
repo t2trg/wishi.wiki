@@ -3,7 +3,9 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-Monday September 27th, 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
+### WISHI online meeting
+
+Monday September 27th, 2021. 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
 
 Draft agenda:
 * DTDL SDF interwork follow-up
