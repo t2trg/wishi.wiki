@@ -3,12 +3,17 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-Tentative: early September
+Monday September 27th, 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
 
 Draft agenda:
-* DTDL SDF follow-up
-* W3C WoT Thing Model
+* DTDL SDF interwork follow-up
+  * DTDL update (Brian)
+  * SDF-DTDL conversion tools and experiences (Petri, Ari)
+  * Way forward with DTDL SDF interwork (all)
 
+Calendar invitation: https://raw.githubusercontent.com/t2trg/wishi/master/cal/wishi-meeting-20210927.ics
+
+Notes: https://notes.ietf.org/t2trg-wishi-2021-09-27-notes
 
 ## Past events
 
