@@ -8,10 +8,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 Monday September 27th, 2021. 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
 
 Draft agenda:
-* DTDL SDF interwork follow-up
+* Azure DTDL - SDF interwork follow-up
   * DTDL update (Brian)
   * SDF-DTDL conversion tools and experiences (Petri, Ari)
-  * Way forward with DTDL SDF interwork (all)
+  * Way forward with DTDL-SDF interwork (all)
 
 Calendar invitation: https://raw.githubusercontent.com/t2trg/wishi/master/cal/wishi-meeting-20210927.ics
 
