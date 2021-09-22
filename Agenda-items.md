@@ -8,10 +8,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 Monday September 27th, 2021. 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
 
 Draft agenda:
-* Azure DTDL - SDF interwork follow-up
-  * DTDL update (Brian)
-  * SDF-DTDL conversion tools and experiences (Petri, Ari)
-  * Way forward with DTDL-SDF interwork (all)
+* Extending SDF for relationship and instance information?
+
+
+(Azure DTDL topics postponed for the next meeting)
 
 Webex: https://ietf.webex.com/ietf/j.php?MTID=mfbdb3daf141d1ebe827b7023e0912697
 
