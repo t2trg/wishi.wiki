@@ -8,7 +8,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 Monday September 27th, 2021. 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
 
 Draft agenda:
-* Extending SDF for relationship and instance information?
+* Extending SDF for relationship and instance information (Koster, Ari)
+  * architectural considerations
+  * SDF standard extension
+  * digital twins 
 
 
 (Azure DTDL topics postponed for the next meeting)
