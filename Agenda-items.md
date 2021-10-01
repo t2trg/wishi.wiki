@@ -5,6 +5,21 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+Monday October 25th, 2021. 14:00-15:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
+
+Draft agenda:
+
+* Azure DTDL - SDF interwork follow-up
+  * DTDL update (Brian)
+  * SDF-DTDL conversion tools and experiences (Petri, Ari)
+  * Way forward with DTDL-SDF interwork (all)
+
+Notes: https://notes.ietf.org/t2trg-wishi-2021-10-25-notes
+
+## Past events
+
+### WISHI online meeting
+
 Monday September 27th, 2021. 14:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
 
 Draft agenda:
@@ -16,13 +31,10 @@ Draft agenda:
 
 (Azure DTDL topics postponed for the next meeting)
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=mfbdb3daf141d1ebe827b7023e0912697
-
 Calendar invitation: https://raw.githubusercontent.com/t2trg/wishi/master/cal/wishi-meeting-20210927.ics
 
 Notes: https://notes.ietf.org/t2trg-wishi-2021-09-27-notes
 
-## Past events
 
 ### WISHI online meeting
 
