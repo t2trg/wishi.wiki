@@ -16,6 +16,10 @@ Draft agenda:
 
 Notes: https://notes.ietf.org/t2trg-wishi-2021-10-25-notes
 
+Webex: https://ietf.webex.com/ietf/j.php?MTID=mc4e04eec8ad00666c528291e9b6d38dd
+
+Calendar invite: https://raw.githubusercontent.com/t2trg/wishi/master/cal/WISHI-2021-10-25.ics
+
 ## Past events
 
 ### WISHI online meeting
