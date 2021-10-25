@@ -12,7 +12,7 @@ Draft agenda:
 * Azure DTDL - SDF interwork follow-up
   * DTDL update (Brian)
   * SDF-DTDL conversion tools and experiences (Petri, Ari)
-  * Way forward with DTDL-SDF interwork (all)
+  * Way forward with DTDL-SDF interwork (all, ~ 30 minutes?)
 
 Notes: https://notes.ietf.org/t2trg-wishi-2021-10-25-notes
 
