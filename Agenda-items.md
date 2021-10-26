@@ -3,6 +3,11 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+Tentative: late November?
+
+## Past events
+
+
 ### WISHI online meeting
 
 Monday October 25th, 2021. 14:00-15:00 UTC (7:00 PDT, 16:00 CEST, 17:00 EEST)
@@ -16,11 +21,8 @@ Draft agenda:
 
 Notes: https://notes.ietf.org/t2trg-wishi-2021-10-25-notes
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=mc4e04eec8ad00666c528291e9b6d38dd
-
 Calendar invite: https://raw.githubusercontent.com/t2trg/wishi/master/cal/WISHI-2021-10-25.ics
 
-## Past events
 
 ### WISHI online meeting
 
