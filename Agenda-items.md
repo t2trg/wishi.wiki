@@ -11,9 +11,11 @@ Draft agenda:
 * W3C Web of Things Thing Descriptions and Thing Models and SDF
 * Connecting IPSO devices to DTDL applications hacking
 
+Webex: https://ietf.webex.com/ietf/j.php?MTID=m08c5b0a36afb68cd193668c55a6063b9
+
 Notes: https://notes.ietf.org/t2trg-wishi-2021-11-29-notes
 
-Calendar invite: TBD
+Calendar invite: https://raw.githubusercontent.com/t2trg/wishi/master/cal/WISHI-2021-11-29.ics
 
 ## Past events
 
