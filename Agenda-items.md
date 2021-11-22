@@ -3,7 +3,17 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
-Tentative: late November?
+### WISHI online meeting
+
+Monday November 29th, 2021. 14:00-15:00 UTC (6:00 PST, 15:00 CET, 16:00 EET)
+
+Draft agenda:
+* W3C Web of Things Thing Descriptions and Thing Models and SDF
+* Connecting IPSO devices to DTDL applications hacking
+
+Notes: https://notes.ietf.org/t2trg-wishi-2021-11-29-notes
+
+Calendar invite: TBD
 
 ## Past events
 
