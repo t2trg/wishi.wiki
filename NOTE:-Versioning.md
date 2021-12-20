@@ -1,1 +1,5 @@
-Collecting learnings from versioning
+Collecting learnings from versioning (data models)
+
+Slides from WISHI calls:
+* https://github.com/t2trg/wishi/blob/master/slides/2019-11-07-versions.pdf
+* https://github.com/t2trg/wishi/blob/master/slides/2020-02-20-versions-numbers.pdf
