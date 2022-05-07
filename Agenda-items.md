@@ -14,7 +14,7 @@ Draft agenda items:
 * SDF future evolution
 
 Meetecho: https://meetings.conf.meetecho.com/interim/?short=cd293864-fb9b-4aa3-8a8b-401d1328df52
-(datatracker account needed, <http://datatracker.ietf.org/accounts/create/>)
+(datatracker account needed, <http://datatracker.ietf.org/accounts/create/> if you don't have one)
 
 Calendar: https://raw.githubusercontent.com/t2trg/wishi/master/cal/T2TRG%20WISHI%20meeting%202022-05-19.ics
 
