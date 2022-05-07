@@ -15,6 +15,8 @@ Draft agenda items:
 
 Meetecho: https://meetings.conf.meetecho.com/interim/?short=cd293864-fb9b-4aa3-8a8b-401d1328df52
 
+Calendar: https://raw.githubusercontent.com/t2trg/wishi/master/cal/T2TRG%20WISHI%20meeting%202022-05-19.ics
+
 Notes: https://notes.ietf.org/t2trg-wishi-2022-05-19-notes
 
 ## Past events
