@@ -5,20 +5,31 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+Thursday May 19th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
+
+Draft agenda items:
+* [IoT Information-Model Standards Description](https://github.com/t2trg/semantic-landscape)
+* Documenting learnings on IoT data model design & versioning
+* Digital Twins and IETF technologies [work meeting](https://github.com/t2trg/2022-05-digital-twins) follow-up
+* SDF future evolution
+
+Meetecho: https://meetings.conf.meetecho.com/interim/?short=cd293864-fb9b-4aa3-8a8b-401d1328df52
+
+Notes: https://notes.ietf.org/t2trg-wishi-2022-05-19-notes
+
+## Past events
+
+### WISHI online meeting
+
 Monday November 29th, 2021. 14:00-15:00 UTC (6:00 PST, 15:00 CET, 16:00 EET)
 
 Draft agenda:
 * W3C Web of Things Thing Descriptions and Thing Models and SDF
 * Connecting IPSO devices to DTDL applications hacking
 
-Webex: https://ietf.webex.com/ietf/j.php?MTID=m08c5b0a36afb68cd193668c55a6063b9
-
 Notes: https://notes.ietf.org/t2trg-wishi-2021-11-29-notes
 
 Calendar invite: https://raw.githubusercontent.com/t2trg/wishi/master/cal/WISHI-2021-11-29.ics
-
-## Past events
-
 
 ### WISHI online meeting
 
