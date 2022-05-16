@@ -8,10 +8,10 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 Thursday May 19th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
 
 Draft agenda items:
-* [IoT Information-Model Standards Description](https://github.com/t2trg/semantic-landscape)
-* Documenting learnings on IoT data model design & versioning
-* Digital Twins and IETF technologies [work meeting](https://github.com/t2trg/2022-05-digital-twins) follow-up
-* SDF future evolution
+* [IoT Information-Model Standards Description](https://github.com/t2trg/semantic-landscape) — Milan
+* Documenting learnings on IoT data model design & versioning — kickstarting the activity (chairs)
+* Digital Twins and IETF technologies [work meeting](https://github.com/t2trg/2022-05-digital-twins) follow-up — discuss next steps (define the elephant), Ari
+* SDF future evolution, if we have time (supporting digital Twins, composition, mapping files, instance information, processing model...), Carsten
 
 Meetecho: https://meetings.conf.meetecho.com/interim/?short=cd293864-fb9b-4aa3-8a8b-401d1328df52
 (datatracker account needed, <http://datatracker.ietf.org/accounts/create/> if you don't have one)
