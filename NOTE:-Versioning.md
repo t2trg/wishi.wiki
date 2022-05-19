@@ -22,3 +22,14 @@ The Wikipedia articles propose:
 * forward compatibility: new producer, new data -- work with -- old consumer
 
 Of course, the definition of "work with" needs work, too.
+
+
+## Versioning of software, protocols, ...
+
+The reasons for versioning software are fundamentally different from those for versioning protocols (interfaces).
+
+A software version can implement multiple protocol versions, in order to satisfy some compatibility requirements.
+
+Software progression often is linear; protocol progression rarely is (unless [Procrustes][] forces it to be).
+
+[Procrustes]: https://en.wikipedia.org/wiki/Procrustes
