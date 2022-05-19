@@ -23,6 +23,10 @@ The Wikipedia articles propose:
 
 Of course, the definition of "work with" needs work, too.
 
+## Interoperability
+
+See compatibility.  But note that Interoperability is not always desired -- the main reason to include a version number in some data or a protocol execution is to prevent **false interoperability**, i.e., data consumption that misinterprets data as under a different version of the specification that governs the data semantics.
+
 
 ## Versioning of software, protocols, ...
 
