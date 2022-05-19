@@ -33,3 +33,5 @@ A software version can implement multiple protocol versions, in order to satisfy
 Software progression often is linear; protocol progression rarely is (unless [Procrustes][] forces it to be).
 
 [Procrustes]: https://en.wikipedia.org/wiki/Procrustes
+
+Note that there is also revision of the documents describing protocols or documents; revision can happen without protocols (intentionally) changing.  Sometimes a reference to a specific revision is needed (e.g., to capture a specific revision of a copyright statement).
