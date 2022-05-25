@@ -5,6 +5,12 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
+Tentative: June 13th 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
+
+## Past events
+
+### WISHI online meeting
+
 Thursday May 19th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
 
 Draft agenda items:
@@ -20,7 +26,6 @@ Calendar: https://raw.githubusercontent.com/t2trg/wishi/master/cal/T2TRG%20WISHI
 
 Notes: https://notes.ietf.org/t2trg-wishi-2022-05-19-notes
 
-## Past events
 
 ### WISHI online meeting
 
