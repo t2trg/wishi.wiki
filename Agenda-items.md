@@ -5,7 +5,7 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ### WISHI online meeting
 
-Tentative: June 13th 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
+Tentative: June 27th 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
 
 ## Past events
 
