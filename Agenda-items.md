@@ -23,6 +23,8 @@ Meetecho: https://meetings.conf.meetecho.com/interim/?short=3c753429-493b-408b-8
 
 (datatracker account needed, <http://datatracker.ietf.org/accounts/create/> if you don't have one)
 
+Calendar: https://raw.githubusercontent.com/t2trg/wishi/master/cal/WISHI-2022-06-27.ics
+
 Notes: https://notes.ietf.org/t2trg-wishi-2022-06-27-notes
 
 ## Past events
