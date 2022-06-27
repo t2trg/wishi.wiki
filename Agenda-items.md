@@ -3,6 +3,8 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 
 ## Future WISHI events
 
+## Past events
+
 ### WISHI online meeting
 
 June 27th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
@@ -18,16 +20,8 @@ June 27th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
   * [Extended relation information for SDF draft](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html)
   * Some early thoughts documented in the [WISHI wiki page](https://github.com/t2trg/wishi/wiki/NOTE:-Relation-information-for-data-models)
 
-#### Logistics
-Meetecho: https://meetings.conf.meetecho.com/interim/?short=3c753429-493b-408b-8753-15e8ac48509d
-
-(datatracker account needed, <http://datatracker.ietf.org/accounts/create/> if you don't have one)
-
-Calendar: https://raw.githubusercontent.com/t2trg/wishi/master/cal/WISHI-2022-06-27.ics
-
 Notes: https://notes.ietf.org/t2trg-wishi-2022-06-27-notes
 
-## Past events
 
 ### WISHI online meeting
 
