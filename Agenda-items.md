@@ -10,7 +10,7 @@ June 27th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
 #### Draft agenda:
 * IoT Standards Description (Milan)
   * T2TRG [draft](https://github.com/t2trg/semantic-landscape) in progress
-* Data model versioning
+* Data model versioning (Carsten)
   * Working on collecting insights and thoughts in the [WISHI wiki page](https://github.com/t2trg/wishi/wiki/NOTE:-Versioning)
 * SDF extensions for relations and links (Petri, Michael, Carsten, Ari)
   * How to describe rich relationships between SDF and other definitions
