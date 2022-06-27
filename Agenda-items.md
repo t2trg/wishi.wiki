@@ -8,15 +8,15 @@ Specifically, this page is collecting and queueing up agenda items for future WI
 June 27th, 2022. 13:00-14:30 UTC (6:00 PDT, 15:00 CEST, 16:00 EEST)
 
 #### Draft agenda:
+* IoT Standards Description (Milan)
+  * T2TRG [draft](https://github.com/t2trg/semantic-landscape) in progress
+* Data model versioning
+  * Working on collecting insights and thoughts in the [WISHI wiki page](https://github.com/t2trg/wishi/wiki/NOTE:-Versioning)
 * SDF extensions for relations and links (Petri, Michael, Carsten, Ari)
   * How to describe rich relationships between SDF and other definitions
   * How to link SDF definitions and instances (design- and run-time)
   * [Extended relation information for SDF draft](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html)
   * Some early thoughts documented in the [WISHI wiki page](https://github.com/t2trg/wishi/wiki/NOTE:-Relation-information-for-data-models)
-* IoT Standards Description (Milan)
-  * T2TRG [draft](https://github.com/t2trg/semantic-landscape) in progress
-* Data model versioning
-  * Working on collecting insights and thoughts in the [WISHI wiki page](https://github.com/t2trg/wishi/wiki/NOTE:-Versioning)
 
 #### Logistics
 Meetecho: https://meetings.conf.meetecho.com/interim/?short=3c753429-493b-408b-8753-15e8ac48509d
