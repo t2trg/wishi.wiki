@@ -14,4 +14,12 @@ There are different kind of information elements that can be called "links".
 
 There are two types of link data types in LwM2M: CoRE links (RFC6690) and Object Links. CoRE link “is used to refer to Resources on a LWM2M Client and their attributes” and Object Link “is used to refer to an Instance of a given Object” (essentially a pair of Object and Object Instance IDs).
 
+## Options for SDF "link data type"
 
+The "link data type" links could be modeled in various different ways in SDF. More exploration is needed to determine best option. Possibilities include
+
+* new "sdfFormat" keyword with a value "link" to indicate that a string value has certain format and semantics (similar to JSO "format" keyword but with SDF specifics)
+* adding new sdfType "link"
+* extending sdfRelation to emulate "link data type" 
+
+Both sdfFormat and sdfType could include a registry for more detailed link types for ecosystems. Also both need a way to tell apart CoRE Links and Object Links for OMA models. The former may be a generic type but Object Link is likely ecosystem specific.
