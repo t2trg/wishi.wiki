@@ -16,9 +16,11 @@ There are two types of link data types in LwM2M: CoRE links (RFC6690) and Object
 
 ## Options for SDF "link data type"
 
-The "link data type" links could be modeled in various different ways in SDF. More exploration is needed to determine best option. Possibilities include
+The "link data type" links could be modeled in various different ways in SDF. More exploration is needed to determine best option.
 
-* new "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "oma:objLink") to indicate that a string value has certain format and semantics (similar to JSO "format" keyword but with SDF specifics)
+Possibilities include:
+
+* New "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "objLink") to indicate that a string value has certain format and semantics (similar to JSO "format" keyword but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those be registered instead?
 
 ``` json
 {
@@ -31,7 +33,7 @@ The "link data type" links could be modeled in various different ways in SDF. Mo
 }
 ```
 
-* adding new sdfType "link" (or "coreLink" and "oma:objLink")
+* Adding new sdfType "link" (and/or "coreLink" and "objLink"). Same registry / namespace considerations apply as for sdfFormat.
 
 ``` json
 {
@@ -44,7 +46,7 @@ The "link data type" links could be modeled in various different ways in SDF. Mo
 }
 ```
 
-* extending sdfRelation to emulate "link data type"
+* Extending sdfRelation to emulate "link data type"
 
 ``` json
 {
