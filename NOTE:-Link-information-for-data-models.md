@@ -20,7 +20,7 @@ The "link data type" links could be modeled in various different ways in SDF. Mo
 
 Possibilities include:
 
-* New "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "objLink") to indicate that a string value has certain format and semantics (similar to JSO "format" keyword but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those be registered instead?
+* New "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "objLink") to indicate that a string value has certain format and semantics (similar to [JSO "format" keyword](https://json-schema.org/understanding-json-schema/reference/string.html#format) but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those all be registered instead?
 
 ``` json
 {
