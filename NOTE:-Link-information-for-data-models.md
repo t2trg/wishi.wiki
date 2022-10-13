@@ -18,8 +18,42 @@ There are two types of link data types in LwM2M: CoRE links (RFC6690) and Object
 
 The "link data type" links could be modeled in various different ways in SDF. More exploration is needed to determine best option. Possibilities include
 
-* new "sdfFormat" keyword with a value "link" to indicate that a string value has certain format and semantics (similar to JSO "format" keyword but with SDF specifics)
-* adding new sdfType "link"
-* extending sdfRelation to emulate "link data type" 
+* new "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "oma:objLink") to indicate that a string value has certain format and semantics (similar to JSO "format" keyword but with SDF specifics)
+
+``` json
+{
+ "sdfProperty": {
+  "LinkToResource": {
+   "type": "string",
+   "sdfFormat": "coreLink"
+  } 
+ }
+}
+```
+
+* adding new sdfType "link" (or "coreLink" and "oma:objLink")
+
+``` json
+{
+ "sdfProperty": {
+  "LinkToResource": {
+   "type": "string",
+   "sdfType": "link"
+  } 
+ }
+}
+```
+
+* extending sdfRelation to emulate "link data type"
+
+``` json
+{
+ "sdfRelation": {
+  "LinkToResource": {
+   "somethingspecialhere" : true
+  } 
+ }
+}
+```
 
 Both sdfFormat and sdfType could include a registry for more detailed link types for ecosystems. Also both need a way to tell apart CoRE Links and Object Links for OMA models. The former may be a generic type but Object Link is likely ecosystem specific.
