@@ -11,11 +11,11 @@ in many ways.
    * A [unit][] specification is a rather specific kind of specification-level
      link.
 
-[unit]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#section-4.7-5.1.1
-
    * [sdfRef][] uses a link for referencing an existing SDF definition
      in another place, enabling re-use (with potential extension) of
-     that definition
+     that definition.
+
+[unit]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#section-4.7-5.1.1
 
 [sdfRef]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#name-sdfref
 
