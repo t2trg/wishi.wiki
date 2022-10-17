@@ -2,11 +2,31 @@ Scratchpad for information and pointers for "link" information for data models, 
 
 ## Types of links
 
-There are different kind of information elements that can be called "links". 
+Links are a general concept that can be useful in SDF specifications
+in many ways.
 
-* [sdfRef](https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#name-sdfref) is a link for extending / re-using SDF definitions
-* [sdfRelation](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html) adds "ability to describe additional information on how different definitions relate to each other."
-* "link data type" (or property), currently not explicitly specified for SDF, can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
+1. Links can be used at the SDF specification level to make the model
+   more concise or to provide additional information.  A unit
+   specification is a rather specific kind of specification-level
+   link, as is:
+
+   * [sdfRef][] uses a link for referencing an existing SDF definition
+     in another place, enabling re-use (with potential extension) of
+     that definition
+
+[sdfRef]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#name-sdfref
+
+2. Links can be data in the information model, used as input or
+   output of specific interactions.  We still need to find out what
+   kind of type information we want to specify for these link data.
+
+   * "link data type" (or property), currently not explicitly specified for SDF, can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
+
+*
+[sdfRelation](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html)
+appears to define a link data type, but then also claims it adds
+"ability to describe additional information on how different
+definitions relate to each other."  This needs to be clarified.
 
 ## LwM2M models and link resources
 
