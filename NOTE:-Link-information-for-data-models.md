@@ -85,6 +85,9 @@ Possibilities include:
   Whatever is chosen, sdfFormat and sdfType could include a registry for more detailed link types for ecosystems. For OMA models, we need a way to tell apart CoRE Links and Object Links for OMA models. The former may be a generic type but Object Link is likely an ecosystem specific representation (which should concern us at the information model level only in terms of limitations to what kinds of links can be represented).
 
 
+   Note that in an sdfAction, a link is returned as a Location.
+   There is currently no way to become more specific about the type of that link.
+
 2. Extending sdfRelation to emulate "link data type"
 
   ``` json
