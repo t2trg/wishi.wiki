@@ -54,7 +54,8 @@ Possibilities include:
   }
   ```
 
-     * Adding new sdfType "link" (and/or "coreLink" and "objLink"). Same registry / namespace considerations apply as for sdfFormat.
+  * Adding new sdfType "link" (and/or "coreLink" and "objLink"). Same registry / namespace considerations apply as for sdfFormat.
+
 
   ``` json
   {
