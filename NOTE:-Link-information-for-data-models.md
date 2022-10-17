@@ -87,6 +87,8 @@ Possibilities include:
 
    Note that in an sdfAction, a link is returned as a Location.
    There is currently no way to become more specific about the type of that link.
+   Specifying an `sdfObject` for that resource is one way to provide information of this kind.
+   This is useful or link data in general.
 
 2. Extending sdfRelation to emulate "link data type"
 
