@@ -15,6 +15,8 @@ in many ways.
      in another place, enabling re-use (with potential extension) of
      that definition.
 
+   * sdfRefFrom has been proposed to record similarities between SDF definitions 
+
 [unit]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#section-4.7-5.1.1
 
 [sdfRef]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#name-sdfref
@@ -33,6 +35,14 @@ appears to define a link data type, but then also claims it adds "ability to des
 * [LwM2M CoRE Link and Object Link data types](https://www.openmobilealliance.org/release/LightweightM2M/V1_2-20201110-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_2-20201110-A.html#11-0-Appendix-C-Data-Types-Normative)
 
 There are two types of link data types in LwM2M: CoRE links (RFC6690) and Object Links. CoRE link “is used to refer to Resources on a LWM2M Client and their attributes” and Object Link “is used to refer to an Instance of a given Object” (essentially a pair of Object and Object Instance IDs).
+
+## OCF links
+
+More like LwM2M CoRE links.
+
+## Thing models
+
+Have a very flexible way to add specification level links.
 
 ## Options for SDF "link data type"
 
