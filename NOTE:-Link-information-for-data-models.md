@@ -22,11 +22,8 @@ in many ways.
 
    * "link data type" (or property), currently not explicitly specified for SDF, can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
 
-*
-[sdfRelation](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html)
-appears to define a link data type, but then also claims it adds
-"ability to describe additional information on how different
-definitions relate to each other."  This needs to be clarified.
+* [sdfRelation](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html)
+appears to define a link data type, but then also claims it adds "ability to describe additional information on how different definitions relate to each other."  This needs to be clarified.
 
 ## LwM2M models and link resources
 
@@ -40,42 +37,50 @@ The "link data type" links could be modeled in various different ways in SDF. Mo
 
 Possibilities include:
 
-* New "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "objLink") to indicate that a string value has certain format and semantics (similar to [JSO "format" keyword](https://json-schema.org/understanding-json-schema/reference/string.html#format) but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those all be registered instead?
 
-``` json
-{
- "sdfProperty": {
-  "LinkToResource": {
-   "type": "string",
-   "sdfFormat": "coreLink"
-  } 
- }
-}
-```
+1. Adding to the json-schema.org inspired type system, e.g.:
 
-* Adding new sdfType "link" (and/or "coreLink" and "objLink"). Same registry / namespace considerations apply as for sdfFormat.
 
-``` json
-{
- "sdfProperty": {
-  "LinkToResource": {
-   "type": "string",
-   "sdfType": "link"
-  } 
- }
-}
-```
+  * New "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "objLink") to indicate that a string value has certain format and semantics (similar to [JSO "format" keyword](https://json-schema.org/understanding-json-schema/reference/string.html#format) but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those all be registered instead?
 
-* Extending sdfRelation to emulate "link data type"
+  ``` json
+  {
+   "sdfProperty": {
+    "LinkToResource": {
+     "type": "string",
+     "sdfFormat": "coreLink"
+    } 
+   }
+  }
+  ```
 
-``` json
-{
- "sdfRelation": {
-  "LinkToResource": {
-   "somethingspecialhere" : true
-  } 
- }
-}
-```
+     * Adding new sdfType "link" (and/or "coreLink" and "objLink"). Same registry / namespace considerations apply as for sdfFormat.
 
-Both sdfFormat and sdfType could include a registry for more detailed link types for ecosystems. Also both need a way to tell apart CoRE Links and Object Links for OMA models. The former may be a generic type but Object Link is likely ecosystem specific.
+  ``` json
+  {
+   "sdfProperty": {
+    "LinkToResource": {
+     "type": "string",
+     "sdfType": "link"
+    } 
+   }
+  }
+  ```
+
+  These are essentially two syntactic ways to describe the same information.
+  Whatever is chosen, sdfFormat and sdfType could include a registry for more detailed link types for ecosystems. For OMA models, we need a way to tell apart CoRE Links and Object Links for OMA models. The former may be a generic type but Object Link is likely an ecosystem specific representation (which should concern us at the information model level only in terms of limitations to what kinds of links can be represented).
+
+
+2. Extending sdfRelation to emulate "link data type"
+
+  ``` json
+  {
+   "sdfRelation": {
+    "LinkToResource": {
+     "somethingspecialhere" : true
+    } 
+   }
+  }
+  ```
+
+  As sdfRelation is not fully defined at this point, this is harder to relate to the SDF type system.
