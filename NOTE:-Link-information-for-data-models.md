@@ -88,3 +88,7 @@ Possibilities include:
   ```
 
   As sdfRelation is not fully defined at this point, this is harder to relate to the SDF type system.
+
+## To do
+
+1. How do specific ecosystems use or define links?
