@@ -6,9 +6,12 @@ Links are a general concept that can be useful in SDF specifications
 in many ways.
 
 1. Links can be used at the SDF specification level to make the model
-   more concise or to provide additional information.  A unit
-   specification is a rather specific kind of specification-level
-   link, as is:
+   more concise or to provide additional information.
+
+   * A [unit][] specification is a rather specific kind of specification-level
+     link.
+
+[unit]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#section-4.7-5.1.1
 
    * [sdfRef][] uses a link for referencing an existing SDF definition
      in another place, enabling re-use (with potential extension) of
