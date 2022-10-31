@@ -11,6 +11,8 @@ in many ways.
    * A [unit][] specification is a rather specific kind of specification-level
      link.
 
+     * We actually have also talked about a unit data type, this would be related, but clearly different.
+
    * [sdfRef][] uses a link for referencing an existing SDF definition
      in another place, enabling re-use (with potential extension) of
      that definition.
