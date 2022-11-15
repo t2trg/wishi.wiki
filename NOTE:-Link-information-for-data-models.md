@@ -112,7 +112,7 @@ This enables to use common format for various serializations. For example
 }
 ```
 
-instead of ecosystem specific (in this care CoRE link format) `<coaps://dev.example.com/sensor>;if=temp`
+instead of ecosystem specific (in this case CoRE link format) `<coaps://dev.example.com/sensor>;if=temp`
 
 #### Other considerations
 
