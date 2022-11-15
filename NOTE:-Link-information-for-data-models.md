@@ -56,14 +56,14 @@ Possibilities include:
 1. Adding to the json-schema.org inspired type system, e.g.:
 
 
-  * New "sdfFormat" keyword with a value "link" (or more specific, like "coreLink" and "objLink") to indicate that a string value has certain format and semantics (similar to [JSO "format" keyword](https://json-schema.org/understanding-json-schema/reference/string.html#format) but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those all be registered instead?
+  * New "sdfFormat" keyword with a value "link" (or more specific, like "core-link" and "obj-link") to indicate that a string value has certain format and semantics (similar to [JSO "format" keyword](https://json-schema.org/understanding-json-schema/reference/string.html#format) but with SDF specific values). Open question: should we support formats from namespaces, like "oma:objLink", or should those all be registered instead?
 
   ``` json
   {
    "sdfProperty": {
     "LinkToResource": {
      "type": "string",
-     "sdfFormat": "coreLink"
+     "sdfFormat": "core-link"
     } 
    }
   }
@@ -86,7 +86,18 @@ Possibilities include:
   These are essentially two syntactic ways to describe the same information.
   Whatever is chosen, sdfFormat and sdfType could include a registry for more detailed link types for ecosystems. For OMA models, we need a way to tell apart CoRE Links and Object Links for OMA models. The former may be a generic type but Object Link is likely an ecosystem specific representation (which should concern us at the information model level only in terms of limitations to what kinds of links can be represented).
 
-`type` could be `object` allowing breaking down the link structure to separate components. CoRE target attributes registry could be used for reserved words (target attributes, etc.) like `href`, `rel`, etc. Gives also semantics for names. Could also use JSO to constrain parts, like rel (using enum?). 
+`type` could be `object` allowing breaking down the link structure to separate components. CoRE target attributes registry could be used for reserved words (target attributes, etc.) like `href`, `rel`, etc. Gives also semantics for names. Could also use JSO to constrain parts, like rel (using enum?).
+
+  ``` json
+  {
+   "sdfProperty": {
+    "LinkToResource": {
+     "type": "object",
+     "sdfType": "core-link"
+    } 
+   }
+  }
+  ```
 
    Note that in an sdfAction, a link is returned as a Location.
    There is currently no way to become more specific about the type of that link.
