@@ -19,6 +19,8 @@ in many ways.
 
    * sdfRefFrom has been proposed to record similarities between SDF definitions 
 
+   * A proposal for an sdfType "link" is at <https://cabo.github.io/sdftype-link/draft-bormann-asdf-sdftype-link.html>
+
 [unit]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#section-4.7-5.1.1
 
 [sdfRef]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#name-sdfref
