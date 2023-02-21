@@ -84,6 +84,12 @@ ThIng Directory is an implementation of a directory for discovery of connected t
 * See also https://github.com/core-wg/coral#implementation
 
 ***
+
+## SenML
+
+* List of implementations: https://github.com/core-wg/senml-spec/wiki/SenML-implementations
+
+***
 ## Iotivity
 https://www.iotivity.org/
 
