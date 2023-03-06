@@ -144,3 +144,7 @@ instead of ecosystem specific (in this case CoRE link format) `<coaps://dev.exam
 ## To do
 
 1. How do specific ecosystems use or define links?
+
+## Related resources
+
+* https://github.com/t2trg/wishi/wiki/NOTE:-Relation-information-for-data-models
