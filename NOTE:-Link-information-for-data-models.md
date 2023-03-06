@@ -44,6 +44,10 @@ There are two types of link data types in LwM2M: CoRE links (RFC6690) and Object
 
 More like LwM2M CoRE links.
 
+## DTDL Relationships
+
+https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/DTDL.v2.md#relationship
+
 ## Thing models
 
 Have a very flexible way to add specification level links.
