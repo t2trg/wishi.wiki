@@ -148,3 +148,6 @@ instead of ecosystem specific (in this case CoRE link format) `<coaps://dev.exam
 ## Related resources
 
 * https://github.com/t2trg/wishi/wiki/NOTE:-Relation-information-for-data-models
+
+* https://github.com/mjkoster/ODM-Examples/blob/master/sdfRelation/Application%20examples%20for%20SDF%20links%20and%20relations.pdf
+
