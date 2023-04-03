@@ -27,7 +27,7 @@ in many ways.
    output of specific interactions.  We still need to find out what
    kind of type information we want to specify for these link data.
 
-   * "link data type" (or property), can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
+   * "link data type" (or property) can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
    * A proposal for an sdfType "link" is at <https://www.ietf.org/archive/id/draft-bormann-asdf-sdftype-link-00.html>
 
 
