@@ -19,8 +19,6 @@ in many ways.
 
    * sdfRefFrom has been proposed to record similarities between SDF definitions 
 
-   * A proposal for an sdfType "link" is at <https://cabo.github.io/sdftype-link/draft-bormann-asdf-sdftype-link.html>
-
 [unit]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#section-4.7-5.1.1
 
 [sdfRef]: https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-12.html#name-sdfref
@@ -29,7 +27,9 @@ in many ways.
    output of specific interactions.  We still need to find out what
    kind of type information we want to specify for these link data.
 
-   * "link data type" (or property), currently not explicitly specified for SDF, can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
+   * "link data type" (or property), can contain values that can be interpreted as a link to e.g., other SDF / ecosystem model definitions, other resources (i.e., any URL), named items (e.g., URNs), etc.
+   * A proposal for an sdfType "link" is at <https://www.ietf.org/archive/id/draft-bormann-asdf-sdftype-link-00.html>
+
 
 * [sdfRelation](https://www.ietf.org/archive/id/draft-laari-asdf-relations-00.html)
 appears to define a link data type, but then also claims it adds "ability to describe additional information on how different definitions relate to each other."  This needs to be clarified.
@@ -52,7 +52,27 @@ https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/DTDL.v2.md#re
 
 Have a very flexible way to add specification level links.
 
+
+
+## To do
+
+1. How do specific ecosystems use or define links?
+
+## Related resources
+
+* https://github.com/t2trg/wishi/wiki/NOTE:-Relation-information-for-data-models
+
+* https://github.com/mjkoster/ODM-Examples/blob/master/sdfRelation/Application%20examples%20for%20SDF%20links%20and%20relations.pdf
+
+
+
+# Archive
+
+This section contains information from earlier discussions that have concluded but information is kept here for future reference.
+
 ## Options for SDF "link data type"
+
+(archived 3.4.2023)
 
 The "link data type" links could be modeled in various different ways in SDF. More exploration is needed to determine best option.
 
@@ -140,14 +160,3 @@ instead of ecosystem specific (in this case CoRE link format) `<coaps://dev.exam
   ```
 
   As sdfRelation is not fully defined at this point, this is harder to relate to the SDF type system.
-
-## To do
-
-1. How do specific ecosystems use or define links?
-
-## Related resources
-
-* https://github.com/t2trg/wishi/wiki/NOTE:-Relation-information-for-data-models
-
-* https://github.com/mjkoster/ODM-Examples/blob/master/sdfRelation/Application%20examples%20for%20SDF%20links%20and%20relations.pdf
-
