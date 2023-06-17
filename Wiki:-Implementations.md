@@ -59,7 +59,7 @@ Known LwM2M open source implementations in alphabetical order (with descriptions
 
 * [NodeJS LwM2M](https://www.npmjs.com/package/lwm2m) is implementation of LwM2M (in Node JS)
 
-* [yplam LwM2M](https://github.com/yplam/lwm2m)
+* [yplam LwM2M](https://github.com/yplam/lwm2m) A simple and lightweight (but not full feature) Go language lwm2m server aim to run on edge router.  
 
 * [Wakaama](https://projects.eclipse.org/projects/technology.wakaama) LwM2M client is written in C and designed to be portable on POSIX compliant systems.
 
